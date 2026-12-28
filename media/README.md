@@ -18,4 +18,4 @@ needs more than a person, and how to write its intent.
 The plugin's icon is drawn in [plugin-icon.svg](plugin-icon.svg). After a change, run
 `rsvg-convert -w 1024 media/plugin-icon.svg -o skills/.claude-plugin/icon.png`.
 
-Each work is judged with the [rubric](rubric.md).
+The [rubric](rubric.md) says what makes a work good.

@@ -60,6 +60,3 @@ page 1, with the test behind the picker.
 
 The build stops when an entry is missing or a text does not fit. The
 [quiz](quiz.md) tests a reader.
-
-The owner scores the cards with the [rubric](../rubric.md), in
-[the owner's judgment](../../experiments/02-owner-judgment.md).

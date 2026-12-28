@@ -66,5 +66,4 @@ Left out on purpose:
 `data/elements.csv` also feeds the book, the website and
 [experiment 05](../../experiments/05-periodic-table-compression.md).
 
-The owner scores the posters with the [rubric](../rubric.md) and the
-[quiz](quiz.md), in [the owner's judgment](../../experiments/02-owner-judgment.md).
+The [quiz](quiz.md) tests a reader.
