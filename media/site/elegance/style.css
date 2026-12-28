@@ -1,0 +1,306 @@
+/* An exhibition: each design has a wall of its own color. */
+:root { --night: #0b1a2c; --paper: #f1e6d0; --cool: #e6e9e2; --old: #d8cdb9; --tan: #e3c49c; }
+
+/* The opening. The map has no edges of its own: it dissolves into the page on the left and at the
+   bottom. */
+.hero { position: relative; min-height: calc(100svh - 3.2rem); display: grid; align-items: center; }
+.hero .words { width: min(26rem, 42%); padding-bottom: 5rem; }
+.hero .words p { font-size: 1.4rem; line-height: 1.45; margin-top: 1.4rem; text-wrap: pretty; }
+.london { position: absolute; z-index: -1; top: 0; bottom: 0; left: 36%; right: calc(-1 * var(--out)); --left: linear-gradient(90deg, transparent, #0001 5%, #0005 11%, #000b 18%, #000 26%); --foot: linear-gradient(0deg, transparent, #0001 3%, #0005 7%, #000b 12%, #000 18%); mask: var(--left) intersect, var(--foot); }
+.london img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.map-data { position: absolute; right: calc(-1 * var(--out) + 1.5rem); bottom: 4.5rem; padding: 0 0.5rem; border-radius: 6px; background: #fbf6eacc; font-size: 1rem; color: var(--muted); }
+/* The streets are only whole on the right. A second copy covers the map, and clears. */
+.streets { mask: linear-gradient(90deg, transparent 26%, #0004 42%, #000 72%); }
+.clearing { mask: none; opacity: 0; animation: clear 2.2s 0.5s ease-in-out backwards; }
+@keyframes clear { from { opacity: 1; } }
+
+/* A room: its wall runs to the edges of the window, and comes out of the page and goes back into it. */
+.room { position: relative; padding: 5rem 0 9rem; }
+.room::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(-1 * var(--out)); background: linear-gradient(in oklab, var(--ground), var(--rise, color-mix(in oklab, var(--ground), var(--wall))), var(--wall) 5rem, var(--wall) calc(100% - 7rem), var(--fall, color-mix(in oklab, var(--ground), var(--wall))), var(--ground)); }
+.room h2 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); font-weight: 700; margin-bottom: 1.1rem; }
+.label p, .under { text-wrap: balance; }
+.label p + p { margin-top: 0.8rem; }
+.plate { font-size: 1rem; color: var(--soft, var(--muted)); margin-bottom: 0.4rem; }
+.label { position: relative; z-index: 1; max-width: 44rem; margin-inline: auto; text-align: center; }
+.room .under { max-width: 44rem; margin: 2.4rem auto 0; text-align: center; }
+.night { --rise: #dfc6a4 1.2rem, #b5918a 2.6rem, #4d4a66 4.2rem; --fall: #4d4a66 calc(100% - 5rem), #b5918a calc(100% - 3rem), #dfc6a4 calc(100% - 1.4rem); --wall: var(--night); --soft: #a9bccb; --cite: #6fd6cf; color: #fbf6ea; padding-top: 7.5rem; }
+.room svg { display: block; width: 100%; overflow: visible; }
+.room svg text { font-family: "Bricolage", sans-serif; }
+
+/* Six pictures from one place, and the finished duck. */
+#lego { --wall: #cfe2ef; }
+.bricks { display: grid; grid-template-columns: var(--two) minmax(0, 1fr); gap: var(--gap); align-items: center; max-width: 60rem; margin: 1.6rem auto 0; }
+.bricks svg { height: auto; }
+.bricks ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 0; padding: 0; list-style: none; }
+.bricks li { position: relative; padding: 0.4rem; border-radius: 12px; background: #fff; }
+.bricks li b { position: absolute; left: 0.9rem; bottom: 0.4rem; font-size: 2rem; line-height: 1.2; }
+#tube { --wall: var(--ground); padding-top: 3rem; }
+.network { display: grid; grid-template-columns: minmax(0, 2fr) 5rem minmax(0, 3fr); gap: 1.4rem 2.2rem; align-items: start; margin-top: 2rem; }
+.network p { text-align: center; font-weight: 600; margin-bottom: 0.8rem; }
+.network path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.network circle { fill: #fff; stroke: var(--ink); }
+.network .becomes { align-self: center; stroke: var(--ink); stroke-width: 6; }
+
+#march { --wall: var(--paper); }
+#march .wide { margin: 0.5rem calc(-1 * var(--out) + 1.2rem) 0; }
+.march .advance { fill: var(--tan); }
+.march .retreat { fill: #17130f; }
+.march .water { fill: none; stroke: #6d8a94; stroke-width: 2; }
+.march text { font-size: 25px; fill: #4c4234; }
+.march .men { font-size: 31px; font-weight: 700; fill: #17130f; }
+.march .river { fill: #55727c; font-size: 23px; }
+.turned { display: none; }
+
+/* The recipe, as a ruled table: the lines are the ground between the cells. */
+#recipe { --wall: var(--cool); }
+.recipe { --line: #2f7d3b; display: grid; grid-template: repeat(9, minmax(2.5rem, auto)) / minmax(0, 2.2fr) repeat(7, minmax(0, 1fr)); gap: 2px; max-width: 62rem; margin: 1.4rem auto 0; padding: 3px; border-radius: 6px; background: var(--line); }
+.recipe > * { display: grid; align-items: center; background: #fff; line-height: 1.2; transition: background 0.2s, color 0.2s; }
+.thing { position: relative; padding: 0.2rem 0.9rem; font-weight: 500; }
+/* No gap between two ingredients, so that nothing flickers on the way from one to the next. */
+.thing::after { content: ""; position: absolute; inset: -1px 0; }
+.recipe .thing:is(:hover, :focus-visible) { background: var(--keep); }
+.step { justify-items: center; padding: 0.4rem; font-weight: 700; text-align: center; }
+.step i { font-style: normal; }
+.step.wet { background: #cdefe8; }
+.step.dry { background: #fdecc8; }
+.step.both { background: #cfe0f5; }
+/* Whoever points at an ingredient sees only the boxes that it goes through. */
+.recipe:has([data-row="1"]:is(:hover, :focus-visible)) .step:not([data-rows~="1"]),
+.recipe:has([data-row="2"]:is(:hover, :focus-visible)) .step:not([data-rows~="2"]),
+.recipe:has([data-row="3"]:is(:hover, :focus-visible)) .step:not([data-rows~="3"]),
+.recipe:has([data-row="4"]:is(:hover, :focus-visible)) .step:not([data-rows~="4"]),
+.recipe:has([data-row="5"]:is(:hover, :focus-visible)) .step:not([data-rows~="5"]),
+.recipe:has([data-row="6"]:is(:hover, :focus-visible)) .step:not([data-rows~="6"]),
+.recipe:has([data-row="7"]:is(:hover, :focus-visible)) .step:not([data-rows~="7"]),
+.recipe:has([data-row="8"]:is(:hover, :focus-visible)) .step:not([data-rows~="8"]),
+.recipe:has([data-row="9"]:is(:hover, :focus-visible)) .step:not([data-rows~="9"])
+{ background: #fff; color: #d3dae1; }
+#kepler { --wall: var(--old); display: grid; grid-template-columns: var(--two) minmax(0, 1fr); gap: var(--gap); align-items: center; }
+#kepler figure { margin-left: calc(-0.8 * var(--out)); }
+#kepler img { display: block; width: 100%; mix-blend-mode: multiply; mask: linear-gradient(90deg, transparent, #000 10%, #000 88%, transparent) intersect, linear-gradient(transparent, #000 8%, #000 92%, transparent); }
+#kepler .label { text-align: left; }
+#kepler p { text-wrap: pretty; }
+
+.mendeleev { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); grid-template-rows: repeat(7, auto) 0.8rem repeat(2, auto); gap: 4px; margin-top: 2.4rem; }
+.mendeleev i { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 5px; font-style: normal; font-weight: 600; font-size: clamp(0.5rem, 1.5vw, 1.2rem); }
+.mendeleev .known { background: var(--teal); }
+.mendeleev .absent { box-shadow: inset 0 0 0 1px #35536c; color: #5f7d95; }
+/* His question mark, and on it the element that was found later. */
+.mendeleev .described { border: 2px dashed var(--hot); }
+.mendeleev .described::before { content: "?"; position: absolute; color: var(--hot); font-weight: 800; font-size: clamp(0.7rem, 2.4vw, 2rem); }
+.mendeleev em { position: absolute; inset: 1px; display: grid; place-items: center; border-radius: 3px; background: var(--hot); color: var(--ink); font-style: normal; font-weight: 700; }
+.mendeleev b { align-self: end; padding-bottom: 0.4rem; color: #ffb08f; font-weight: 600; font-size: clamp(0.6rem, 1.5vw, 1.1rem); line-height: 1.3; }
+.mendeleev b { white-space: nowrap; }
+.mendeleev .one { grid-area: 2 / 3 / 4 / 9; }
+.mendeleev .two { grid-area: 2 / 8 / 4 / 13; justify-self: end; text-align: right; padding-right: 0.5rem; }
+
+/* The computer's map, on the wall of the table: only its three lines have a colour. */
+#table .maths-fold { margin-top: 3rem; }
+.way-in .elements circle { fill: #35536c; stroke: #12273c; }
+.way-in .elements .chain circle { fill: var(--color); }
+.way-in .elements g:not(.chain) text { display: none; }
+/* The maths opens as a light sheet on the dark wall, and its text keeps to the grid. */
+#table .inside { --sheet: min(var(--out), 3rem); margin: 1.6rem calc(-1 * var(--sheet)) 0; padding: 0.1rem var(--sheet) 3rem; border-radius: 24px; background: var(--ground); color: var(--ink); --cite: #0b5a60; }
+
+/* The dark wall ends in the room after the table. Two drawings of one request, side by side. */
+.room.by-ai { --wall: var(--ground); padding: 3rem 0 2rem; }
+.measured { max-width: 44rem; margin-inline: auto; text-align: center; }
+.heat { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 0.3rem 0.8rem; }
+.heat + .heat { margin-top: 1.2rem; }
+.heat h4 { grid-column: 2; }
+.heat ul { display: grid; grid-template-rows: repeat(7, 1fr); text-align: right; font-size: 0.95rem; line-height: 1; align-items: center; }
+.heat canvas { width: 100%; height: 11.2rem; image-rendering: pixelated; border-radius: 6px; }
+.reads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem var(--gap); align-items: center; }
+.reads dl div { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--line); padding: 0.25rem 0; }
+.reads dd { font-weight: 800; }
+.shares { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.6rem; align-items: end; text-align: center; height: 13rem; }
+.shares li { display: flex; flex-direction: column; justify-content: end; height: 100%; }
+.shares i { display: block; height: calc(var(--share) * 9.5rem); min-height: 2px; background: #cbd2dc; border-radius: 4px 4px 0 0; }
+.shares li:nth-child(-n + 2) i { background: var(--hot); }
+.weights li { display: grid; grid-template-columns: minmax(0, 1fr) 4rem 2.6rem; gap: 0.4rem; align-items: center; font-size: 0.9rem; line-height: 1.5; }
+.weights i { position: relative; height: 0.7rem; background: linear-gradient(90deg, transparent calc(50% - 1px), var(--ink) 0 calc(50% + 1px), transparent 0); }
+.weights i::after { content: ""; position: absolute; inset: 0 auto 0 var(--from); width: var(--long); background: var(--hot); }
+.weights .low::after { background: var(--teal); }
+.weights b { text-align: right; }
+
+.elements { overflow: visible; }
+.elements circle { fill: var(--color, #e3e6eb); stroke: #fff; stroke-width: 1.5; }
+.elements text { font-size: 13px; font-weight: 600; text-anchor: middle; fill: var(--ink); }
+.elements polyline { fill: none; stroke: var(--color); stroke-width: 5; }
+.key { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.2rem var(--gap); margin-top: 1rem; }
+.key li { padding-left: 1.5rem; position: relative; }
+.key li::before { content: ""; position: absolute; left: 0; top: 0.35em; width: 0.8em; height: 0.8em; border-radius: 50%; background: var(--color); }
+.phone { display: none; }
+
+.scores { margin-top: 1.2rem; display: grid; gap: 0.9rem; }
+.scores li { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; line-height: 1.3; }
+.scores b { font-size: 1.35rem; }
+.scores i { grid-column: 1 / -1; height: 0.8rem; border-radius: 4px; background: linear-gradient(90deg, var(--teal) var(--share), #e6e0d0 0); }
+.scores + p { margin-top: 1.2rem; }
+
+.cross { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; margin: 0.9rem auto; max-width: 25rem; }
+.tile { background: var(--teal); color: #fff; border-radius: 10px; padding: 0.5rem 0.7rem; line-height: 1.2; font-size: 0.95rem; display: grid; }
+.tile b { font-size: 1.7rem; line-height: 1; }
+.tile strong { font-size: 1.35rem; justify-self: end; }
+.up, .down { grid-column: 2; }
+.up { grid-row: 1; } .left { grid-area: 2 / 1; } .gap { grid-area: 2 / 2; } .right { grid-area: 2 / 3; } .down { grid-row: 3; }
+.gap { background: var(--hot); color: var(--ink); }
+/* What comes in once, in order (shared/once.js). */
+/* The boxes fill from left to right, in the order of the work. */
+.recipe.seen .step { animation: fill-step 0.5s calc(0.3s + var(--at) * 0.35s) ease-out backwards; }
+.recipe.waits .step { background: #fff; color: transparent; }
+@keyframes fill-step { from { background: #fff; color: transparent; } }
+/* The pictures come one after another, and then the duck. */
+.bricks svg { transition: opacity 0.4s calc(var(--step, 7) * 0.45s); }
+.bricks.waits svg { opacity: 0; transition: none; }
+/* The army marches to Moscow and back, and each number comes when it gets there. --when is 0 to 1 on the
+   way there, and 1 to 2 on the way back. */
+.waits .advance { clip-path: inset(0 100% 0 0); }
+.waits .retreat { clip-path: inset(0 0 0 100%); }
+.waits :is(.march text, .turned) { opacity: 0; }
+.seen .advance { animation: march-there 2s 0.3s linear backwards; }
+.seen .retreat { animation: march-back 2s 2.3s linear backwards; }
+.seen :is(.march text, .turned) { animation: arrive 0.4s calc(0.3s + var(--when) * 2s) ease-out backwards; }
+@keyframes march-there { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes march-back { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
+/* The arrow grows, and then the copy of the map sets off along it (tube.js). */
+.becomes path { stroke-dasharray: 1; }
+.waits .becomes path { opacity: 0; }
+.waits .becks svg, .waits .becks p { visibility: hidden; }
+.seen .becomes path { animation: grow 0.5s 0.4s ease-in-out backwards; }
+.seen .becomes path + path { animation: arrive 0.2s 0.8s ease-out backwards; }
+.seen .becks p { animation: arrive 0.4s 2.7s ease-out backwards; }
+@keyframes grow { from { stroke-dashoffset: 1; } }
+/* The squares fill from the lightest element to the heaviest. Then the three that he had left a gap
+   for fall into place. */
+.waits .known { background: none; }
+.waits .mendeleev :is(em, b) { opacity: 0; }
+.seen .known { animation: fill-square 0.3s calc(0.3s + var(--turn) * 0.035s) ease-out backwards; }
+.seen .mendeleev em { animation: fall 0.45s calc(3.2s + var(--turn) * 0.5s) cubic-bezier(0.3, 0, 0.4, 1) backwards; }
+.seen .mendeleev b { animation: arrive 0.4s 4.1s ease-out backwards; }
+.seen .mendeleev b.two { animation-delay: 4.6s; }
+@keyframes fill-square { from { background: none; box-shadow: inset 0 0 0 1px #35536c; color: #5f7d95; } }
+@keyframes fall { from { translate: 0 -3.5rem; opacity: 0; } 40% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .clearing { animation: none; }
+}
+@media (max-width: 52rem) {
+  .hero { min-height: 0; padding-top: 1.4rem; }
+  .hero .words { width: auto; padding-bottom: 0; }
+  .hero .words p { font-size: 1.2rem; margin-top: 0.8rem; }
+  .map-data { right: 0; bottom: 3rem; }
+  .london { position: relative; inset: auto; height: 27rem; margin: 0.6rem -1rem -1rem; --left: linear-gradient(90deg, #0008, #000 12%); --head: linear-gradient(transparent, #000 12%); mask: var(--left) intersect, var(--head) intersect, var(--foot); }
+  .room { padding: 3.4rem 0 7rem; }
+  .bricks { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; margin-top: 1.2rem; }
+  .recipe { grid-template: repeat(9, minmax(2.3rem, auto)) / minmax(0, 6.2rem) minmax(0, 3.1rem) repeat(6, minmax(0, 1fr)); margin-inline: -0.7rem; font-size: 0.8rem; }
+  .thing { padding: 0.1rem 0.4rem; }
+  .step { padding: 0.1rem; }
+  /* A tall box is narrow here, so its words run up it. */
+  .step.tall i { writing-mode: sideways-lr; font-size: 0.95rem; white-space: nowrap; }
+  @supports not (writing-mode: sideways-lr) { .step.tall i { writing-mode: vertical-rl; rotate: 180deg; } }
+  .bricks ol { gap: 0.5rem; }
+  .bricks li { padding: 0.2rem 0.2rem 1.2rem; }
+  .bricks li b { left: 0.6rem; bottom: 0.1rem; font-size: 1.3rem; }
+  .bricks .built { width: 55%; margin-inline: auto; }
+  .room .under { margin-top: 1.4rem; }
+  /* A phone is tall, so the march turns: the way to Moscow goes down. */
+  #march .wide { margin: 1.4rem -1rem 0; position: relative; aspect-ratio: 600 / 2003; overflow: hidden; }
+  #march .march { width: calc(100vw * 2003 / 600); transform-origin: 0 0; transform: translateX(100vw) rotate(90deg); }
+  .march text { display: none; }
+  .turned { display: block; position: absolute; font-size: 0.82rem; line-height: 1.2; color: #4c4234; }
+  .turned.men { font-weight: 700; color: #17130f; }
+  .turned.river { color: #55727c; }
+  .tag { font-size: 0.72rem; padding: 0.25rem 0.4rem; line-height: 1.25; border-width: 2px; }
+  .tag.pump { font-size: 0.78rem; }
+  /* Between the bars of the block that it stands in. */
+  .tag.deaths { font-size: 0.75rem; padding: 0; margin-left: 0.3rem; }
+  /* The workhouse has no room for its pump; the text under the map tells of it. */
+  .map use.workhouse, .tag .more { display: none; }
+  .tag.workhouse { margin: 0 0 0 0.3rem; }
+  .means { font-size: 1rem; padding-left: 0.3rem; }
+  .network { grid-template-columns: minmax(0, 1fr); }
+  .network .becomes { width: 4rem; justify-self: center; rotate: 90deg; }
+  #kepler { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
+  #kepler figure { margin: 0 -1rem; }
+  #kepler .label { text-align: center; }
+  #kepler p { text-wrap: balance; }
+  .mendeleev .one { grid-row: 2 / 3; }
+  .mendeleev { gap: 2px; margin-left: -0.5rem; margin-right: -0.5rem; }
+  .mendeleev i { border-radius: 2px; font-size: 0.6rem; }
+  .heat { grid-template-columns: 6.6rem minmax(0, 1fr); gap: 0.3rem 0.5rem; }
+  .heat ul { font-size: 0.72rem; }
+  .heat canvas { height: 9rem; }
+  .tile { padding: 0.4rem 0.45rem; font-size: 0.78rem; }
+  .key { grid-template-columns: minmax(0, 1fr); font-size: 1rem; }
+  /* The names are too small for a phone, so only the dots on a line have one, beside them. */
+  .phone { display: inline; }
+  .elements circle { r: 17px; }
+  .elements text { display: none; }
+  .way-in .elements text { fill: #fbf6ea; }
+  .elements .chain text { display: block; font-size: 32px; text-anchor: end; transform: translate(-22px, 6px); }
+  .reads, #directions .pair { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 23rem) {
+  .means { font-size: 0.85rem; }
+}
+
+/* The two ways on from the title. */
+.hero .ways { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 2rem; font-size: 1.1rem; }
+.ways .go { padding: 0.65rem 1.3rem; box-shadow: none; text-align: center; border: 2px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; text-decoration: none; }
+.ways .plain { background: #fbf6eae0; color: var(--ink); }
+.ways .go:hover { box-shadow: 0 0 0 3px #0f172a2b; }
+
+/* The six examples, side by side. Their names stay in reach under the menu. */
+.stage { padding-top: 5rem; scroll-margin-top: -4rem; }
+.stage > h2 { text-align: center; font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.tabs { position: sticky; top: 2.9rem; z-index: 2; margin: 0.6rem calc(-1 * var(--out)) 0; background: var(--ground); }
+.tabs ul { display: flex; justify-content: safe center; gap: 1.8rem; padding: 0 1.5rem; overflow-x: auto; scrollbar-width: none; position: relative; }
+.tabs a { display: block; padding: 0.6rem 0 0.5rem; border-bottom: 3px solid transparent; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.tabs a:hover { color: var(--ink); }
+.tabs a[aria-current] { border-color: var(--teal); color: var(--ink); font-weight: 700; }
+/* The arrows stay in the middle of the window while a picture goes by. */
+.stage .sides { inset-block: 0; align-items: start; }
+.stage .arrow { position: sticky; top: calc(50vh - 9rem); height: 18rem; margin-top: 3rem; }
+.sides.light { color: #fbf6ea; }
+.reel { margin: 0 calc(-1 * var(--out)); padding: 0; }
+.reel > .room { padding-inline: var(--out); }
+.reel > .room::before { inset-inline: 0; }
+.reel.runs { display: flex; align-items: flex-start; overflow: clip; }
+.reel.glides { transition: height 0.3s; }
+.reel.runs > .room { flex: 0 0 100%; min-width: 0; overflow: clip; }
+@media (prefers-reduced-motion: reduce) { .reel.glides { transition: none; } }
+
+/* Where the design leaves room for the screen, and its stop. */
+.design { --screen-x: 74.375%; --screen-y: 28.9%; --stop-y: 51.33%; }
+
+/* On a desk every example is as high as the window under its two bars, so nothing below it shows or
+   jumps. --rest is what stands over and under the picture, with the bars. */
+@media (min-width: 52.01rem) {
+  .reel > .room { --rest: 23.5rem; --high: max(16rem, 100svh - var(--rest)); padding-block: 2.3rem 3.2rem; }
+  .reel > .room { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: calc(100svh - 5.9rem); }
+  .reel > .room > :is(.label, .under, .bricks, .recipe, .network) { width: 100%; }
+  .reel > .room::before { background: linear-gradient(in oklab, var(--ground), var(--rise, color-mix(in oklab, var(--ground), var(--wall))), var(--wall) 2.6rem, var(--wall) calc(100% - 3rem), var(--fall, color-mix(in oklab, var(--ground), var(--wall))), var(--ground)); }
+  .reel h2 { font-size: clamp(1.9rem, 5.2svh, 3rem); margin-bottom: 0.5rem; }
+  .reel .plate { margin-bottom: 0.1rem; font-size: 0.95rem; }
+  .reel :is(.label, .under) { max-width: 54rem; font-size: 1.05rem; line-height: 1.4; }
+  .reel .under { margin-top: 1rem; }
+  .march { max-height: var(--high); }
+  .bricks { max-width: calc(var(--high) * 2.5); margin-top: 1rem; }
+  .recipe { grid-template-rows: repeat(9, minmax(1.7rem, calc((var(--high) - 1.6rem) / 9))); margin-top: 1rem; }
+  .network { max-width: calc((var(--high) - 2rem) * 2.95); margin: 1rem auto 0; }
+  #tube { --rest: 25rem; padding-top: 2.3rem; }
+  .reel > :is(#lego, #recipe) { --rest: 21.5rem; }
+  .reel > #kepler { --rest: 11.5rem; grid-template-columns: auto minmax(0, 27rem); justify-content: center; }
+  #kepler figure { margin: 0; }
+  #kepler img { width: auto; max-width: 100%; height: var(--high); }
+  /* The table fills the first screen. What a computer finds in it comes after, on the same wall. */
+  .reel > #table { --rest: 26rem; display: block; padding-block: 0 max(9rem, (100svh - 5.9rem - 30rem) / 2); --rise: #b5918a 0.7rem, #4d4a66 1.5rem; }
+  .reel > #table::before { background: linear-gradient(in oklab, var(--ground), var(--rise), var(--wall) 2.6rem, var(--wall) calc(100% - 7rem), var(--fall), var(--ground)); }
+  .screen { display: grid; align-content: center; min-height: calc(100svh - 5.9rem); padding-block: 2.2rem 1.4rem; }
+  .screen > :is(.label, .under) { width: 100%; }
+  .mendeleev { max-width: calc(var(--high) * 1.95); margin: 1rem auto 0; }
+  .mendeleev i, .mendeleev .described { font-size: clamp(0.6rem, 2svh, 1.2rem); }
+  .mendeleev b { font-size: clamp(0.7rem, 1.7svh, 1.1rem); }
+  /* The card has a screen to itself too, so no line of the table stands cut off above it. */
+  #table .maths-fold { margin-top: 0; padding-top: max(3rem, (100svh - 5.9rem - 30rem) / 2); }
+}

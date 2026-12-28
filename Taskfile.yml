@@ -1,0 +1,127 @@
+version: "3"
+
+tasks:
+  check:
+    desc: The gate of every PR. Check the entries and links, lint, type-check, and test.
+    cmds:
+      - task: entries
+      - task: lint
+      - task: test
+
+  entries:
+    desc: Check every entry's frontmatter, its references, every relative link, and the gap table
+    cmds:
+      - uv run --locked python -m kbcheck .
+      - uv run --locked python -m kbcheck.gaps
+
+  gaps:
+    desc: Rewrite the table of tactics that no principle explains, in tactics/README.md
+    cmds:
+      - uv run --locked python -m kbcheck.gaps --mode write
+
+  lint:
+    desc: Ruff and mypy
+    cmds:
+      - uv run --locked ruff check .
+      - uv run --locked ruff format --check .
+      - uv run --locked mypy
+
+  test:
+    desc: The checker's tests
+    cmds:
+      - uv run --locked pytest -q
+
+  intent:
+    desc: Rewrite the minimal form of each intent card from its frontmatter
+    cmds:
+      - uv run --locked python -m kbcheck.intent
+
+  cards:
+    desc: Draw the pattern reference cards and their print sheets into build/cards/ (needs rsvg-convert)
+    cmds:
+      - uv run --locked python -m ecmedia.cards
+
+  cards:draw:
+    desc: Draw the card pictures that ecmedia.card_scenes holds, into media/cards/glyphs/
+    cmds:
+      - uv run --locked python -m ecmedia.card_scenes
+
+  site:communication:
+    desc: Build the website on communication; open build/site-communication/index.html
+    cmds:
+      - task: cards
+      - task: poster
+      - task: book
+      - uv run --locked python -m ecmedia.site communication
+
+  site:elegance:
+    desc: Build the website on elegant design; open build/site-elegance/index.html
+    cmds:
+      - task: poster
+      - task: book
+      - uv run --locked python -m ecmedia.site elegance
+
+  measure:
+    desc: Print how much the principles compress the patterns and tactics, from their links
+    cmds:
+      - uv run --locked python -m kbcheck.spectrum
+
+  poster:draw:
+    desc: Draw the two posters as SVG in media/poster/, the elements from the data
+    cmds:
+      - uv run --locked python -m ecmedia.poster_gaps
+      - uv run --locked python -m ecmedia.poster_place
+
+  poster:
+    desc: Render both posters to PDF at A2 and at US Letter, into build/poster/ (needs rsvg-convert)
+    sources: [media/poster/*.svg]
+    cmds:
+      - mkdir -p build/poster
+      - for: [communication, elegance]
+        cmd: rsvg-convert -f pdf --page-width 420mm --page-height 594mm -w 420mm -a media/poster/{{.ITEM}}.svg -o build/poster/{{.ITEM}}-a2.pdf
+      - for: [communication, elegance]
+        cmd: rsvg-convert -f pdf --page-width 8.5in --page-height 11in -w 7.5in -a --left 0.5in --top 0.2in media/poster/{{.ITEM}}.svg -o build/poster/{{.ITEM}}-letter.pdf
+
+  book:figures:
+    desc: Draw the figures of both books into media/book/<folder>/figures/
+    cmds:
+      - uv run --locked python -m ecmedia.book figures
+
+  book:
+    desc: Build both books to build/book/<folder>.pdf (needs pandoc and typst)
+    cmds:
+      - uv run --locked python -m ecmedia.book pdf
+
+  mismatch:run:
+    desc: Run experiment 11 with both small language models, on the CPU (about 4 hours; needs 4 GB of free memory, and downloads 1.7 GB once)
+    cmds:
+      - for: ["Qwen/Qwen2.5-0.5B", "HuggingFaceTB/SmolLM2-360M"]
+        cmd: uv run --locked --group lm python -m mismatch.run {{.ITEM}} experiments/data/11-mismatched-models/{{base .ITEM}}.json
+
+  mismatch:report:
+    desc: Compute experiment 11's results from its raw numbers
+    cmds:
+      - for: ["Qwen2.5-0.5B", "SmolLM2-360M"]
+        cmd: uv run --locked python -m mismatch.report experiments/data/11-mismatched-models/{{.ITEM}}.json
+
+  mismatch:validate:
+    desc: Check experiment 11's count of rivals with ten times as many drawn messages (about 20 minutes)
+    cmds:
+      - uv run --locked --group lm python -m mismatch.validate experiments/data/11-mismatched-models/Qwen2.5-0.5B.json
+
+  video:install:
+    desc: Install Manim into build/manim-env with conda (no root); it needs LaTeX and dvisvgm on the machine
+    status: [test -x build/manim-env/bin/manim]
+    cmds:
+      - conda env create -y -q -p build/manim-env -f media/video/manim.yml
+
+  video:manim:
+    desc: Build the video on communication with Manim into build/video/; only the scenes that changed are drawn again
+    env: {PYTHONPATH: src}
+    cmds:
+      - PATH="$PWD/build/manim-env/bin:$PATH" python -m ecmedia.manim_film {{.CLI_ARGS}}
+
+  video:voice:
+    desc: Put the recorded voice under the films in build/video/ that `video:manim` made
+    cmds:
+      - uv run --locked python -m ecmedia.film_voice add build/video/communication-film.mp4 build/video/communication-film-captions.mp4

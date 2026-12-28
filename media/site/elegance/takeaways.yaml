@@ -1,0 +1,21 @@
+# What a visitor can take away, in page order. media/site/communication/takeaways.yaml explains the
+# fields.
+- kind: Skill for your AI
+  title: Clean data visualization
+  text: "Your AI reads it before it draws a visualization."
+  picture: {robot: chart}
+  links:
+    - {label: See and download the skill, href: skill/index.html}
+- kind: Poster
+  title: A poster
+  text: "Our numbers, the Tube map and the periodic table."
+  picture: {image: poster.webp, alt: "The poster, and a part of it in large: a made-up city with tangled train lines, and the same city as Beck would draw it."}
+  links:
+    - {label: "Print it big, on A2", file: poster/elegance-a2.pdf, save_as: the-faithful-map-poster-a2.pdf, task: poster, if_missing: stop}
+    - {label: Print it on US Letter, file: poster/elegance-letter.pdf, save_as: the-faithful-map-poster-letter.pdf, task: poster, if_missing: stop}
+- kind: Book
+  title: "A book: The Faithful Map"
+  text: "The stories behind good and bad visualizations."
+  picture: {image: book.webp, alt: "The cover of The Faithful Map and two of its pages: the road from wood, shells, fat and sea water to a bar of soap, and the letters of the Korean alphabet beside the parts of the mouth that they picture."}
+  links:
+    - {label: Read the book (PDF), file: book/faithful-map.pdf, save_as: the-faithful-map.pdf, task: book, if_missing: stop}

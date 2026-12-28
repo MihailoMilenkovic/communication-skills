@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="840" viewBox="0 0 960 840" style="font-family: 'Noto Sans', sans-serif;">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b4451"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="840" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="480" y="50" text-anchor="middle" font-size="30" font-weight="700" fill="#1d2430">How a refund works</text>
+  <text x="480" y="80" text-anchor="middle" font-size="16" fill="#5a6470">Start at step 1 and follow the arrows.</text>
+
+  <!-- Connectors: main column -->
+  <g stroke="#3b4451" stroke-width="2" fill="none">
+    <line x1="460" y1="170" x2="460" y2="200" marker-end="url(#ah)"/>
+    <line x1="270" y1="230" x2="240" y2="230" marker-end="url(#ah)"/>
+    <path d="M128 270 V430 H270" marker-end="url(#ah)"/>
+    <line x1="460" y1="260" x2="460" y2="300" marker-end="url(#ah)"/>
+    <line x1="650" y1="330" x2="690" y2="330" marker-end="url(#ah)"/>
+    <line x1="460" y1="360" x2="460" y2="400" marker-end="url(#ah)"/>
+    <line x1="460" y1="460" x2="460" y2="495"/>
+    <line x1="170" y1="495" x2="760" y2="495"/>
+    <line x1="170" y1="495" x2="170" y2="530" marker-end="url(#ah)"/>
+    <line x1="460" y1="495" x2="460" y2="530" marker-end="url(#ah)"/>
+    <line x1="760" y1="495" x2="760" y2="530" marker-end="url(#ah)"/>
+    <line x1="170" y1="650" x2="170" y2="690"/>
+    <line x1="460" y1="650" x2="460" y2="690"/>
+    <line x1="760" y1="650" x2="760" y2="690"/>
+    <line x1="170" y1="690" x2="760" y2="690"/>
+    <line x1="460" y1="690" x2="460" y2="718" marker-end="url(#ah)"/>
+  </g>
+
+  <!-- Edge labels -->
+  <g font-size="14" font-weight="700" fill="#3b4451">
+    <text x="255" y="224" text-anchor="middle">Yes</text>
+    <text x="474" y="284">No</text>
+    <text x="670" y="324" text-anchor="middle">Yes</text>
+    <text x="474" y="384">No</text>
+  </g>
+
+  <!-- 1. Start -->
+  <rect x="270" y="110" width="380" height="60" rx="10" fill="#f1f3f5" stroke="#5a6470" stroke-width="2"/>
+  <text x="460" y="146" text-anchor="middle" font-size="18" font-weight="600" fill="#1d2430">1  Customer asks for a refund</text>
+
+  <!-- 2. Damaged? -->
+  <rect x="270" y="200" width="380" height="60" rx="10" fill="#fff4d6" stroke="#c9a227" stroke-width="2"/>
+  <text x="460" y="236" text-anchor="middle" font-size="18" font-weight="600" fill="#1d2430">2  Is the item damaged?</text>
+
+  <!-- 2a. Damaged yes: photo first -->
+  <rect x="16" y="190" width="224" height="80" rx="10" fill="#e3eefb" stroke="#3a6ea5" stroke-width="2"/>
+  <text x="128" y="222" text-anchor="middle" font-size="15" fill="#1d2430">Ask for a photo first.</text>
+  <text x="128" y="244" text-anchor="middle" font-size="15" fill="#1d2430">The date does not matter.</text>
+
+  <!-- 3. Older than 30 days? -->
+  <rect x="270" y="300" width="380" height="60" rx="10" fill="#fff4d6" stroke="#c9a227" stroke-width="2"/>
+  <text x="460" y="336" text-anchor="middle" font-size="18" font-weight="600" fill="#1d2430">3  Order older than 30 days?</text>
+
+  <!-- 3a. Too old: no refund -->
+  <rect x="690" y="290" width="250" height="80" rx="10" fill="#fbe3e3" stroke="#b5483b" stroke-width="2"/>
+  <text x="815" y="322" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2430">No refund.</text>
+  <text x="815" y="344" text-anchor="middle" font-size="15" fill="#1d2430">Offer a voucher.</text>
+
+  <!-- 4. Amount -->
+  <rect x="270" y="400" width="380" height="60" rx="10" fill="#e3eefb" stroke="#3a6ea5" stroke-width="2"/>
+  <text x="460" y="436" text-anchor="middle" font-size="18" font-weight="600" fill="#1d2430">4  How much is the refund?</text>
+
+  <!-- 4a. Under 50 EUR -->
+  <rect x="40" y="530" width="260" height="120" rx="10" fill="#e3eefb" stroke="#3a6ea5" stroke-width="2"/>
+  <text x="170" y="566" text-anchor="middle" font-size="18" font-weight="700" fill="#1d2430">Under 50 EUR</text>
+  <text x="170" y="594" text-anchor="middle" font-size="15" fill="#1d2430">Support refunds</text>
+  <text x="170" y="614" text-anchor="middle" font-size="15" fill="#1d2430">right away.</text>
+
+  <!-- 4b. 50 to 500 EUR -->
+  <rect x="330" y="530" width="260" height="120" rx="10" fill="#efe7fa" stroke="#7a4fb0" stroke-width="2"/>
+  <text x="460" y="566" text-anchor="middle" font-size="18" font-weight="700" fill="#1d2430">50 to 500 EUR</text>
+  <text x="460" y="594" text-anchor="middle" font-size="15" fill="#1d2430">Team lead approves.</text>
+
+  <!-- 4c. Over 500 EUR -->
+  <rect x="620" y="530" width="280" height="120" rx="10" fill="#efe7fa" stroke="#7a4fb0" stroke-width="2"/>
+  <text x="760" y="566" text-anchor="middle" font-size="18" font-weight="700" fill="#1d2430">Over 500 EUR</text>
+  <text x="760" y="594" text-anchor="middle" font-size="15" fill="#1d2430">Finance approves.</text>
+  <text x="760" y="614" text-anchor="middle" font-size="15" fill="#1d2430">Takes 3 days.</text>
+
+  <!-- 5. Money goes back -->
+  <rect x="250" y="718" width="420" height="100" rx="10" fill="#e2f4e8" stroke="#2e7d4f" stroke-width="2"/>
+  <text x="460" y="752" text-anchor="middle" font-size="18" font-weight="700" fill="#1d2430">5  Money goes back</text>
+  <text x="460" y="778" text-anchor="middle" font-size="15" fill="#1d2430">Bank: 5 working days</text>
+  <text x="460" y="800" text-anchor="middle" font-size="15" fill="#1d2430">Gift card: same day</text>
+</svg>

@@ -1,0 +1,8 @@
+# The references of the page, by the name that a text cites, as in [@newton]. The build numbers them
+# in the order of the page (`ecmedia.site.references`). `more` holds our data and our longer pages.
+newton:
+  author: Newton, E. L.
+  year: 1990
+  title: The rocky road from actions to intentions
+  href: https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1990-newton.pdf
+  note: Our numbers are from Table 1 of this thesis.

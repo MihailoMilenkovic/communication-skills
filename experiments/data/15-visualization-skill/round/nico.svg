@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" font-family='"Noto Sans", sans-serif'>
+  <rect width="1000" height="610" fill="#ffffff"/>
+  <text x="24" y="44" font-size="26" font-weight="700" fill="#111111">Move in at week 13, if the windows arrive in time</text>
+  <text x="24" y="72" font-size="15" fill="#555555">Renovation timeline in weeks. Each bar covers both of its end weeks.</text>
+
+  <!-- holidays: week 7 -->
+  <rect x="600" y="140" width="50" height="390" fill="#f1f1f1"/>
+
+  <!-- week numbers -->
+  <text x="24" y="128" font-size="13" fill="#666666">week</text>
+  <g font-size="13" fill="#666666" text-anchor="middle">
+    <text x="325" y="128">1</text>
+    <text x="375" y="128">2</text>
+    <text x="425" y="128">3</text>
+    <text x="475" y="128">4</text>
+    <text x="525" y="128">5</text>
+    <text x="575" y="128">6</text>
+    <text x="625" y="128">7</text>
+    <text x="675" y="128">8</text>
+    <text x="725" y="128">9</text>
+    <text x="775" y="128">10</text>
+    <text x="825" y="128">11</text>
+    <text x="875" y="128">12</text>
+    <text x="925" y="128">13</text>
+  </g>
+
+  <!-- Row 1: Scaffold, weeks 1 to 8 -->
+  <text x="24" y="178" font-size="15" font-weight="600" fill="#111111">Scaffold</text>
+  <rect x="300" y="161" width="400" height="24" rx="3" fill="#334155"/>
+  <text x="500" y="178" font-size="13" fill="#ffffff" text-anchor="middle">1 to 8</text>
+
+  <!-- Row 2: Roof, weeks 2 to 4 -->
+  <text x="24" y="224" font-size="15" font-weight="600" fill="#111111">Roof</text>
+  <rect x="350" y="207" width="150" height="24" rx="3" fill="#334155"/>
+  <text x="425" y="224" font-size="13" fill="#ffffff" text-anchor="middle">2 to 4</text>
+
+  <!-- Row 3: Wiring, weeks 3 to 5 -->
+  <text x="24" y="270" font-size="15" font-weight="600" fill="#111111">Wiring</text>
+  <rect x="400" y="253" width="150" height="24" rx="3" fill="#334155"/>
+  <text x="475" y="270" font-size="13" fill="#ffffff" text-anchor="middle">3 to 5</text>
+
+  <!-- Row 4: Windows, weeks 5 to 6, delivery not confirmed -->
+  <text x="24" y="316" font-size="15" font-weight="600" fill="#c2410c">Windows</text>
+  <rect x="500" y="299" width="100" height="24" rx="3" fill="#fde7cf" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="550" y="316" font-size="13" fill="#9a3412" text-anchor="middle">5 to 6</text>
+  <text x="612" y="316" font-size="13" fill="#9a3412">delivery not confirmed</text>
+
+  <!-- Row 5: Plaster, week 8, after wiring and windows -->
+  <text x="24" y="362" font-size="15" font-weight="600" fill="#111111">Plaster</text>
+  <text x="24" y="378" font-size="12" fill="#666666">after wiring and windows</text>
+  <rect x="650" y="345" width="50" height="24" rx="3" fill="#334155"/>
+  <text x="675" y="362" font-size="13" fill="#ffffff" text-anchor="middle">8</text>
+
+  <!-- Row 6: Floor, weeks 9 to 10 -->
+  <text x="24" y="408" font-size="15" font-weight="600" fill="#111111">Floor</text>
+  <rect x="700" y="391" width="100" height="24" rx="3" fill="#334155"/>
+  <text x="750" y="408" font-size="13" fill="#ffffff" text-anchor="middle">9 to 10</text>
+
+  <!-- Row 7: Paint, weeks 10 to 11 -->
+  <text x="24" y="454" font-size="15" font-weight="600" fill="#111111">Paint</text>
+  <rect x="750" y="437" width="100" height="24" rx="3" fill="#334155"/>
+  <text x="800" y="454" font-size="13" fill="#ffffff" text-anchor="middle">10 to 11</text>
+
+  <!-- Row 8: Kitchen, weeks 11 to 12 -->
+  <text x="24" y="500" font-size="15" font-weight="600" fill="#111111">Kitchen</text>
+  <rect x="800" y="483" width="100" height="24" rx="3" fill="#334155"/>
+  <text x="850" y="500" font-size="13" fill="#ffffff" text-anchor="middle">11 to 12</text>
+
+  <!-- Move in: start of week 13 -->
+  <line x1="900" y1="140" x2="900" y2="530" stroke="#111111" stroke-width="2"/>
+
+  <text x="625" y="552" font-size="12" fill="#666666" text-anchor="middle">holidays, no work</text>
+  <text x="900" y="552" font-size="13" font-weight="700" fill="#111111" text-anchor="middle">move in, week 13</text>
+
+  <text x="24" y="590" font-size="12" fill="#666666">Source: the schedule as given. Windows delivery is not confirmed yet. Plaster starts only after wiring and windows.</text>
+</svg>

@@ -1,0 +1,960 @@
+# The spoken words of "What if the decoder isn't you?".
+#
+# These words are the source of the captions and of the timing. A paragraph is a list of
+# sentences, and each `id` is what the drawings cue on. `seconds` on a sentence replaces the
+# estimated length with the measured length of a voice; `rest` is a silence after it.
+title: What if the decoder isn't you?
+sections:
+  - name: One word
+    paragraphs:
+      - - id: lost-queen
+          seconds: 6.360
+          say: 'One copy of a small AI plays a man at a chess tournament. It texts his wife that he''s lost his queen.'
+        - id: every-bit
+          seconds: 5.870
+          say: 'Another copy plays the wife. Every bit of the message arrives, and she reads that he''s leaving for New York.'
+        - id: nothing-broke
+          seconds: 1.110
+          say: Nothing broke on the way.
+          rest: 0.5
+      - - id: twice
+          seconds: 6.510
+          say: 'Both of them are the same little language model, a program that guesses the next word. It''s running twice.'
+        - id: writes
+          seconds: 2.860
+          say: The one on the left writes for a man at a chess tournament.
+        - id: told
+          seconds: 3.660
+          say: It's been told that he's in the final, and that she's at home, waiting for news.
+        - id: reads
+          seconds: 1.820
+          say: The one on the right reads for her.
+        - id: one-word
+          seconds: 4.040
+          say: It's been told exactly the same, except that I've changed one word.
+        - id: semifinal
+          seconds: 1.470
+          say: It thinks he's in the semifinal.
+      - - id: texts
+          seconds: 4.550
+          say: He texts her, I lost my queen, but I think I can still win.
+        - id: squeezes
+          seconds: 5.680
+          say: The left one squeezes that down to fifty-six bits, fifty-six zeros and ones, which
+            is very good.
+        - id: unpacks
+          seconds: 3.860
+          say: The one on the right, the decoder, unpacks them, and gets this.
+        - id: new-york
+          seconds: 1.700
+          say: I'm leaving for New York City tomorrow.
+      - - id: no-error
+          seconds: 1.420
+          say: There's no error message.
+        - id: go-looking
+          seconds: 3.230
+          say: She'd have to go looking to find out that anything was wrong.
+        - id: like-people
+          seconds: 2.960
+          say: 'The same thing happens between people, all the time.'
+      - - id: series
+          seconds: 8.410
+          say: The machine is the one from Compression is Intelligence, Grant Sanderson's series on
+            3Blue1Brown, and you don't need to have seen it to follow this.
+        - id: same-ends
+          seconds: 5.310
+          say: It runs the same model at both ends, fed with the same story, and then it works perfectly.
+        - id: different-ends
+          seconds: 7.850
+          say: The theory behind it needs the two ends to be the same, and I want to know what's left
+            when they're different, because nobody I talk to has exactly my head.
+        - id: how-little
+          seconds: 2.930
+          say: So how little can I say, and still have you understand me?
+          rest: 0.6
+  - name: Lunch by the bit
+    paragraphs:
+      - - id: pencil
+          seconds: 5.940
+          say: 'There''s a simpler place to start than a chess game. All I need is a pencil and the menu of a canteen.'
+      - - id: mondays
+          seconds: 2.550
+          say: On Mondays the canteen sells pizza half the time.
+        - id: others
+          seconds: 4.050
+          say: A quarter of the time I have soup, an eighth salad, an eighth fish.
+        - id: by-the-bit
+          seconds: 3.560
+          say: I want to text you what I had, in zeros and ones, and I pay for each bit.
+        - id: short-name
+          seconds: 1.940
+          say: So the common thing gets the short name.
+        - id: name-pizza
+          seconds: 1.230
+          say: Pizza is zero.
+        - id: name-soup
+          seconds: 0.770
+          say: Soup's one zero.
+        - id: name-rest
+          seconds: 3.050
+          say: Salad's one one zero, and fish is one one one.
+        - id: no-commas
+          seconds: 3.620
+          say: None of these is the beginning of another, so I can write a whole week without commas.
+          rest: 0.8
+      - - id: costs
+          seconds: 5.990
+          say: Something that happens half the time costs one bit, and something that happens a quarter
+            of the time costs two.
+        - id: halve
+          seconds: 2.790
+          say: Halve the chance and the name gets one longer.
+        - id: log
+          seconds: 5.620
+          say: So something with probability p costs log base two of one over p, which just counts
+            the halvings.
+        - id: nearly-free
+          seconds: 2.260
+          say: If you nearly expected it, it's nearly free.
+      - - id: average
+          seconds: 4.970
+          say: On average that's one bit half the time, two bits a quarter of the time, three for
+            the rest.
+        - id: one-seventy-five
+          seconds: 1.400
+          say: One and three quarters.
+        - id: entropy
+          seconds: 7.520
+          say: That's the entropy, written H, and Claude Shannon showed in 1948 that no code that
+            works without commas can do better on average.
+          rest: 0.8
+      - - id: fridays
+          seconds: 2.190
+          say: On Fridays it's the other way round.
+        - id: friday-menu
+          seconds: 5.060
+          say: Fish half the time, then salad, then soup and pizza an eighth each.
+        - id: other-list
+          seconds: 3.530
+          say: Still one and three quarters, with a different list of names.
+      - - id: which-day
+          seconds: 1.640
+          say: And we both know what day it is.
+        - id: day-unknown
+          seconds: 10.040
+          say: If all we knew was that it's a Monday or a Friday, as likely one as the other, we'd
+            only have the average of the two menus, and the entropy of that is one point nine five
+            bits.
+        - id: day-known
+          seconds: 2.990
+          say: Knowing the day brings that back down to one and three quarters.
+        - id: x-is
+          seconds: 1.380
+          say: Call what I want to tell you X.
+        - id: k-is
+          seconds: 1.940
+          say: And call what you already know K.
+        - id: write-h
+          seconds: 2.930
+          say: Then what's left to say is written H of X given K.
+        - id: conditional
+          seconds: 4.400
+          say: It's the average surprise that's left once you know K, and it's called conditional
+            entropy.
+      - - id: ever-read
+          seconds: 2.660
+          say: But K can also be everything you've ever read.
+          rest: 0.6
+      - - id: both-friday
+          seconds: 3.780
+          say: Now suppose it's Monday and we both think it's Friday.
+        - id: three-bit-name
+          seconds: 3.830
+          say: Pizza happens half the time and it's got a three-bit name.
+        - id: bill
+          seconds: 4.030
+          say: The bill goes up to two and five eighths, seven eighths of a bit too much.
+      - - id: excess
+          seconds: 4.310
+          say: That excess has a name too, the Kullback-Leibler divergence.
+        - id: p-and-q
+          seconds: 3.590
+          say: It measures how far what the two of us believe is from what really happens.
+          rest: 0.4
+      - - id: fine
+          seconds: 1.560
+          say: But the message is fine.
+        - id: look-up
+          seconds: 4.750
+          say: I had pizza, I send one one one, you look it up and you read pizza.
+        - id: some-bits
+          seconds: 1.730
+          say: All it cost us was some bits.
+      - - id: only-surprise
+          seconds: 6.340
+          say: 'So this suggests an answer. You work out what they already know, and send only the surprise.'
+        - id: guess-badly
+          seconds: 7.410
+          say: If you guess badly you pay more, sometimes a lot more, but it still gets there, as
+            long as you haven't ruled anything out as impossible.
+        - id: assumption
+          seconds: 3.020
+          say: 'And all of that rests on one assumption, that I know what you know.'
+          rest: 1.6
+  - name: You think it's Friday
+    paragraphs:
+      - - id: i-know
+          seconds: 1.420
+          say: I know it's Monday.
+        - id: you-think
+          seconds: 0.850
+          say: You think it's Friday.
+      - - id: send-zero
+          seconds: 2.310
+          say: I had pizza, so I send zero.
+        - id: you-look-up
+          seconds: 1.790
+          say: You look up zero, and you read fish.
+        - id: have-soup
+          seconds: 2.950
+          say: I have soup, one zero, and you read salad.
+        - id: whole-week
+          seconds: 3.600
+          say: A whole week goes across, and every lunch comes out wrong.
+          rest: 1.0
+        - id: both-wrong
+          seconds: 2.770
+          say: When we were both wrong it cost us seven eighths of a bit.
+        - id: only-you
+          seconds: 3.000
+          say: Now only you are wrong, and nothing gets through at all.
+      - - id: cant-tell
+          seconds: 2.320
+          say: 'And you can''t tell that anything is wrong.'
+        - id: never-come
+          seconds: 2.840
+          say: You never come to a row of digits that isn't on your list.
+        - id: strip-again
+          seconds: 2.090
+          say: Draw the whole list as one line.
+        - id: took-half
+          seconds: 5.480
+          say: Pizza takes half of it, soup a quarter, the other two an eighth each, and it's full.
+        - id: a-hole
+          seconds: 6.160
+          say: If there were a row of digits that meant nothing, that would be a hole in the line,
+            and I could've used it to make some name shorter.
+        - id: without-waste
+          seconds: 3.580
+          say: So in a code without waste, whatever you send means something.
+      - - id: with-sentences
+          seconds: 2.340
+          say: The language model does this with sentences.
+        - id: cuts-line
+          seconds: 4.150
+          say: It cuts up the line from zero to one by what it thinks the next word will be.
+        - id: likely-wide
+          seconds: 2.030
+          say: Likely words get wide slices.
+        - id: word-i
+          seconds: 5.050
+          say: The first word is I, so I go into that slice, and it's cut up again, for the word after
+            that.
+        - id: and-again
+          seconds: 1.240
+          say: And again.
+        - id: thin-slice
+          seconds: 11.180
+          say: By the end I'm in a very thin slice, as wide as all those probabilities multiplied
+            together. What I send is a needle that points into it, and the thinner the slice, the
+            more bits that takes.
+        - id: same-bill
+          seconds: 3.710
+          say: It's the same bill as in the canteen, one more bit for every halving.
+          rest: 0.5
+      - - id: same-cuts
+          seconds: 5.120
+          say: The one on the other end makes the same cuts, looks where the needle is and reads off
+            the words.
+        - id: have-to-be
+          seconds: 1.920
+          say: But they have to be the same cuts.
+        - id: by-a-hair
+          seconds: 3.580
+          say: If she thinks it's the semifinal, then all of the cuts move by a hair.
+        - id: bits-fine
+          seconds: 4.480
+          say: The slice that the needle has to hit is far thinner than a hair, so a hair is plenty.
+        - id: next-door
+          seconds: 5.130
+          say: Somewhere it lands in the slice next door, and from that word on she's cutting up something
+            else entirely.
+          rest: 1.2
+      - - id: why-english
+          seconds: 3.660
+          say: What I didn't get at first is why it comes out as English at all.
+        - id: sender-away
+          seconds: 1.480
+          say: Take the sender away.
+        - id: toss-coin
+          seconds: 3.280
+          say: Toss a coin a few dozen times and give that to the decoder.
+        - id: random-point
+          seconds: 1.950
+          say: That's a random point on the line.
+        - id: chance-lands
+          seconds: 5.310
+          say: The chance that it lands in a slice is the width of the slice, and that's how likely
+            she thinks the word is.
+        - id: random-sample
+          seconds: 3.220
+          say: So what she reads out is a random sample from her own model.
+        - id: savings-bank
+          seconds: 4.260
+          say: One listener had been told about a woman who works in a savings bank, where the manager
+            was late.
+        - id: coin-writes
+          seconds: 6.250
+          say: 'And out of pure coin tosses it writes: hello my co-worker, I''m late, should we meet
+            and ask the manager where is he?'
+          rest: 0.8
+        - id: like-tosses
+          seconds: 2.770
+          say: And well squeezed bits look a lot like coin tosses.
+        - id: any-pattern
+          seconds: 3.330
+          say: If there were a pattern left in them, you'd have squeezed that out too.
+        - id: own-expectations
+          seconds: 3.970
+          say: So once the two are out of step, she's more or less reading her own expectations.
+      - - id: thirteen
+          seconds: 5.500
+          say: I wrote thirteen messages, with a story for each side, before I'd run anything.
+        - id: ten-three
+          seconds: 5.880
+          say: In ten of them, the two sides know quite different stories, and in three a single word's
+            changed.
+        - id: all-arrive
+          seconds: 3.120
+          say: With the same story on both sides, all thirteen arrive.
+        - id: none-do
+          seconds: 2.150
+          say: With different stories, none do.
+        - id: a-mess
+          seconds: 2.940
+          say: Some of what comes out is a mess, it's a small model.
+        - id: this-one
+          seconds: 0.820
+          say: But look at this one.
+        - id: hospital
+          seconds: 5.310
+          say: 'A woman''s mother is in hospital, and he writes: it''s not the heart, so she can come
+            home tomorrow.'
+        - id: used-car
+          seconds: 2.580
+          say: The one who reads it thinks they're buying a used car.
+        - id: volvo
+          seconds: 3.390
+          say: And she gets, you might call me, I know somebody with a Volvo.
+          rest: 0.8
+      - - id: three-surprised
+          seconds: 6.090
+          say: It was the three with one word changed that surprised me, because there the two models
+            hardly disagree.
+        - id: any-word
+          seconds: 9.370
+          say: In the chess one, take any word in the language, at any point in the sentence. If one
+            model gives it a chance of six per cent, the other still gives it about two.
+      - - id: shannon-noticed
+          seconds: 5.150
+          say: Claude Shannon knew how much it asks for, to have the same head at both ends.
+        - id: twin
+          seconds: 12.690
+          say: 'In 1951 he describes how you''d rebuild a text from somebody''s guesses, and he says
+            you need an identical twin of the person who guessed, and then in brackets: who must be
+            mathematically, not just biologically, identical.'
+          rest: 0.6
+      - - id: people-too
+          seconds: 1.170
+          say: People do this too.
+        - id: newton
+          seconds: 9.290
+          say: In 1990 Elizabeth Newton, for her PhD at Stanford, had people tap out well-known songs
+            with a finger, and guess how often the listener would get the song.
+        - id: half-they-said
+          seconds: 1.540
+          say: About half the time, they said.
+        - id: three-of
+          seconds: 1.930
+          say: It was three out of a hundred and twenty.
+          rest: 0.8
+        - id: hear-tune
+          seconds: 3.420
+          say: When you tap, you hear the tune, and you can't not hear it.
+        - id: own-k
+          seconds: 6.070
+          say: You work out what's left to say from K, from what they already know. But the K you
+            use is your own, not theirs.
+          rest: 1.2
+  - name: The price of not knowing
+    paragraphs:
+      - - id: cant-see
+          seconds: 2.250
+          say: So I can't see into your head.
+        - id: dont-need
+          seconds: 1.320
+          say: Sometimes I don't need to.
+      - - id: three-bits
+          seconds: 2.040
+          say: Say I've got three bits.
+        - id: your-copy
+          seconds: 4.390
+          say: You've got a copy of them, and it may have one mistake in it, or none.
+        - id: four-cases
+          seconds: 6.290
+          say: If I could see yours, there'd be four cases, no mistake, or one in the first, second
+            or third place.
+        - id: two-bits
+          seconds: 2.010
+          say: To tell you which of the four takes two bits.
+      - - id: still-two
+          seconds: 2.310
+          say: I can't see yours, and it still takes two.
+        - id: corners
+          seconds: 7.070
+          say: There are eight strings of three bits. Put them on the corners of a cube, and pair
+            each one with the corner opposite.
+        - id: which-pair
+          seconds: 2.700
+          say: I send you which pair, that's one of four.
+          rest: 0.6
+        - id: all-three
+          seconds: 2.910
+          say: The two ends of a pair differ in all three places.
+        - id: at-least-two
+          seconds: 4.460
+          say: Your copy is at most one step from mine, so it's at least two from the other end.
+        - id: nearer
+          seconds: 2.410
+          say: You take the nearer one, and you're right.
+        - id: never-found
+          seconds: 1.540
+          say: And I never found out what you had.
+          rest: 0.8
+      - - id: degrees
+          seconds: 7.530
+          say: The same trick works with something ordinary. It's twenty-three degrees where I am,
+            and you live near enough to know that to within four degrees.
+        - id: last-digit
+          seconds: 3.160
+          say: So I only send you the last digit, three.
+        - id: take-near
+          seconds: 3.040
+          say: It can't be thirteen or thirty-three, so you take twenty-three.
+          rest: 0.6
+        - id: slepian
+          seconds: 8.070
+          say: 'David Slepian and Jack Wolf proved in 1973 that this works in general: on long messages,
+            not seeing what you have costs me practically nothing.'
+      - - id: at-most-one
+          seconds: 3.200
+          say: But we both had to know that you're at most four degrees off.
+        - id: if-two
+          seconds: 3.530
+          say: If you think it's about twelve, you take thirteen, and you're quite sure.
+        - id: agree-disagree
+          seconds: 2.660
+          say: So we do have to agree about how much we disagree.
+          rest: 0.6
+      - - id: juba
+          seconds: 8.350
+          say: In 2011 Brendan Juba, Adam Kalai, Sanjeev Khanna and Madhu Sudan asked what's still
+            possible when you know even less.
+        - id: dont-know
+          seconds: 1.370
+          say: I don't know what you believe.
+        - id: some-factor
+          seconds: 4.080
+          say: All I know is that your chances and mine aren't further apart than some factor.
+        - id: alpha
+          seconds: 0.860
+          say: Call it alpha.
+        - id: if-alpha-two
+          seconds: 5.670
+          say: If alpha's two, then whatever I might mean, you find it at least half as likely as
+            I do, and at most twice.
+      - - id: share-language
+          seconds: 2.330
+          say: Say we share a language, a made-up one.
+        - id: coin-strings
+          seconds: 5.170
+          say: Everything I could ever mean has been given its own long string of coin tosses, and
+            we've both got the list.
+        - id: send-beginning
+          seconds: 1.920
+          say: I send you the beginning of the string.
+        - id: ambiguous
+          seconds: 6.320
+          say: If it's short, plenty of other meanings begin the same way, so it's ambiguous, and
+            you take whichever of them you find the likeliest.
+        - id: throws-out
+          seconds: 2.590
+          say: Every bit I add throws out about half of the rest.
+      - - id: how-long
+          seconds: 0.960
+          say: So how long do I go on?
+        - id: for-a-twin
+          seconds: 4.210
+          say: For a twin, I'd stop as soon as the thing I mean is the likeliest one left.
+        - id: on-your-side
+          seconds: 5.080
+          say: But you may find what I mean half as likely as I do, and its best rival twice as likely.
+        - id: beats-by
+          seconds: 6.220
+          say: Together that's a factor of four, alpha squared, so I keep going until my meaning beats
+            every rival by that much.
+        - id: worst-case
+          seconds: 2.950
+          say: Then even in the worst case mine still comes out ahead.
+        - id: get-it-right
+          seconds: 4.720
+          say: I'll call that the safe rule. You get it right, every time, and I never learned what
+            you believe.
+          rest: 0.8
+      - - id: what-cost
+          seconds: 3.330
+          say: So what does it cost, not to know what you believe?
+        - id: twin-two
+          seconds: 3.970
+          say: 'To tell a twin that we got the flat, two bits would''ve been enough.'
+        - id: you-four
+          seconds: 1.160
+          say: With you, it's four.
+          rest: 0.5
+      - - id: price
+          seconds: 2.820
+          say: Those two extra bits are the price of not being twins.
+        - id: doubles
+          seconds: 7.130
+          say: 'And it grows slowly: every time alpha doubles, so every time we may be twice as far
+            apart, it''s two bits more.'
+          rest: 0.5
+        - id: braverman
+          seconds: 5.960
+          say: In 2019 Mark Braverman and Juba showed that you can't really bargain it down, not if
+            it has to work every time.
+      - - id: tried-it
+          seconds: 6.240
+          say: I tried the safe rule on the thirteen messages, word by word, and the sender's told
+            nothing about the other side.
+      - - id: alpha-one
+          seconds: 4.680
+          say: With alpha at one, he takes her for his twin, and he stops as soon as it's clear to
+            him.
+        - id: two-arrive
+          seconds: 1.480
+          say: Two of them arrive.
+        - id: the-feds
+          seconds: 4.030
+          say: The one from the hospital comes out as, it's not the feds, so she can buy a Volvo.
+      - - id: alpha-four-ten
+          seconds: 4.480
+          say: With alpha at four, most of them arrive, but there's one that worries me.
+        - id: moving-house
+          seconds: 5.460
+          say: He's moving house, and he writes, the piano is stuck, can you come down and help?
+        - id: the-plan
+          seconds: 3.950
+          say: She reads, the plan is stuck, can you come down and help?
+        - id: notice-volvo
+          seconds: 4.150
+          say: 'You''d notice that the Volvo is wrong. You probably wouldn''t notice the plan.'
+          rest: 0.4
+        - id: alpha-eight
+          seconds: 6.870
+          say: At eight, all thirteen get through, which was partly luck, because on one word the
+            two are further apart than that.
+      - - id: not-cheap
+          seconds: 3.770
+          say: And it isn't cheap, it's nearly three times what twins would need.
+          rest: 0.4
+      - - id: simpler
+          seconds: 1.660
+          say: There's something much simpler.
+        - id: both-forget
+          seconds: 5.870
+          say: Both sides forget their own story, and use only what they're sure they share, which
+            is ordinary English.
+        - id: few-more
+          seconds: 4.690
+          say: Then everything arrives too, and it takes only about eight bits more than twins would.
+          rest: 0.6
+      - - id: bigger-test
+          seconds: 7.590
+          say: Thirteen isn't many, so there's a bigger test, a hundred and twenty-six messages, where
+            he knows some piece of news and she hasn't heard it.
+      - - id: people-dont
+          seconds: 1.530
+          say: And people don't send coin tosses.
+        - id: leave-out
+          seconds: 1.370
+          say: They leave out words.
+        - id: drops-word
+          seconds: 3.910
+          say: So here he leaves a word out if it's the one he'd have guessed himself.
+        - id: fills-hole
+          seconds: 6.310
+          say: She fills the hole with her own first guess, and an oven that should be twenty degrees
+            lower is set twenty minutes lower.
+          rest: 1.4
+        - id: four-in-five
+          seconds: 2.040
+          say: About four in five come out whole.
+        - id: aunt
+          seconds: 5.700
+          say: In one of the others, two people live next door to their aunt, and she's locked herself
+            out of her flat.
+        - id: spare-key
+          seconds: 2.620
+          say: He writes, do we still have her spare key?
+          rest: 0.6
+        - id: not-heard
+          seconds: 1.380
+          say: She hasn't heard about the aunt.
+        - id: spare-room
+          seconds: 2.230
+          say: She reads, do we still have her spare room?
+          rest: 3.4
+  - name: Two numbers
+    paragraphs:
+      - - id: filled-hole
+          seconds: 2.740
+          say: 'She filled that hole with something that she was expecting.'
+          rest: 0.2
+        - id: worth-having
+          seconds: 1.720
+          say: So what's worth having in both heads?
+          rest: 0.4
+        - id: an-idea
+          seconds: 4.670
+          say: So far the message was a sentence. What if what I want to give you is an idea?
+          rest: 0.4
+        - id: rebuild-lot
+          seconds: 2.880
+          say: A good idea lets you rebuild a lot from very little.
+        - id: a-table
+          seconds: 9.330
+          say: 'The periodic table does that: if you know where an element stands, you can guess what
+            it''s like, without looking it up. So let me take the elements, and see how little I can
+            send.'
+      - - id: eighty-five
+          seconds: 3.070
+          say: Here are eighty-five of them, with seven facts about each.
+          rest: 0.4
+        - id: seven-facts
+          seconds: 11.520
+          say: How hard it pulls on electrons, how big it is, how much energy it takes to tear an
+            electron off, where it melts, where it boils, how dense it is, and the most electrons
+            it'll give away.
+        - id: numbers-595
+          seconds: 4.530
+          say: That's nearly six hundred numbers, blue where they're below the average, and yellow
+            above.
+          rest: 0.6
+      - - id: few-numbers
+          seconds: 5.880
+          say: I'd like to send you a few numbers for each element, and you rebuild the rest, though
+            it won't be exact any more.
+        - id: squared-error
+          seconds: 2.090
+          say: I'll measure how wrong you are by the squared error.
+        - id: which-one
+          seconds: 2.920
+          say: If I may send one number per element, which one?
+          rest: 0.8
+      - - id: a-point
+          seconds: 2.650
+          say: Seven facts make a point in seven dimensions.
+        - id: arrow-idea
+          seconds: 6.010
+          say: I pick a direction, an arrow through the middle, and for each element I send how far
+            along the arrow it is.
+        - id: go-that-far
+          seconds: 3.280
+          say: You've got the arrow too, so you go that far and put your guess there.
+      - - id: off-by
+          seconds: 3.170
+          say: You'll be off by the distance from the point to the line.
+        - id: right-triangle
+          seconds: 1.660
+          say: And this is a right triangle.
+          rest: 0.4
+        - id: long-side
+          seconds: 3.080
+          say: The long side is how far the element is from the middle.
+        - id: legs
+          seconds: 3.920
+          say: One leg is how far along, the other is your miss.
+        - id: pythagoras
+          seconds: 5.540
+          say: The long side's fixed, so by Pythagoras, along squared plus miss squared doesn't change.
+        - id: longest-shadow
+          seconds: 2.300
+          say: The smallest miss comes with the longest shadow.
+          rest: 0.4
+        - id: turn-arrow
+          seconds: 3.530
+          say: So turn the arrow until the cloud's shadow is as wide as it gets.
+          rest: 2.0
+      - - id: any-arrow
+          seconds: 4.290
+          say: An arrow in any old direction catches a seventh of the differences, on average.
+        - id: best-arrow
+          seconds: 2.150
+          say: The best one catches sixty per cent.
+          rest: 0.6
+      - - id: again-left
+          seconds: 3.600
+          say: Then do it again with what's left, at right angles to the first.
+        - id: twenty-two
+          seconds: 1.840
+          say: With two arrows, it's eighty-two.
+          rest: 0.6
+      - - id: as-table
+          seconds: 5.270
+          say: 'Written as a table: one number for each element, times the arrow, which is seven numbers.'
+        - id: times-table
+          seconds: 5.670
+          say: That's a multiplication table, eighty-five by seven, and it's all you can rebuild from
+            one direction.
+        - id: add-second
+          seconds: 3.050
+          say: Add the table for the second direction, and the third, and so on.
+        - id: after-seven
+          seconds: 2.290
+          say: After seven you've got the sheet back exactly.
+          rest: 0.6
+        - id: svd
+          seconds: 2.040
+          say: This is the singular value decomposition.
+          rest: 0.8
+      - - id: not-obvious
+          seconds: 2.890
+          say: It isn't obvious that this is the best you can do.
+        - id: a-pair
+          seconds: 6.330
+          say: I took the best single direction, and then the best one after that, and maybe there's
+            a pair that's better together.
+        - id: there-isnt
+          seconds: 1.540
+          say: There isn't a better one.
+          rest: 0.5
+        - id: eckart
+          seconds: 1.970
+          say: That was proved in 1936.
+          rest: 1.0
+      - - id: on-paper
+          seconds: 4.090
+          say: Two numbers is a point on a sheet of paper, so I can just draw it.
+          rest: 0.4
+        - id: only-columns
+          seconds: 2.560
+          say: All that the computer got was the seven columns.
+        - id: never-told
+          seconds: 3.850
+          say: I chose those, but I never told it which elements belong together.
+          rest: 2.0
+      - - id: lithium
+          seconds: 2.240
+          say: Lithium, sodium, potassium.
+          rest: 0.5
+        - id: beryllium
+          seconds: 2.010
+          say: Beryllium, magnesium, calcium.
+          rest: 0.5
+        - id: fluorine
+          seconds: 2.000
+          say: Fluorine, chlorine, bromine.
+          rest: 0.9
+      - - id: are-columns
+          seconds: 4.080
+          say: Those are columns of the periodic table, and they've come out in order, top to bottom.
+          rest: 9.6
+      - - id: not-tidy
+          seconds: 2.020
+          say: It isn't all this tidy.
+        - id: hydrogen
+          seconds: 4.350
+          say: Hydrogen's right over here with the gases, nowhere near lithium.
+        - id: crowd
+          seconds: 1.820
+          say: The metals in the middle are a crowd.
+      - - id: same-page
+          seconds: 3.490
+          say: You've got the same page at home, because you've done the same calculation.
+        - id: a-lump
+          seconds: 3.290
+          say: I've got a lump of something here, and I'll tell you what it is in two numbers.
+        - id: two-numbers
+          seconds: 1.970
+          say: Nought point seven, one point five.
+          rest: 0.8
+      - - id: need-arrows
+          seconds: 1.540
+          say: You need the arrows to read that.
+        - id: which-line
+          seconds: 3.020
+          say: And the mathematics tells you which line an arrow lies on.
+        - id: which-end
+          seconds: 1.850
+          say: It doesn't tell you which end's the front.
+        - id: opposite
+          seconds: 4.880
+          say: We can both do this correctly on the same data, and get the second arrow pointing opposite
+            ways.
+          rest: 0.8
+      - - id: along-yours
+          seconds: 3.280
+          say: So you go one and a half along yours, and there's an element there.
+        - id: iridium
+          seconds: 1.000
+          say: It's iridium.
+          rest: 0.4
+        - id: twice-lead
+          seconds: 4.830
+          say: Twice as heavy as lead, very rare, melts at two and a half thousand degrees.
+        - id: calcium
+          seconds: 1.260
+          say: What I've got is calcium.
+          rest: 0.8
+      - - id: real-element
+          seconds: 3.590
+          say: And you did land on a real element, so nothing looks wrong.
+          rest: 1.0
+  - name: Whose leftovers?
+    paragraphs:
+      - - id: whose-shadow
+          seconds: 4.330
+          say: 'There''s one thing I haven''t said yet, and that''s whose mistakes I was measuring.'
+        - id: knows-nothing
+          seconds: 2.960
+          say: The ones that somebody would make who knows nothing at all.
+        - id: one-missing
+          seconds: 4.640
+          say: Suppose you're missing one element, and you know the ones around it in the periodic
+            table.
+        - id: their-average
+          seconds: 5.050
+          say: You can take their average as your guess, and what I have to send is only what's left
+            over.
+        - id: fewer-bits
+          seconds: 3.380
+          say: For the same quality, that takes less than a quarter of the bits.
+          rest: 0.8
+      - - id: want-for
+          seconds: 2.370
+          say: It also matters what you want it for.
+        - id: furnace
+          seconds: 4.780
+          say: If you're building a furnace, you care about where things melt and boil and how dense
+            they are.
+        - id: seventy-eight
+          seconds: 2.410
+          say: My best arrow isn't the best one for that.
+        - id: ninety-two-turn
+          seconds: 2.710
+          say: Turn it a bit, and it tells you more.
+          rest: 0.6
+        - id: tishby
+          seconds: 5.740
+          say: Naftali Tishby, Fernando Pereira and William Bialek made a general rule out of this
+            in 1999.
+        - id: bottleneck
+          seconds: 4.310
+          say: Say as little as you can, but as much as you can about what the other person wants
+            to find out.
+        - id: cant-start
+          seconds: 2.710
+          say: And the mathematics can't start until you've told it what that is.
+          rest: 0.8
+  - name: The listener with the biggest K
+    paragraphs:
+      - - id: to-these
+          seconds: 3.260
+          say: A lot of us spend the day writing to a language model now.
+        - id: trained
+          seconds: 5.950
+          say: It's first trained to keep its average surprise at the next word small, and that's
+            exactly the canteen bill.
+        - id: enormous-k
+          seconds: 3.040
+          say: So it already knows a lot, it's got an enormous K.
+        - id: chess-volvo
+          seconds: 3.070
+          say: 'It knows about chess, and hospitals, and Volvos.'
+        - id: not-tuesday
+          seconds: 1.490
+          say: 'It doesn''t know what''s in your calendar.'
+          rest: 0.6
+      - - id: meeting-is-on
+          seconds: 4.210
+          say: I asked the little one from the beginning what comes after, the meeting is on.
+        - id: tuesday-twelve
+          seconds: 4.040
+          say: Tuesday, with twelve per cent, then Monday, then Friday, and so on.
+        - id: draws-one
+          seconds: 4.530
+          say: Then it has to write something, so it draws one, and what you see is Tuesday.
+          rest: 0.6
+        - id: not-printed
+          seconds: 1.780
+          say: The twelve per cent doesn't get printed.
+        - id: clear-sentence
+          seconds: 4.100
+          say: You left a gap, and you get a clear sentence, made of what it expected anyway.
+      - - id: big-ones
+          seconds: 10.450
+          say: The big ones are trained a lot more after that first step, and they don't read your
+            message like a needle on a line, so I can't give you an alpha, I can't tell you how far
+            apart the two of you are.
+        - id: only-fill
+          seconds: 4.060
+          say: 'But when you leave a gap, they too can only fill it with what they''ve already got.'
+          rest: 0.8
+  - name: How little
+    paragraphs:
+      - - id: so-how-little
+          seconds: 1.850
+          say: So how little can I say?
+          rest: 0.4
+        - id: surprise-you
+          seconds: 4.750
+          say: Only what would surprise you, and that was Shannon's answer in 1948.
+        - id: then-more
+          seconds: 5.900
+          say: But I can only guess at what surprises you, and when I guess wrong, neither of us notices.
+        - id: both-heads
+          seconds: 5.230
+          say: 'So I start from what I''m sure we both know, and I say the rest, even if it seems obvious to me.'
+          rest: 0.6
+      - - id: my-guess
+          seconds: 5.310
+          say: That's proved for codes. That it's true of you and me is my guess, and nobody's measured
+            it.
+          rest: 0.4
+      - - id: once-more
+          seconds: 6.630
+          say: I ran the chess one once more, and this time both sides use only what they're sure
+            they share, ordinary English.
+        - id: bits-59
+          seconds: 2.020
+          say: Fifty-nine bits instead of fifty-six.
+          rest: 0.6
+        - id: still-win
+          seconds: 2.850
+          say: I lost my queen, but I think I can still win.
+          rest: 1.2
+        - id: still-semifinal
+          seconds: 3.600
+          say: She still thinks it's the semifinal, but now they're both thinking of a queen.
+          rest: 3.2

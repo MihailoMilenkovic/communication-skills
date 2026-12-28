@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" font-family="'Noto Sans', sans-serif" font-size="21" fill="#1f2933">
+<title>How our volunteer fire brigade is set up</title>
+<rect width="1600" height="1080" fill="#fff"/>
+<text x="40" y="62" font-size="40" font-weight="700">Who’s who in our fire brigade</text>
+<text x="40" y="100">Grey lines: the lower box reports to the upper one</text>
+
+<rect x="480" y="622" width="640" height="236" rx="10" fill="#fdecea"/>
+
+<g fill="none" stroke="#52606d" stroke-width="3.5" stroke-linejoin="round">
+<path d="M800 210V275"/>
+<path d="M960 167H1410V275"/>
+<path d="M800 365V455M190 455V410H1410V455"/>
+<path d="M800 545V590M640 665V590H1410V665M960 590V665"/>
+<path d="M190 545V665"/>
+</g>
+
+<g stroke-width="2.5">
+<g stroke="#52606d">
+<rect x="640" y="125" width="320" height="85" rx="10" fill="#eceff3"/>
+<rect x="1260" y="275" width="300" height="90" rx="10" fill="#eceff3"/>
+<rect x="640" y="275" width="320" height="90" rx="10" fill="#fff"/>
+<rect x="40" y="455" width="300" height="90" rx="10" fill="#fff"/>
+<rect x="640" y="455" width="320" height="90" rx="10" fill="#fff"/>
+<rect x="1260" y="455" width="300" height="90" rx="10" fill="#fff"/>
+<rect x="1260" y="665" width="300" height="175" rx="10" fill="#fff"/>
+</g>
+<rect x="500" y="665" width="280" height="175" rx="10" fill="#fff" stroke="#c62828"/>
+<rect x="820" y="665" width="280" height="175" rx="10" fill="#fff" stroke="#c62828"/>
+<rect x="40" y="665" width="300" height="175" rx="10" fill="#e3f4e9" stroke="#1b7a43"/>
+<rect x="480" y="955" width="640" height="90" rx="10" fill="#fff" stroke="#7b8794" stroke-dasharray="8 6"/>
+</g>
+
+<text x="816" y="250">appoints the chief</text>
+<g text-anchor="middle">
+<text x="1185" y="154">answers to the board</text>
+<text x="800" y="161" font-size="26" font-weight="700">Association board</text>
+<text x="800" y="192">5 elected members</text>
+<text x="800" y="309">Chief</text>
+<text x="1410" y="309">Treasurer</text>
+<text x="190" y="489">Training officer</text>
+<text x="800" y="489">Deputy chief</text>
+<text x="1410" y="489">Equipment + vehicles</text>
+<text x="640" y="699">Crew 1 leader</text>
+<text x="960" y="699">Crew 2 leader</text>
+<text x="1410" y="699">Youth crew</text>
+<g font-size="30" font-weight="700">
+<text x="800" y="345">Renske Vaal</text>
+<text x="1410" y="345">Colm Reyes</text>
+<text x="190" y="525">Pete Hallam</text>
+<text x="800" y="525">Tom Adair</text>
+<text x="1410" y="525">Dagny Roth</text>
+<text x="640" y="735">Isla Brandt</text>
+<text x="960" y="735">Jorge Pinto</text>
+<text x="1410" y="735">Mina Solberg</text>
+</g>
+<text x="640" y="768">8 people</text>
+<text x="640" y="798">Also our medic,</text>
+<text x="640" y="824">until we find someone</text>
+<text x="960" y="768">7 people</text>
+<text x="1410" y="768">11 kids, aged 12–17</text>
+<text x="1410" y="798">Never go to call-outs</text>
+<text x="190" y="702">New recruits</text>
+<text x="190" y="741" font-size="30" font-weight="700" fill="#1b7a43">You start here</text>
+<text x="190" y="776">With Pete for</text>
+<text x="190" y="803">the first 6 months</text>
+<text x="800" y="650" font-weight="700" fill="#c62828">Call-out crews</text>
+<g fill="#1b7a43">
+<text x="408" y="710">after</text>
+<text x="408" y="736">6 months</text>
+<text x="408" y="784" font-weight="700">crew 1 or 2</text>
+</g>
+<g font-weight="700" fill="#c62828">
+<text x="800" y="898">Alarms go straight</text>
+<text x="800" y="925">to the two crew leaders</text>
+</g>
+<text x="800" y="992" font-size="26" font-weight="700">Regional control room</text>
+<text x="800" y="1024">Not part of our brigade</text>
+</g>
+
+<path d="M340 752H464" stroke="#1b7a43" stroke-width="3.5"/>
+<path d="M480 752l-20-11v22z" fill="#1b7a43"/>
+<path d="M640 955V858M960 955V858" stroke="#c62828" stroke-width="3.5" stroke-dasharray="10 6"/>
+<path d="M640 842l-11 20h22zM960 842l-11 20h22z" fill="#c62828"/>
+</svg>

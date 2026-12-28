@@ -1,0 +1,48 @@
+# The email that a visitor shortens, and the note from one AI to another further down. Both are invented.
+#
+# email: one entry is one sentence, and the drag takes whole sentences only. One with `lines` is
+# one that the team needs: it is yellow, and it breaks where the lines break, so it can grow
+# without a new line break. The rest is `text`, which the drag takes first, from the top. `last`
+# orders the needed ones: the sentence with 1 is never cut. `needs` names, by its `last`, the
+# sentence without which this one makes no sense, so this one must go first. `reply` is what comes
+# back when the sentence is gone. `link` names the words that look like a link.
+subject: Quick update!
+sentences:
+  - text: Hi all, hope you all had a lovely weekend and got to enjoy some of that sunshine!
+  - text: Just a quick one from me on where we are with the new checkout.
+  - text: First of all, a huge thank you to everyone for all the hard work. You know who you are!
+  - text: We kicked this off back in March, and what a journey it's been.
+  - lines: [We're moving the launch, from Friday to Tuesday.]
+    ask: What's going on?
+    reply: Did you mean to send something?
+    last: 1
+  - lines: [Please tell your, customers by Thursday.]
+    ask: What do I have to do?
+    reply: So what do you need from me?
+    last: 2
+    needs: 1
+  - text: I know, I know. Believe me, nobody is more disappointed than I am.
+  - lines: ["The reason: non-EU", cards don't work yet.]
+    ask: Why?
+    reply: Wait, why did it move?
+    last: 3
+    needs: 1
+  - text: On the plus side, the new design tested really well, which is super exciting!
+  - lines: ["For more details,", check out the wiki.]
+    link: the wiki
+    ask: Where can I read more?
+    reply: Is there more on this?
+    last: 4
+    needs: 1
+  - text: Any questions at all, my door is always open (well, my inbox, haha).
+  - text: Thanks again for bearing with us, and have a fantastic week!
+# note: the same task from one AI to another, short and long, and what the second one does with it.
+note:
+  lines:
+    - Clean up the old test data.
+    - Delete the test users, so that the signup tests can run again.
+    - Their addresses end in @test.example.
+    - Don't touch production.
+    - If there are more than 500, stop and ask me.
+  reply_to_first: Done! I deleted all 4,210 old users.
+  reply_to_all: There are 4,210 test users. Should I go on?

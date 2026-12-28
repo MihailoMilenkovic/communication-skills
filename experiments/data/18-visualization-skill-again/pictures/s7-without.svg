@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188" font-family="&quot;Noto Sans&quot;, sans-serif" fill="#1d2b33">
+<title>Renovation timeline, weeks 1 to 13</title>
+<rect width="1680" height="1188" fill="#fff"/>
+<text x="70" y="122" font-size="60" font-weight="700">Our renovation, week by week</text>
+
+<!-- holiday week and move-in week -->
+<rect x="910" y="180" width="100" height="908" fill="#e3e6e8"/>
+<rect x="1510" y="180" width="100" height="908" fill="#fde5d8"/>
+
+<!-- grid -->
+<path d="M70 260H1610" stroke="#c3cbcf" stroke-width="3"/>
+<path d="M70 352H1610M70 444H1610M70 536H1610M70 628H1610M70 720H1610M70 812H1610M70 904H1610M70 996H1610M70 1088H1610M310 260V1088M410 260V1088M510 260V1088M610 260V1088M710 260V1088M810 260V1088M910 260V1088M1010 260V1088M1110 260V1088M1210 260V1088M1310 260V1088M1410 260V1088M1510 260V1088M1610 260V1088" stroke="#d3d9dc" stroke-width="1.5" fill="none"/>
+
+<!-- week numbers -->
+<text x="70" y="234" font-size="34" fill="#50616b">Week</text>
+<g font-size="40" font-weight="700" text-anchor="middle">
+<text x="360" y="235">1</text><text x="460" y="235">2</text><text x="560" y="235">3</text><text x="660" y="235">4</text><text x="760" y="235">5</text><text x="860" y="235">6</text><text x="960" y="235" fill="#50616b">7</text><text x="1060" y="235">8</text><text x="1160" y="235">9</text><text x="1260" y="235">10</text><text x="1360" y="235">11</text><text x="1460" y="235">12</text><text x="1560" y="235" fill="#b8420f">13</text>
+</g>
+
+<!-- wiring and windows lead to plaster -->
+<path d="M810 490H1060V630M910 582H1060" fill="none" stroke="#1d2b33" stroke-width="4"/>
+<path d="M1048 625H1072L1060 645Z"/>
+
+<!-- row names -->
+<g font-size="38" font-weight="600">
+<text x="70" y="319">Scaffold</text><text x="70" y="411">Roof</text><text x="70" y="503">Wiring</text><text x="70" y="595">Windows</text><text x="70" y="687">Plaster</text><text x="70" y="779">Floor</text><text x="70" y="871">Paint</text><text x="70" y="963">Kitchen</text>
+<text x="70" y="1055" font-weight="700" fill="#b8420f">We move in</text>
+</g>
+
+<!-- bars -->
+<g fill="#14697a">
+<rect x="310" y="278" width="800" height="56" rx="8"/>
+<rect x="410" y="370" width="300" height="56" rx="8"/>
+<rect x="510" y="462" width="300" height="56" rx="8"/>
+<rect x="712" y="556" width="196" height="52" rx="7" fill="#fff" stroke="#14697a" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="1010" y="646" width="100" height="56" rx="8"/>
+<rect x="1110" y="738" width="200" height="56" rx="8"/>
+<rect x="1210" y="830" width="200" height="56" rx="8"/>
+<rect x="1310" y="922" width="200" height="56" rx="8"/>
+</g>
+<g font-size="30" font-weight="600" text-anchor="middle" fill="#fff">
+<text x="710" y="317">1 to 8</text><text x="560" y="409">2 to 4</text><text x="660" y="501">3 to 5</text><text x="810" y="593" fill="#14697a">5 to 6</text><text x="1060" y="685">8</text><text x="1210" y="777">9 to 10</text><text x="1310" y="869">10 to 11</text><text x="1410" y="961">11 to 12</text>
+</g>
+
+<!-- notes, with plain backing so grid lines do not cross the words -->
+<rect x="350" y="562" width="348" height="42" fill="#fff"/>
+<rect x="1118" y="654" width="380" height="42" fill="#fff"/>
+<rect x="940" y="675" width="42" height="366" fill="#e3e6e8"/>
+<text x="690" y="592" font-size="27" text-anchor="end">delivery not confirmed yet</text>
+<text x="1126" y="683" font-size="26">only after wiring and windows</text>
+<text transform="translate(970 858) rotate(-90)" font-size="30" font-weight="600" text-anchor="middle" fill="#3f4e57">Holidays, nobody works</text>
+
+<!-- house -->
+<path d="M1560 1006L1604 1040H1594V1077H1526V1040H1516Z" fill="#b8420f" stroke="#b8420f" stroke-width="4" stroke-linejoin="round"/>
+<text x="1560" y="1068" font-size="30" font-weight="700" text-anchor="middle" fill="#fff">13</text>
+</svg>

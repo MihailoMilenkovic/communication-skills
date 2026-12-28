@@ -1,0 +1,59 @@
+MECHANISMS (rate each rule against each):
+M1 Fidelity: the artifact's relations are the idea's relations, all that matter and no others.
+M2 Basis: choose the coordinates (words, notation, chunks, layout) in which the idea has a few large parts for this reader.
+M3 Rate at the reader's knee: send only what the reader lacks, as much as their attention allows, most space where it matters most.
+M4 Generator: send the rule that produces the cases, plus the exceptions, not the list of cases.
+M5 Held-out test: the explanation worked if the reader can predict what it did not say; reveal the reader's model.
+
+RULES:
+P01: The picture's structure copies the domain's. The parts and relations of the picture are the parts and relations of the idea, one to one.
+P02: Vocabulary first, then combine. A few words or symbols are taught first; every later explanation is built from them.
+P03: One plan, many views. One design, drawn several times for different readers or concerns.
+P04: Show only what changed. Each step shows only what it adds, against a faded picture of what came before.
+P05: Identity stays while it changes. An object keeps its place, name or colour while it changes.
+P06: Concrete before abstract. A specific case comes before the general rule.
+P07: Compare side by side, with extremes as bookends. Two named extremes set side by side, with the real cases between them.
+P08: A notation you can calculate with. A notation whose marks are the terms of a calculation or a rule.
+P09: Drop the dimensions the reader does not need. The dimensions that the reader does not need are removed.
+P10: The reader operates the model. The reader changes the model and sees the result.
+P11: Broadcast in a shared space. The design is placed where its readers already are: a wall, a hall, a shared screen.
+P12: Intent above instructions. The purpose and the limits come before the steps.
+P13: Complete by construction. A form with a slot for every case, such as a full matrix.
+P14: Size and position mean importance. Bigger and more central means more important.
+P15: Each audience gets its own form. Each reader gets the form that matches the decision they make.
+P16: A shared spine with local rules. One shared structure, such as a turn order, with local rules that each attach to a named step.
+P17: The form's size enforces simplicity. A hard limit on the size of the form.
+P18: Change the layout to show the structure. The same content, laid out again to match its structure.
+P19: Name it to make it memorable. Abstract things get short, vivid names.
+P20: Misconception or prediction first. The common wrong idea, or the reader's own guess, is stated before the right one.
+P21: The question first. The question to answer is written down before the work starts.
+P22: Reader participation, with credit. Readers can mark, add to, or build the artifact, and their part is credited.
+P23: Reuse a notation before inventing one. An existing, standard notation is used instead of a new one.
+P24: Test understanding by measurement. Understanding is measured with readers who did not write the message.
+P25: The work stands without its author. The artifact works when its author is not there to explain it.
+T02: Build the page around one central picture with callouts. The picture is the focal point; callouts point at the parts they explain; whitespace keeps the page readable.
+T03: Credit each contribution on the artifact itself. Starblo reprinted each card with its artist's credit, and artists competed to contribute.
+T04: Put a date on every page. Printed pages travel. A date is the only way a reader knows which version they hold.
+T05: Decorate only with marks that carry the idea. Trucks on the trade arrows drew people to the SimCity chart; trees by the road would have been chartjunk.
+T06: Pick an example that has the property it explains, and shows it large. An example of compression must compress something big into something small; an example of a false relation must show the false relation. Test the example: if the idea were false, would the example still look the same? Then it does not carry the idea. Our first thesis poster split five steps across t
+T07: Hand out pencils, and invite readers to write on the design. A printout that comes back covered in a level designer's notes is the goal, not damage. The team engages with the design.
+T08: Put the design where its readers already are. The SimCity cork board failed because it hung behind two artists' desks. "You have to get your designs in front of your audience or they have no value."
+T09: Draw the iconic parts, not a screenshot. "If you are too literal then people will focus on the surface, not the information."
+T10: Write an intent card's constraints as values, not as specific decisions. In the intent pilot, the card copied a specific locked decision ("anything unfinished needs an explicit choice") as a constraint. The owner later reversed that decision, and every arm followed the old rule. A value, such as "the list stays honest, with no daily chore", survives a change of method. T
+T11: Animate an object in place instead of cutting to a new picture. 3Blue1Brown objects keep their identity while they change, so the viewer never has to find them again.
+T12: Draw flow charts with no crossing lines. Helen Purchase (1997) found edge crossings to have the greatest effect on understanding of the drawing properties she tested. Librande: "if I have to cross lines in a flow chart then I'm doing something wrong. Simplify!"
+T13: Give abstract items a name and a face. In 100 Wizards each piece is two or three numbers; a name and a picture gave each one a personality that players remembered.
+T14: Give each step of a performance write-up one change and one measurement. Simon Boehm's CUDA worklog climbs from 1.3% to 93.7% of cuBLAS, one kernel change and one measurement per step.
+T15: Give each quantity one colour, and keep it throughout. A colour that always means the same quantity becomes a word the viewer reads without effort.
+T16: Give each page one idea, and state it in the title. "What is the title of your document? If you don't know then ask yourself why you are making it."
+T17: Ask quiz questions that apply the idea to a new case. Our [thesis quiz](../experiments/00-thesis-quiz.md) used the thesis's own wording, so a perfect score showed recall, not understanding. A question about a case the text does not mention tests the model. We have not yet run a transfer quiz; until we do, this is our opinion.
+T18: State priorities as a ranked list. Most real decisions are trade-offs. An unranked list of goals does not say which one wins.
+T19: State the common misconception, then refute it. In Derek Muller's research (Muller, Bewes, Sharma and Reimann, "Saying the wrong thing", *Journal of Computer Assisted Learning*, 2008), a clear video that ignored misconceptions made students more confident in them; one that stated and refuted them taught more.
+T20: Use the standard notation before you invent one. Librande's drum teacher: "You could be spending all that time learning to read drum notation." A standard notation is a vocabulary the reader may already have.
+T21: Set a hard size limit for the overview, such as one page. Librande's Castle Destroyers lost its wizards because they did not fit on the one-page rules.
+T22: Write rules as an outline around one central turn order. "Once a game ships, the designer won't be in the room." An outline with a turn order makes each rule's place obvious, and lets parallel groups add rules without conflict.
+T23: In a step-by-step sequence, show only what each step adds. LEGO instructions show the model so far and, in a callout, only the new parts.
+T24: Measure understandability with readers who did not write it. Raft's authors tested their design for understandability with a user study, and found students learned it more easily than Paxos.
+T25: Start a system's documentation with a poster of its core words. The SimCity source/agent/sink poster taught three words, and every later diagram built on them.
+T26: Show two named extremes when one example cannot show the range. SimCity can be played in thousands of ways, so its timeline showed two extreme cities. Most cities are mixes of the two.
+T27: Write down the question that a prototype must answer before you build it. Librande's four questions: why, where, what, and when. "Write down goals before starting."

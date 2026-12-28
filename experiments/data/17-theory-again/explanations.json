@@ -1,0 +1,1137 @@
+[
+ {
+  "E01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E02": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E03": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E06": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E07": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E08": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E09": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Each claim is believed because the real phenomenon is produced in front of the audience, so the evidence does not rest on the speaker's authority."
+  },
+  "E10": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It is direct physical proof, witnessed live, so viewers need not trust the speaker or the documents."
+  },
+  "E11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Reading items aloud changes the team's social dynamics, giving every member shared responsibility and permission to speak up."
+  },
+  "E12": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It moves the computation out of the user's head and into the tool, so the user acts correctly without needing to understand or calculate."
+  },
+  "E13": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Two-person challenge, response and confirmation catches execution errors before an irreversible action is taken."
+  },
+  "E14": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E15": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E16": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "The explanation is itself directly executable, so the reader reaches a working result with almost no effort between reading and doing."
+  },
+  "E17": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Readers learn by running and modifying real programs from the first pages, which gives early success and motivation."
+  },
+  "E18": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": "The learner discovers each rule through their own action and its immediate consequence instead of being told it."
+  },
+  "E19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E20": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Each part is motivated by a problem the reader has already seen, so its purpose is understood before its mechanism."
+  },
+  "F01": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "F02": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F03": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "The underlying content was partly wrong or shaped by outside interests, so even a faithful presentation would have misled."
+  },
+  "F05": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  }
+ },
+ {
+  "E01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E02": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E03": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E05": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": "Running the same small world under contrasting policies isolates the cause of each difference, so the reader sees the effect of an intervention and not only a pattern."
+  },
+  "E06": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E07": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E08": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E09": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Each claim is backed by a live demonstration on a familiar object, so the audience believes it on direct evidence and not on the speaker's authority."
+  },
+  "E10": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "The physical effect happened in front of witnesses, which gave the claim a credibility that no description or document could give."
+  },
+  "E11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Reading items aloud as a team creates shared accountability and permission to speak up, which changes behaviour and not just knowledge."
+  },
+  "E12": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It removes the need to understand or calculate by moving the computation into the tool itself."
+  },
+  "E13": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Challenge-and-response and two-pilot confirmation catch execution errors through crew cross-checking, not through explanation."
+  },
+  "E14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E15": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E16": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "The samples are directly executable with the reader's own keys, so the explanation doubles as the finished action and removes the step from reading to doing."
+  },
+  "E17": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Readers learn by writing and running complete working programs from the start, so practice and early success carry much of the teaching."
+  },
+  "E18": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": "The player learns by acting and getting immediate, low-cost consequences, so the rule is discovered and not told."
+  },
+  "E19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E20": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Each part is motivated by the problem it solves, so the reader understands why the part exists and not only how it moves."
+  },
+  "F01": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "F02": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F03": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "The underlying content was partly wrong or oversimplified as nutrition advice, so even a perfectly communicated version would have misled."
+  },
+  "F05": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  }
+ },
+ {
+  "E01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E02": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E03": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E06": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E07": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E08": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E09": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Each claim is made credible by live physical evidence in front of the audience, so they need not take it on authority."
+  },
+  "E10": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "The physical demonstration is itself public evidence, so viewers believe the claim because they saw it happen rather than because an expert said it."
+  },
+  "E11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Reading the items aloud changes the team's social dynamics, giving everyone shared responsibility and permission to speak up."
+  },
+  "E12": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It removes the need for understanding by moving the computation out of the user's head and into a physical tool."
+  },
+  "E13": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Challenge-and-response and two-pilot confirmation catch execution errors through cross-checking between people."
+  },
+  "E14": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E15": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E16": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "The explanation is directly executable, so the cost of going from reading to a working result is almost zero."
+  },
+  "E17": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Readers learn by running and modifying real programs from the first pages, so early success and practice build the skill."
+  },
+  "E18": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": "The player discovers each rule through their own action and its immediate consequence instead of being told it."
+  },
+  "E19": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E20": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Each part is motivated by a problem shown first, so the reader knows why it exists before learning how it works."
+  },
+  "F01": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "F02": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F03": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "F05": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  }
+ },
+ {
+  "E01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E02": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E03": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E06": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E07": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E08": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E09": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Each claim is backed by a live experiment, so the audience believes it on direct evidence and not on the speaker's authority."
+  },
+  "E10": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It is a real physical test done in public, so it persuades as direct evidence and not as a description."
+  },
+  "E11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Reading it aloud as a team creates shared commitment and gives every member permission to speak up."
+  },
+  "E12": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It does the calculation for the user, so no understanding has to be conveyed at all."
+  },
+  "E13": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Two-pilot confirmation catches execution errors before an irreversible action is taken."
+  },
+  "E14": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E15": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E16": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "The samples are runnable as they stand, so the reader completes the real task by copying and not by first understanding."
+  },
+  "E17": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Readers learn by running real programs early, which gives them practice and working results from the first pages."
+  },
+  "E18": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E19": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E20": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F01": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "F02": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F03": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Part of the failure lies in the underlying advice itself, which was scientifically weak on fats and refined grains however it was presented."
+  },
+  "F05": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  }
+ },
+ {
+  "E01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E02": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E03": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E06": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E07": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E08": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E09": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Each claim is made credible by a live demonstration of the real phenomenon, so the audience has direct evidence and need not rely on the speaker's authority."
+  },
+  "E10": {
+   "M0": 2,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It persuades because the real material visibly fails in front of witnesses, which is direct physical evidence and not a representation of the claim."
+  },
+  "E11": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Reading the items aloud as a team creates shared commitment and gives every member licence to speak up, which changes behaviour more than it transfers an idea."
+  },
+  "E12": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "It moves the computation out of the user's head and into a physical tool, so the user can act correctly without having to understand."
+  },
+  "E13": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Challenge-and-response and two-pilot confirmation catch errors in execution, which is a safeguard on action and not a property of the explanation."
+  },
+  "E14": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "E15": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "E16": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "The samples are directly executable with the reader's own keys, so the documentation removes the work between reading and doing."
+  },
+  "E17": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Readers learn by running complete working programs from the first pages, so practice with real results carries much of the teaching."
+  },
+  "E18": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": "The player discovers each rule through their own action and its immediate consequence, in conditions where early mistakes are cheap."
+  },
+  "E19": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "E20": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Each part is motivated by first showing the problem it solves, so the reader wants the answer before it arrives and learns why the part exists."
+  },
+  "F01": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "F02": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F03": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "F04": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Part of the content itself was wrong or poorly supported, notably the advice to minimise all fats, so even a perfectly clear presentation would have misled."
+  },
+  "F05": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  }
+ }
+]

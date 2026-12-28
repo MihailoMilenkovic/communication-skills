@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1330" width="1600" height="1330" font-family="'Noto Sans', sans-serif" font-size="24" fill="#222" role="img" aria-labelledby="t d">
+<title id="t">Who's who in our volunteer fire brigade</title>
+<desc id="d">The association board appoints the chief, Renske Vaal; the treasurer, Colm Reyes, answers to the board. Under Renske: training officer Pete Hallam, deputy chief Tom Adair, and Dagny Roth for equipment and vehicles. Under Tom: crew 1 (Isla Brandt), crew 2 (Jorge Pinto), youth crew (Mina Solberg). New people spend 6 months with Pete, then join crew 1 or 2. The regional control room, outside the brigade, sends alarms straight to the two crew leaders.</desc>
+<rect width="1600" height="1330" fill="#fff"/>
+<text x="50" y="68" font-size="44" font-weight="700">Who’s who in our volunteer fire brigade</text>
+<text x="50" y="108" fill="#555">A plain line means: answers to whoever is above.</text>
+
+<rect x="50" y="770" width="840" height="290" rx="14" fill="#e9ecef"/>
+<text x="470" y="808" text-anchor="middle" font-weight="700">The call-out crews</text>
+
+<g fill="none" stroke="#666" stroke-width="3">
+<path d="M850 195H1120V310"/>
+<path d="M670 410V500M230 500V455H1370V500"/>
+<path d="M670 600V830M270 830V735H1120V830"/>
+</g>
+<path d="M670 245V294" stroke="#222" stroke-width="3"/><path d="M660 291h20l-10 18z"/>
+<text x="655" y="284" text-anchor="end">appoints the chief</text>
+
+<path d="M130 660V750" stroke="#b3261e" stroke-width="7"/><path d="M114 746h32l-16 24z" fill="#b3261e"/>
+<text x="156" y="700" fill="#b3261e" font-weight="700">After 6 months: crew 1 or 2</text>
+
+<g stroke="#222" stroke-width="4" stroke-dasharray="10 7"><path d="M270 1170V1052M670 1170V1052"/></g>
+<path d="M258 1054h24l-12-22zM658 1054h24l-12-22z"/>
+<text x="292" y="1124">alarm</text><text x="692" y="1124">alarm</text>
+
+<g fill="#fff" stroke="#666" stroke-width="2">
+<rect x="490" y="145" width="360" height="100" rx="8"/>
+<rect x="490" y="310" width="360" height="100" rx="8"/>
+<rect x="940" y="310" width="360" height="100" rx="8"/>
+<rect x="490" y="500" width="360" height="100" rx="8"/>
+<rect x="1190" y="500" width="360" height="100" rx="8"/>
+<rect x="90" y="830" width="360" height="200" rx="8"/>
+<rect x="490" y="830" width="360" height="200" rx="8"/>
+<rect x="940" y="830" width="360" height="200" rx="8"/>
+<rect x="90" y="1170" width="760" height="120" rx="8" stroke="#222" stroke-width="3" stroke-dasharray="10 7"/>
+</g>
+<rect x="50" y="500" width="360" height="160" rx="8" fill="#b3261e"/>
+
+<g text-anchor="middle">
+<g font-size="30" font-weight="700">
+<text x="670" y="186">Association board</text>
+<text x="670" y="390">Renske Vaal</text>
+<text x="1120" y="390">Colm Reyes</text>
+<text x="230" y="580" fill="#fff">Pete Hallam</text>
+<text x="670" y="580">Tom Adair</text>
+<text x="1370" y="580">Dagny Roth</text>
+<text x="270" y="906">Isla Brandt</text>
+<text x="670" y="906">Jorge Pinto</text>
+<text x="1120" y="906">Mina Solberg</text>
+<text x="470" y="1216">Regional control room</text>
+</g>
+<text x="670" y="224">5 elected members</text>
+<text x="670" y="348">Chief</text>
+<text x="1120" y="348">Treasurer</text>
+<text x="230" y="538" fill="#fff">Training officer</text>
+<text x="230" y="630" fill="#fff" font-weight="700">You start here, with Pete</text>
+<text x="670" y="538">Deputy chief</text>
+<text x="1370" y="538">Equipment and vehicles</text>
+<text x="270" y="866">Crew 1 leader</text>
+<text x="270" y="942">8 people</text>
+<text x="270" y="982">Also our medic, until</text>
+<text x="270" y="1012">we find someone</text>
+<text x="670" y="866">Crew 2 leader</text>
+<text x="670" y="942">7 people</text>
+<text x="1120" y="866">Youth crew</text>
+<text x="1120" y="942">11 kids, aged 12–17</text>
+<text x="1120" y="982">Never go to call-outs</text>
+<text x="470" y="1258">Not part of us. Alarms go straight to the two crew leaders.</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+# What a visitor can take away, in page order. `kind` is the label on the entry: Cards, Poster,
+# Book, or Skill for your AI. Each entry has one picture:
+#   robot     the robot, with a `chart` or a `letter` in its hands: for a skill.
+#   image     a picture in this folder.
+# and links:
+#   file   a file that another task builds under build/. When it is not there, `if_missing: stop`
+#          stops the build and names the task; `if_missing: skip` leaves the link out and says so.
+#          `save_as` is the name of the download, when the file has another name here.
+#   href   an address on the web, or a file that the site itself holds.
+# The skill stands at the end of the page, and the rest is in the row of what was made with it.
+# An entry that loses its last link is not shown. One that never had any is.
+- kind: Skill for your AI
+  title: Clear explanations
+  text: "Your AI reads it before it writes something that a person or another AI has to understand."
+  picture: {robot: letter}
+  links:
+    - {label: See and download the skill, href: skill/index.html}
+- kind: Poster
+  title: A poster
+  text: "What you can leave out, and what you can't."
+  picture: {image: poster.webp, alt: "The poster, and a part of it in large: one note that a friend understands and somebody new does not."}
+  links:
+    - {label: "Print it big, on A2", file: poster/communication-a2.pdf, task: poster, if_missing: stop}
+    - {label: Print it on US Letter, file: poster/communication-letter.pdf, task: poster, if_missing: stop}
+- kind: Cards
+  title: Seventeen cards
+  text: "Each one has a problem and a way to fix it."
+  picture: {image: cards.webp, alt: "Three cards, each with a bad and a good picture: a road sign, a note about feeding the cat, and fractions with a pizza."}
+  links:
+    - {label: Print the cards, file: cards/cards.pdf, task: cards, if_missing: stop}
+- kind: Book
+  title: "A book: Do You Copy?"
+  text: "Why people misunderstand each other, and what to do about it."
+  picture: {image: book.webp, alt: "The cover of Do You Copy? and two of its pages: a design for a game on one page, called When it snows, and a chart of the flights with and without the ones that had no damage."}
+  links:
+    - {label: Read the book (PDF), file: book/communication.pdf, save_as: do-you-copy.pdf, task: book, if_missing: stop}

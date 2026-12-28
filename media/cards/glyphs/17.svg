@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 500">
+<!-- A case that does not close, and one that fits the frame at the airport. Drawn by ecmedia.card_scenes. -->
+<rect width="301" height="500" rx="16" fill="#fdeceb"/>
+<rect x="309" width="301" height="500" rx="16" fill="#e2f4f0"/>
+<g>
+<svg width="301" height="500">
+<path d="M78,110 V348" fill="none" stroke="#0f172a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78,110 V348" fill="none" stroke="#7f8c99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-0.99,-0.72) rotate(0) scale(1)">
+<path d="M78,110 V348" fill="none" stroke="#a9b4bf" stroke-width="6.48" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-2.16,-1.62) rotate(0) scale(1)">
+<path d="M78,110 V348" fill="none" stroke="#d3dae1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M224,110 V348" fill="none" stroke="#0f172a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M224,110 V348" fill="none" stroke="#7f8c99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-0.99,-0.72) rotate(0) scale(1)">
+<path d="M224,110 V348" fill="none" stroke="#a9b4bf" stroke-width="6.48" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-2.16,-1.62) rotate(0) scale(1)">
+<path d="M224,110 V348" fill="none" stroke="#d3dae1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="59" y="62" width="180" height="70" rx="6" fill="#1f4aa8" stroke="#0f172a" stroke-width="3"/>
+<rect x="54" y="58" width="180" height="70" rx="6" fill="#2f6be0" stroke="#0f172a" stroke-width="3"/>
+<path d="M60,62.5 H228" fill="none" stroke="#6c9bf5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144" y="90" font-size="31" fill="#ffffff" font-weight="800" text-anchor="middle">MAX SIZE</text>
+<text x="144" y="117" font-size="24" fill="#ffffff" font-weight="800" text-anchor="middle">cabin bag</text>
+<path d="M60,366 L74,332 H230 L216,366 Z" fill="#2c353f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(150,374) rotate(7) scale(1)">
+<path d="M-26,-190 V-226 H26 V-190" fill="none" stroke="#0f172a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-26,-190 V-226 H26 V-190" fill="none" stroke="#a9b4bf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-84,-150) rotate(14) scale(1)">
+<path d="M-13,0 H13 V44 C13,50 30,54 32,66 C33,78 24,82 12,82 C-6,82 -13,70 -13,56 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12,16 H12 M-12,32 H12" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32,66 C33,78 24,82 14,82 C12,74 18,66 28,60 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-13,0 H13 V44 C13,50 30,54 32,66 C33,78 24,82 12,82 C-6,82 -13,70 -13,56 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(86,-132) rotate(-14) scale(1)">
+<path d="M-13,0 H13 V44 C13,50 30,54 32,66 C33,78 24,82 12,82 C-6,82 -13,70 -13,56 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12,16 H12 M-12,32 H12" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32,66 C33,78 24,82 14,82 C12,74 18,66 28,60 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-13,0 H13 V44 C13,50 30,54 32,66 C33,78 24,82 12,82 C-6,82 -13,70 -13,56 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-76,-66 C-100,-72 -108,-52 -108,-28" fill="none" stroke="#0f172a" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-76,-66 C-100,-72 -108,-52 -108,-28" fill="none" stroke="#2f6be0" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-126" y="-34" width="36" height="12" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<ellipse cx="-98" cy="-28" rx="2.5" ry="2.5" fill="#0f172a"/>
+<path d="M-56,-196 H56 C74,-196 78,-184 82,-150 C90,-100 90,-60 80,-14 Q78,0 62,0 H-62 Q-78,0 -80,-14 C-90,-60 -90,-100 -82,-150 C-78,-184 -74,-196 -56,-196 Z" fill="#b5652e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52,-196 H56 C74,-196 78,-184 82,-150 C90,-100 90,-60 80,-14 Q78,0 62,0 H52 C66,-60 66,-140 52,-196 Z" fill="#86461c" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-56,-196 H56 C74,-196 78,-184 82,-150 C90,-100 90,-60 80,-14 Q78,0 62,0 H-62 Q-78,0 -80,-14 C-90,-60 -90,-100 -82,-150 C-78,-184 -74,-196 -56,-196 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34,-188 C-48,-120 -48,-70 -38,-8 M0,-188 V-8 M34,-188 C48,-120 48,-70 38,-8" fill="none" stroke="#0f172a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-50,-176 V-60" fill="none" stroke="#d08a55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M216,366 l14,-34 V444 L216,478 Z" fill="#7f8c99" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="366" width="156" height="112" rx="3" fill="#a9b4bf" stroke="#0f172a" stroke-width="3"/>
+<path d="M64,371 H212" fill="none" stroke="#d3dae1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(138,410) rotate(0) scale(1)">
+<rect x="-34" y="0" width="68" height="46" rx="7" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+<path d="M-13,0 v-13 h26 v13 M-18,2 V44 M18,2 V44" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<circle cx="28" cy="28" r="20" fill="#dc2626"/>
+<path d="M20 20 L36 36 M36 20 L20 36" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(309,0)">
+<svg width="301" height="500">
+<path d="M44,110 V348" fill="none" stroke="#0f172a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,110 V348" fill="none" stroke="#7f8c99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-0.99,-0.72) rotate(0) scale(1)">
+<path d="M44,110 V348" fill="none" stroke="#a9b4bf" stroke-width="6.48" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-2.16,-1.62) rotate(0) scale(1)">
+<path d="M44,110 V348" fill="none" stroke="#d3dae1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M190,110 V348" fill="none" stroke="#0f172a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,110 V348" fill="none" stroke="#7f8c99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-0.99,-0.72) rotate(0) scale(1)">
+<path d="M190,110 V348" fill="none" stroke="#a9b4bf" stroke-width="6.48" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-2.16,-1.62) rotate(0) scale(1)">
+<path d="M190,110 V348" fill="none" stroke="#d3dae1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="25" y="62" width="180" height="70" rx="6" fill="#1f4aa8" stroke="#0f172a" stroke-width="3"/>
+<rect x="20" y="58" width="180" height="70" rx="6" fill="#2f6be0" stroke="#0f172a" stroke-width="3"/>
+<path d="M26,62.5 H194" fill="none" stroke="#6c9bf5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="90" font-size="31" fill="#ffffff" font-weight="800" text-anchor="middle">MAX SIZE</text>
+<text x="110" y="117" font-size="24" fill="#ffffff" font-weight="800" text-anchor="middle">cabin bag</text>
+<path d="M26,366 L40,332 H196 L182,366 Z" fill="#2c353f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(112,470) rotate(0) scale(1)">
+<path d="M-26,-190 V-226 H26 V-190" fill="none" stroke="#0f172a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-26,-190 V-226 H26 V-190" fill="none" stroke="#a9b4bf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-46,-196 H46 Q62,-196 62,-180 V-16 Q62,0 46,0 H-46 Q-62,0 -62,-16 V-180 Q-62,-196 -46,-196 Z" fill="#b5652e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,-196 H46 Q62,-196 62,-180 V-16 Q62,0 46,0 H44 Z" fill="#86461c" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-46,-196 H46 Q62,-196 62,-180 V-16 Q62,0 46,0 H-46 Q-62,0 -62,-16 V-180 Q-62,-196 -46,-196 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-32,-188 V-8 M0,-188 V-8 M32,-188 V-8" fill="none" stroke="#0f172a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-50,-176 V-60" fill="none" stroke="#d08a55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M182,366 l14,-34 V444 L182,478 Z" fill="#7f8c99" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="26" y="366" width="156" height="112" rx="3" fill="#a9b4bf" stroke="#0f172a" stroke-width="3"/>
+<path d="M30,371 H178" fill="none" stroke="#d3dae1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(104,410) rotate(0) scale(1)">
+<rect x="-34" y="0" width="68" height="46" rx="7" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+<path d="M-13,0 v-13 h26 v13 M-18,2 V44 M18,2 V44" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="206" y="458" width="82" height="20" rx="6" fill="#1f8480" stroke="#0f172a" stroke-width="3"/>
+<rect x="272" y="460" width="14" height="16" rx="5" fill="#125f60"/>
+<rect x="206" y="438" width="82" height="20" rx="6" fill="#f7b32b" stroke="#0f172a" stroke-width="3"/>
+<rect x="272" y="440" width="14" height="16" rx="5" fill="#cc8a12"/>
+<rect x="206" y="418" width="82" height="20" rx="6" fill="#2f6be0" stroke="#0f172a" stroke-width="3"/>
+<rect x="272" y="420" width="14" height="16" rx="5" fill="#1f4aa8"/>
+<path d="M206,418 L222,374 H276 L288,418 Z" fill="#6c9bf5" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236,374 L249,392 L262,374 Z" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249,392 V418" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="249" cy="400" rx="2.2" ry="2.2" fill="#0f172a"/>
+<ellipse cx="249" cy="410" rx="2.2" ry="2.2" fill="#0f172a"/>
+<g transform="translate(222,412) rotate(0) scale(0.72)">
+<path d="M-13,0 H13 V44 C13,50 30,54 32,66 C33,78 24,82 12,82 C-6,82 -13,70 -13,56 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12,16 H12 M-12,32 H12" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32,66 C33,78 24,82 14,82 C12,74 18,66 28,60 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-13,0 H13 V44 C13,50 30,54 32,66 C33,78 24,82 12,82 C-6,82 -13,70 -13,56 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<circle cx="28" cy="28" r="20" fill="#0f766e"/>
+<path d="M18 29 L25 36 L38 21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

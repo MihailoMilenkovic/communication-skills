@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1052" viewBox="0 0 640 1052" font-family="'Noto Sans', sans-serif" font-size="20" fill="#444" role="img" aria-labelledby="a b">
+<title id="a">The insulation probably helped: 21% less gas in 2025</title>
+<desc id="b">Gas use in m³ per month, 2024 then 2025. Jan 820, 610; Feb 760, 580; Mar 590, 470; Apr 310, 300; May 120, meter broken; Jun 40, 45; Jul 35, 38; Aug 36, 37; Sep 90, 85; Oct 280, 230; Nov 560, 410; Dec 790, 620. Insulation was put in in December 2024. Not corrected for weather.</desc>
+<rect width="640" height="1052" fill="#fff"/>
+<g font-size="34" font-weight="700">
+<text x="24" y="50" fill="#222">The insulation probably helped:</text>
+<text x="24" y="92" fill="#b3470a">21% less gas in 2025</text>
+</g>
+<text x="24" y="130">3,425 m³, down from 4,311 m³ in 2024 (both without May)</text>
+<text x="616" y="178" text-anchor="end">Change, m³</text>
+<g fill="#c6cace">
+<rect x="76" y="194" width="410" height="24"/>
+<rect x="76" y="256" width="380" height="24"/>
+<rect x="76" y="318" width="295" height="24"/>
+<rect x="76" y="380" width="155" height="24"/>
+<rect x="76" y="442" width="60" height="24"/>
+<rect x="76" y="504" width="20" height="24"/>
+<rect x="76" y="566" width="17.5" height="24"/>
+<rect x="76" y="628" width="18" height="24"/>
+<rect x="76" y="690" width="45" height="24"/>
+<rect x="76" y="752" width="140" height="24"/>
+<rect x="76" y="814" width="280" height="24"/>
+<rect x="76" y="876" width="395" height="24"/>
+</g>
+<g fill="#b3470a">
+<rect x="76" y="219" width="305" height="24"/>
+<rect x="76" y="281" width="290" height="24"/>
+<rect x="76" y="343" width="235" height="24"/>
+<rect x="76" y="405" width="150" height="24"/>
+<rect x="76" y="529" width="22.5" height="24"/>
+<rect x="76" y="591" width="19" height="24"/>
+<rect x="76" y="653" width="18.5" height="24"/>
+<rect x="76" y="715" width="42.5" height="24"/>
+<rect x="76" y="777" width="115" height="24"/>
+<rect x="76" y="839" width="205" height="24"/>
+<rect x="76" y="901" width="310" height="24"/>
+</g>
+<g>
+<text x="493" y="213">820 m³</text>
+<text x="463" y="275">760</text>
+<text x="378" y="337">590</text>
+<text x="238" y="399">310</text>
+<text x="143" y="461">120</text>
+<text x="103" y="523">40</text>
+<text x="101" y="585">35</text>
+<text x="101" y="647">36</text>
+<text x="128" y="709">90</text>
+<text x="223" y="771">280</text>
+<text x="363" y="833">560</text>
+<text x="478" y="895">790</text>
+</g>
+<text x="76" y="486" fill="#b3470a">2025: no reading, the meter was broken</text>
+<g fill="#b3470a" font-weight="700">
+<text x="388" y="238">610 m³</text>
+<text x="373" y="300">580</text>
+<text x="318" y="362">470</text>
+<text x="233" y="424">300</text>
+<text x="106" y="548">45</text>
+<text x="102" y="610">38</text>
+<text x="102" y="672">37</text>
+<text x="126" y="734">85</text>
+<text x="198" y="796">230</text>
+<text x="288" y="858">410</text>
+<text x="393" y="920">620</text>
+</g>
+<g fill="#222" font-weight="700">
+<text x="24" y="225">Jan</text>
+<text x="24" y="287">Feb</text>
+<text x="24" y="349">Mar</text>
+<text x="24" y="411">Apr</text>
+<text x="24" y="473">May</text>
+<text x="24" y="535">Jun</text>
+<text x="24" y="597">Jul</text>
+<text x="24" y="659">Aug</text>
+<text x="24" y="721">Sep</text>
+<text x="24" y="783">Oct</text>
+<text x="24" y="845">Nov</text>
+<text x="24" y="907">Dec</text>
+</g>
+<g fill="#222" font-weight="700" text-anchor="end">
+<text x="616" y="225">−210</text>
+<text x="616" y="287">−180</text>
+<text x="616" y="349">−120</text>
+<text x="616" y="411">−10</text>
+<text x="616" y="535">+5</text>
+<text x="616" y="597">+3</text>
+<text x="616" y="659">+1</text>
+<text x="616" y="721">−5</text>
+<text x="616" y="783">−50</text>
+<text x="616" y="845">−150</text>
+<text x="616" y="907">−170</text>
+</g>
+<text x="86" y="213" fill="#222">2024</text>
+<text x="86" y="238" fill="#fff" font-weight="700">2025</text>
+<text x="86" y="895" fill="#222">Insulation put in this month</text>
+<text x="180" y="584">Summer use stayed about the same.</text>
+<text x="180" y="610">The savings are in the cold months.</text>
+<text x="24" y="972">We can’t be sure it was all the insulation: a milder</text>
+<text x="24" y="1000">winter also cuts gas use, and this doesn’t correct</text>
+<text x="24" y="1028">for the weather.</text>
+</svg>

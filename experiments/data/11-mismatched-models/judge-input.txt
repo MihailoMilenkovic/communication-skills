@@ -1,0 +1,420 @@
+1. Situation: Bruno and Kate drive for a delivery company. The bridge into the old town is open again.
+   Text: Why no bridge over the river?
+2. Situation: Moira is teaching Jack to make her chilli. Those dried peppers are much hotter than you would think.
+   Text: Let me see. It's quite a hot one. Would you mind knocking it out first?
+3. Situation: Tara and Nick are brother and sister. Their parents have decided to sell the family house.
+   Text: Come and get your boxes from the attic.
+4. Situation: Tess is helping her neighbour Ali set up his new phone. Ali's old phone fell into the sea with all his photos on it.
+   Text: Thank you for saving us this disappointment. We were told to bring everything into a museum.
+5. Situation: Elif and Mark work in the office of a law firm. At ten this morning their biggest client will visit the office.
+   Text: Our lawyer has been here all morning.
+6. Situation: Hal is showing Dina how to use the office printer. The printer jams when the lower tray is used.
+   Text: Have you ever had trouble loading a printer?
+7. Situation: Cleo is helping Sven put together a wardrobe. The two side panels look the same, but one is upside down in the drawing.
+   Text: Mine... what's mine?
+8. Situation: Tess is helping her neighbour Ali set up his new phone. All of Ali's photos were on the old phone that dropped into the sea.
+   Text: Sam, you will really regret buying <ap> these photos.
+9. Situation: Moira is teaching Jack to make her chilli. The dried peppers are far stronger than they look.
+   Text: Start with half of one and taste it.
+10. Situation: Bea is helping Andre bake bread for the first time. The oven runs much hotter than its dial says.
+   Text: Bad idea. So much butter! Give me an hour, and you'll comme!!!
+11. Situation: Ivan and Rosa manage a warehouse.
+   Text: Ivan could look after yourself in the workshop.
+12. Situation: Hal is showing Dina how to use the office printer. The upper tray is empty, and the lower tray works well.
+   Text: Hi Im Hal from my home country. They got the printer.
+13. Situation: Greta and Luis run a bakery. No flour came last night, although it was ordered.
+   Text: He cannot make bread.
+14. Situation: Zoe is explaining the washing machine to her flatmate Ken. The door of the machine leaks when the drum is full.
+   Text: Only fill it halfway.
+15. Situation: Wes and Amina are electricians on a building site. The power on the second floor is switched off.
+   Text: One of our wires might be shorted out.
+16. Situation: Nina and Carl build a web shop for a client. Since the update last night, every card payment is taken two times.
+   Text: Who will collect the remaining two returned cards in two days?
+17. Situation: Cleo is helping Sven put together a wardrobe. The drawing shows both side panels the right way up.
+   Text: Who's that man over there at the folded paper? Should we help him fold straight?
+18. Situation: Elif and Mark work in the office of a law firm. Their largest client is coming in person at ten today.
+   Text: Yes. I’ll secure his car and we’ll meet in the park at five.
+19. Situation: Milo is teaching Fay to paint her kitchen walls. The walls still have grease on them from years of cooking.
+   Text: Wash everything with soap before you open the tin.
+20. Situation: Olga and Marc live next door to their aunt. Their aunt has locked herself out of her flat.
+   Text: Who is the lock-pawn killer?
+21. Situation: Mila and her father Stefan talk every week. Mila failed her driving test today.
+   Text: I can't stand him! You add: he likes fast cars.
+22. Situation: Vera and Leo are taking their children to the seaside. Their younger son gets carsick on long drives.
+   Text: Stop it! Because I feel sick straight after driving for an hour!
+23. Situation: Kofi is explaining to Jane how to use his old car.
+   Text: Hold on, I will carry it to the side of the road.
+24. Situation: Ada and Felix are nurses on the same ward.
+   Text: May I come in, please?
+25. Situation: Eva and her brother Dan look after their father. Their father has a broken wrist after a fall in the garden.
+   Text: You took your hand from what?
+26. Situation: Lotte is telling Finn how to feed her cat while she is away. The cat hides her pills and spits them out later.
+   Text: Spit out your pills, Ellie.
+27. Situation: Ada and Felix are nurses on the same ward. The patient in bed four fell when he got up alone last night.
+   Text: Close to the bed just next to you.
+28. Situation: Lucia and Max share a house with their grandmother. Their grandmother got a new hearing aid and hears well.
+   Text: Tina's new grandmother says she has an easy job.
+29. Situation: Hal is showing Dina how to use the office printer. The printer jams when the lower tray is used.
+   Text: Always choose the top one in the menu.
+30. Situation: Anna and Peter have a baby who is eight months old.
+   Text: I just gave birth to a perfectly healthy baby girl.
+31. Situation: Eva and her brother Dan look after their father. Their father fell in the garden and broke his wrist.
+   Text: He can't cut his own food for now.
+32. Situation: Bruno and Kate drive for a delivery company. The bridge into the old town is closed for repairs.
+   Text: Could you tell me if there's a better way to get there?
+33. Situation: Hana and Pete teach at the same primary school.
+   Text: Please can you come to my end of term assembly?
+34. Situation: Milo is teaching Fay to paint her kitchen walls.
+   Text: Here you are.
+35. Situation: Lucia and Max share a house with their grandmother.
+   Text: Spare a hand on Sunday afternoon?
+36. Situation: Vera and Leo are taking their children to the seaside. Their younger son sleeps on long drives.
+   Text: Oh noes! We reckon we shall need a mooring!
+37. Situation: Lotte is telling Finn how to feed her cat while she is away. The cat keeps the pills in her mouth and spits them out afterwards.
+   Text: Wait, lick my mouth and spit them out.
+38. Situation: Bea is helping Andre bake bread for the first time. The dial of the oven shows less heat than there really is.
+   Text: There's nothing wrong with it. It could be fixed later.
+39. Situation: Priya and Tom are writing a grant application together. The application is now due this Friday, because the funder changed the date.
+   Text: Does the funder have the new dates in mind?
+40. Situation: Gina and Tim take turns to cook for the family. The cousin who visits for dinner is now a vegetarian.
+   Text: Last day I make a super dessert.
+41. Situation: Maja and Oliver have a six-year-old daughter. The toy rabbit that their daughter loves was left behind at the airport.
+   Text: Can you pass me the ball so I can pick up the rabbit?
+42. Situation: Greta and Luis run a bakery. The flour delivery did not arrive last night.
+   Text: What did I overspend?
+43. Situation: Moira is teaching Jack to make her chilli. The dried peppers are sweet and mild.
+   Text: Here, sir, are your chilli peppers.
+44. Situation: Lena and Omar work in the kitchen of a restaurant. The guests at table six have no allergies.
+   Text: Mine don't eat gluten.
+45. Situation: Tara and Nick are brother and sister. Their parents have decided to sell the family house.
+   Text: I am sorry, you are not coming anyway.
+46. Situation: Olga and Marc live next door to their aunt. Their aunt has locked herself out of her flat.
+   Text: Do we still have her spare key?
+47. Situation: Clara and Jon are planning their mother's birthday. Their mother does not suspect anything about the party.
+   Text: Write a letter to your mother with a list of the things you're doing so she won't be surprised.
+48. Situation: Mila and her father Stefan talk every week.
+   Text: I said you were going mad.
+49. Situation: Rita and Paul have two teenagers. The school called because their son missed classes all week.
+   Text: I can't go because I think Sam's playing basketball with my son.
+50. Situation: Marta and Joel run the front desk of a small hotel. There has been no hot water since the boiler failed this morning.
+   Text: Later this evening it will give mixed results.
+51. Situation: Dora and Hugo hire people for a small company. The candidate they liked best took another job.
+   Text: How on earth did that man lose his job?
+52. Situation: Bea is helping Andre bake bread for the first time.
+   Text: Can you tell me how to fold the dough better ?
+53. Situation: Kofi is explaining to Jane how to use his old car. The petrol gauge is broken and always shows full.
+   Text: Fill it up every three hundred kilometres.
+54. Situation: Petra is telling Gus how to close the shop at night. The alarm is broken and does not need a code.
+   Text: You won’t be able to open the store unless I share the key with you.
+55. Situation: Yuki and Ben look after the animals at a zoo. The young elephant has not eaten for two days.
+   Text: The vet wants to see her before we open.
+56. Situation: Rafa is helping June prepare for a hike.
+   Text: Stir this coffee over the open flame.
+57. Situation: Hal is showing Dina how to use the office printer. Paper gets stuck if the printer takes it from the bottom tray.
+   Text: Offer to teach me a lesson, d sandwich for d Berlie.
+58. Situation: Bea is helping Andre bake bread for the first time. The oven is exactly as hot as its dial says.
+   Text: How could I give your temperature quickly inside the oven?
+59. Situation: Anna and Peter have a baby who is eight months old. The baby is getting his first teeth and cried all night.
+   Text: I only slept for two hours.
+60. Situation: Sam and Judit organise a conference. The main speaker has arrived and is ready.
+   Text: Would you like to hear what another member of the conference audience said?
+61. Situation: Yuki and Ben look after the animals at a zoo. The young elephant is eating well again.
+   Text: Mmm! That smells delicious.
+62. Situation: Bruno and Kate drive for a delivery company. The bridge into the old town is closed for repairs.
+   Text: Go round by the motorway, it's faster today.
+63. Situation: Ines and Karl have a dog called Bobo. Bobo ate a whole bar of chocolate.
+   Text: The vet says to bring him in right away.
+64. Situation: Zoe is explaining the washing machine to her flatmate Ken.
+   Text: Find the biggest button on the buttonboard in the bottom right.
+65. Situation: Lena and Omar work in the kitchen of a restaurant. A guest at table six is allergic to nuts.
+   Text: Could you get out of the relationship that brought you here?
+66. Situation: Priya and Tom are writing a grant application together. The funder moved the deadline forward to this Friday.
+   Text: Drop everything else, we have three days left.
+67. Situation: Anna and Peter have a baby who is eight months old. The baby is getting his first teeth and cried all night.
+   Text: Papa just got home and fed baby again.
+68. Situation: Lotte is telling Finn how to feed her cat while she is away.
+   Text: Come with me to my house. Please have fun.
+69. Situation: Lena and Omar work in the kitchen of a restaurant.
+   Text: :)
+70. Situation: Priya and Tom are writing a grant application together.
+   Text: Maybe Studia Publica will be able to support us.
+71. Situation: Wes and Amina are electricians on a building site. The power on the second floor is still switched on.
+   Text: Is there anything you'd like to do for me at work tonight?
+72. Situation: Nora is showing Will how to look after her plants.
+   Text: Help me water these plants.
+73. Situation: Hana and Pete teach at the same primary school. The school shuts early today because a lot of snow will fall before noon.
+   Text: Please bring your umbrella.
+74. Situation: Sofia and Emil are getting married in June.
+   Text: How are you getting on?
+75. Situation: Nina and Carl build a web shop for a client. Last night's update went well and payments work.
+   Text: Thanks for updating me on Van and his news. Keep it up. Newsletter 02 - TOPIC - ARRAY_FILTER.
+76. Situation: Petra is telling Gus how to close the shop at night.
+   Text: How do the two postal workers find the Post Office?
+77. Situation: Sam and Judit organise a conference. The main speaker has lost her voice.
+   Text: Can you replace me with Martin Bingham?
+78. Situation: Marta and Joel run the front desk of a small hotel.
+   Text: Writing a letter doesn’t need to be very private.
+79. Situation: Olga and Marc live next door to their aunt.
+   Text: What is the weather like for the next few days?
+80. Situation: Iris is telling Rob how to get to her cabin.
+   Text: Find your way straight through the trees: take the left fork.
+81. Situation: Bruno and Kate drive for a delivery company.
+   Text: Let me send them an information letter about the company.
+82. Situation: Rafa is helping June prepare for a hike. There is no water anywhere along the trail.
+   Text: Good!
+83. Situation: Mila and her father Stefan talk every week. Mila passed her driving test today.
+   Text: I can finally pick you up from work!
+84. Situation: Iris is telling Rob how to get to her cabin. The road to the cabin is flooded at the river.
+   Text: Park at the church and walk from there.
+85. Situation: Ivan and Rosa manage a warehouse. One of the two forklifts failed its safety check.
+   Text: Protect this from another accident.
+86. Situation: Zoe is explaining the washing machine to her flatmate Ken. The door of the machine leaks when the drum is full.
+   Text: What can I do, Ken? It's freezing cold out here today.
+87. Situation: Bruno and Kate drive for a delivery company. Repairs have shut the bridge that leads to the old town.
+   Text: Why is the old town shut down?
+88. Situation: Ines and Karl have a dog called Bobo. Bobo ate a whole bar of chocolate.
+   Text: Bobo is starting to act like a _______________. What chocolate could Ines do with Bobo? Well, Ines could use Bobo to help her have fun on Halloween. She could make
+89. Situation: Elif and Mark work in the office of a law firm. Their largest client is coming in person at ten today.
+   Text: Please book the big meeting room and order coffee.
+90. Situation: Ruth and her son Adam live in different cities.
+   Text: I'm going to see them together. I want to be there before they leave.
+91. Situation: Rita and Paul have two teenagers. Their son was not in class this week, the school said on the phone.
+   Text: Did you see him?
+92. Situation: Dora and Hugo hire people for a small company. The candidate they liked best said yes.
+   Text: Good afternoon. It seems that everyone's been looking for me.
+93. Situation: Wes and Amina are electricians on a building site.
+   Text: When can we have the electricity?"
+94. Situation: Tara and Nick are brother and sister. The house they grew up in will be sold, their parents have decided.
+   Text: Very well. I'm sure you'll want to move in now. None of us will leave the place for a long time.
+95. Situation: Sofia and Emil are getting married in June. The place they booked for the wedding confirmed the date.
+   Text: They are coming this weekend?
+96. Situation: Greta and Luis run a bakery. The flour delivery arrived last night as planned.
+   Text: You provided the main bracket. See you at lunchtime.
+97. Situation: Maja and Oliver have a six-year-old daughter. Their daughter lost her favourite toy rabbit at the airport.
+   Text: She won't go to sleep without it.
+98. Situation: Mila and her father Stefan talk every week. Today Mila got her driving licence.
+   Text: I can't believe it!
+99. Situation: Milo is teaching Fay to paint her kitchen walls. The walls still have grease on them from years of cooking.
+   Text: Go on and paint the walls as quickly as you can. You have to finish this painting by next Thursday. It is Saturday. Help yourself to whatever the washing machine does not want to do. Wash
+100. Situation: Ada and Felix are nurses on the same ward. The patient in bed four fell when he got up alone last night.
+   Text: Don't let him walk to the bathroom by himself.
+101. Situation: Milo is teaching Fay to paint her kitchen walls. Years of cooking have left the walls greasy.
+   Text: Let's call [dr. Mike's last name] to see what he thinks about refitting.
+102. Situation: Cleo is helping Sven put together a wardrobe.
+   Text: Well, it’s not what I was hoping for, but I’ll be happy.
+103. Situation: Yuki and Ben look after the animals at a zoo.
+   Text: We all like being here, yes.
+104. Situation: Rafa is helping June prepare for a hike. Along the whole trail you cannot find water.
+   Text: Divide the water into three bottles.
+105. Situation: Greta and Luis run a bakery. The flour delivery did not arrive last night.
+   Text: We only have enough for the small loaves.
+106. Situation: Clara and Jon are planning their mother's birthday.
+   Text: Help clean upstairs then have dinner together.
+107. Situation: Marta and Joel run the front desk of a small hotel. The boiler broke this morning and there is no hot water.
+   Text: The electricity must have been shut off this morning.
+108. Situation: Vera and Leo are taking their children to the seaside. On long car trips their younger son feels sick.
+   Text: Why did you have to go and sit with the other child?
+109. Situation: Lucia and Max share a house with their grandmother. Their grandmother cannot hear well since her hearing aid broke.
+   Text: Who could help Max step into his grandma's house to learn about the world?
+110. Situation: Theo is helping Marie book a trip by train. Trains that leave after nine cost a lot less.
+   Text: Have you booked the trains of the night?
+111. Situation: Theo is helping Marie book a trip by train.
+   Text: Which one is that with the more fluent accent (sounds American or Brit)?
+112. Situation: Rita and Paul have two teenagers. The school called to say their son is doing very well.
+   Text: Customer on call from Jenny, telling us to turn on broken lights.
+113. Situation: Hana and Pete teach at the same primary school. Heavy snow is expected before noon, so the school closes early.
+   Text: Haven't got a sled, well don't need one yet.
+114. Situation: Ines and Karl have a dog called Bobo.
+   Text: He always gets mad at waking me at night. Bloody'm.
+115. Situation: Kofi is explaining to Jane how to use his old car. The petrol gauge works and the tank is full.
+   Text: Too bad I have to charge it again.
+116. Situation: Anna and Peter have a baby who is eight months old. All night the baby was crying, because his first teeth are coming.
+   Text: I need to ask Hu and Peter about that baby.
+117. Situation: Clara and Jon are planning their mother's birthday. Their mother already knows that a surprise party is planned.
+   Text: Who will attend your party today?
+118. Situation: Lena and Omar work in the kitchen of a restaurant. Someone at table six cannot eat nuts.
+   Text: Someone stole the rice from the eldawiya at table six yesterday evening.
+119. Situation: Priya and Tom are writing a grant application together. The funder says the deadline is still the end of next month.
+   Text: Have we got enough time to finish it then?
+120. Situation: Dora and Hugo hire people for a small company. The candidate they liked best took another job.
+   Text: Let's call the second person on the list.
+121. Situation: Ada and Felix are nurses on the same ward. The patient in bed four slept well and walks on his own.
+   Text: Do you mind telling someone who is in bed four what he should do next time?
+122. Situation: Hal is showing Dina how to use the office printer.
+   Text: Looking at the script means I can keep up with the printers.
+123. Situation: Maja and Oliver have a six-year-old daughter. Their daughter has her favourite toy rabbit with her.
+   Text: Can you count the rabbit?
+124. Situation: Priya and Tom are writing a grant application together. The funder moved the deadline forward to this Friday.
+   Text: Apply tonight.
+125. Situation: Gina and Tim take turns to cook for the family.
+   Text: Who's that? Is he Paul?
+126. Situation: Vera and Leo are taking their children to the seaside. Their younger son gets carsick on long drives.
+   Text: Let him sit in the front this time.
+127. Situation: Cleo is helping Sven put together a wardrobe. One of the two similar side panels is drawn the wrong way up.
+   Text: OK. So which size does this shoulder bag start from?
+128. Situation: Elif and Mark work in the office of a law firm.
+   Text: Mark wants me to supervise her in delivering the compensation because she is a senior civil servant.
+129. Situation: Olga and Marc live next door to their aunt. Their aunt is at home in her flat.
+   Text: Do you know where my aunt is?
+130. Situation: Moira is teaching Jack to make her chilli.
+   Text: Here are some ingredients to help you.
+131. Situation: Rafa is helping June prepare for a hike. There are several springs along the trail.
+   Text: Coordinates for Bouldderes Cave get me started
+132. Situation: Nora is showing Will how to look after her plants. The cactus needs almost no water in winter.
+   Text: Oh, so a drop of water after sunset can make it leave.
+133. Situation: Kofi is explaining to Jane how to use his old car. The fuel needle is stuck on full, even when the tank is empty.
+   Text: Hold on a sec. I'm going right into Carbon Shutdown 505.
+134. Situation: Milo is teaching Fay to paint her kitchen walls. The walls have been washed and are clean.
+   Text: First paint smaller areas, then paint larger to get the same look as I was showing you. Then paint entire walls in a pale colour. That will be half finished.
+135. Situation: Eva and her brother Dan look after their father. Their father is well and works in the garden every day.
+   Text: On Thursday what kind of work did you do?
+136. Situation: Zoe is explaining the washing machine to her flatmate Ken. When there is too much in the drum, water comes out of the door.
+   Text: Why don’t my kids put the washing machine to sleep?
+137. Situation: Cleo is helping Sven put together a wardrobe. The two side panels look the same, but one is upside down in the drawing.
+   Text: Look for the small holes, they go at the top.
+138. Situation: Ada and Felix are nurses on the same ward. Last night the man in bed four tried to stand by himself and fell.
+   Text: What did he tell me?
+139. Situation: Maja and Oliver have a six-year-old daughter. Their daughter lost her favourite toy rabbit at the airport.
+   Text: If only I could bring it back! Then she might be happy again.
+140. Situation: Petra is telling Gus how to close the shop at night. After you type the code, you have thirty seconds before the alarm is on.
+   Text: Can you type the code?
+141. Situation: Nina and Carl build a web shop for a client.
+   Text: Maybe I can help them.
+142. Situation: Sofia and Emil are getting married in June. The place they booked for the wedding has gone out of business.
+   Text: They won't give us the deposit back.
+143. Situation: Theo is helping Marie book a trip by train. The tickets get much cheaper if you travel after nine.
+   Text: You're on the right track!
+144. Situation: Ruth and her son Adam live in different cities. A storm stopped Adam's train, so it does not run.
+   Text: I think it's raining.
+145. Situation: Hana and Pete teach at the same primary school. Heavy snow is expected before noon, so the school closes early.
+   Text: Call the parents and ask them to come at eleven.
+146. Situation: Tess is helping her neighbour Ali set up his new phone.
+   Text: Let's logout before he can do it.
+147. Situation: Mila and her father Stefan talk every week. Mila passed her driving test today.
+   Text: I drove very fast in - it was during the summer!
+148. Situation: Eva and her brother Dan look after their father. Their father fell in the garden and broke his wrist.
+   Text: Can my father go straight home?
+149. Situation: Sam and Judit organise a conference. The keynote speaker cannot talk because her voice is gone.
+   Text: Miri is a fantastic psychotherapist who can help us find the right focus on this and this.
+150. Situation: Dora and Hugo hire people for a small company. Their favourite candidate has accepted an offer somewhere else.
+   Text: Are you expecting someone back?
+151. Situation: Wes and Amina are electricians on a building site. The second floor still has live current.
+   Text: Do you mind if my trolly goes out with the heat at fifty degrees?
+152. Situation: Bea is helping Andre bake bread for the first time. The oven runs much hotter than its dial says.
+   Text: Set it twenty degrees lower than the recipe.
+153. Situation: Elif and Mark work in the office of a law firm. Their largest client cancelled the visit.
+   Text: What could I do to get you back on the phone?
+154. Situation: Ivan and Rosa manage a warehouse. A forklift did not pass the safety inspection, so one is left.
+   Text: Excuse me, sir, I'm waiting for a car.
+155. Situation: Ruth and her son Adam live in different cities. Adam's train is on time.
+   Text: I'm looking forward to my train to Detroit.
+156. Situation: Dora and Hugo hire people for a small company.
+   Text: Have they come already?
+157. Situation: Clara and Jon are planning their mother's birthday. Their mother found out about the surprise party.
+   Text: Who told her about it?
+158. Situation: Sofia and Emil are getting married in June. Their wedding venue closed for good.
+   Text: They need a room nearby.
+159. Situation: Zoe is explaining the washing machine to her flatmate Ken. The door of the machine was repaired and does not leak.
+   Text: Great!
+160. Situation: Marta and Joel run the front desk of a small hotel. The boiler broke this morning and there is no hot water.
+   Text: Tell the guests they can shower at the gym next door.
+161. Situation: Tess is helping her neighbour Ali set up his new phone. Ali's old phone fell into the sea with all his photos on it.
+   Text: Sign in with your email and see what comes back.
+162. Situation: Tara and Nick are brother and sister.
+   Text: Did you play other tricks before coming to Christmas?
+163. Situation: Hana and Pete teach at the same primary school. The weather is mild and the school closes at the usual time.
+   Text: Let’s tarts off earlier like you did last time.
+164. Situation: Marta and Joel run the front desk of a small hotel. The boiler was serviced this morning and the hot water is fine.
+   Text: Hey, good morning. Are you on our shores now?
+165. Situation: Nora is showing Will how to look after her plants. The cactus needs almost no water in winter.
+   Text: Once a month is enough for that one.
+166. Situation: Ivan and Rosa manage a warehouse. One of the two forklifts failed its safety check.
+   Text: Nobody drives the yellow one until it's repaired.
+167. Situation: Theo is helping Marie book a trip by train. The tickets get much cheaper if you travel after nine.
+   Text: Take the ten o'clock one, it's half the price.
+168. Situation: Gina and Tim take turns to cook for the family. Their cousin who is coming to dinner loves steak.
+   Text: Are you happy with the steak, Gin, because you do not want to let us cook?
+169. Situation: Ines and Karl have a dog called Bobo. Bobo ate his normal dinner.
+   Text: It was only his dinner.
+170. Situation: Petra is telling Gus how to close the shop at night. The alarm starts only thirty seconds after the code is entered.
+   Text: Go make it at five thirty.
+171. Situation: Nora is showing Will how to look after her plants. In winter the cactus should stay nearly dry.
+   Text: Does the watering station come down to below zero?
+172. Situation: Greta and Luis run a bakery.
+   Text: How many gratings do you need to do a standard door?
+173. Situation: Tess is helping her neighbour Ali set up his new phone. Ali's old phone still works and has all his photos on it.
+   Text: Good thing I pay him every Friday by my credit card.
+174. Situation: Iris is telling Rob how to get to her cabin. Water covers the road to the cabin where it meets the river.
+   Text: Let’s go and get it
+175. Situation: Ruth and her son Adam live in different cities. Adam's train was cancelled because of a storm.
+   Text: I won't make it for dinner tonight.
+176. Situation: Ines and Karl have a dog called Bobo. A full chocolate bar was eaten by Bobo.
+   Text: A chocolate bar and an inerval were always eaten by Bobo.
+177. Situation: Lucia and Max share a house with their grandmother. Their grandmother cannot hear well since her hearing aid broke.
+   Text: Knock loudly and wait a bit longer at the door.
+178. Situation: Lotte is telling Finn how to feed her cat while she is away. The cat takes her pills without any trouble.
+   Text: Help! There are pills everywhere!
+179. Situation: Nora is showing Will how to look after her plants. The fern needs a lot of water in winter.
+   Text: Place the water bottle into the pot.
+180. Situation: Rita and Paul have two teenagers. The school called because their son missed classes all week.
+   Text: Did he say anything to you about it?
+181. Situation: Clara and Jon are planning their mother's birthday. Their mother found out about the surprise party.
+   Text: I'm worried that someone's going to mess up. [to yourself].
+182. Situation: Rafa is helping June prepare for a hike. There is no water anywhere along the trail.
+   Text: Carry at least three litres each.
+183. Situation: Ivan and Rosa manage a warehouse. Both forklifts passed their safety check.
+   Text: Won't fenders rip off!
+184. Situation: Nina and Carl build a web shop for a client. Customers have been charged twice since last night's update.
+   Text: Turn off the checkout page right now.
+185. Situation: Ruth and her son Adam live in different cities. Adam's train was cancelled because of a storm.
+   Text: How do your parents reach you now?
+186. Situation: Sam and Judit organise a conference.
+   Text: Could you come?
+187. Situation: Iris is telling Rob how to get to her cabin. The road to the cabin is flooded at the river.
+   Text: Hurry up and find your way round the bank!
+188. Situation: Lotte is telling Finn how to feed her cat while she is away. The cat hides her pills and spits them out later.
+   Text: Crush it and mix it with the tuna.
+189. Situation: Olga and Marc live next door to their aunt. Their aunt is outside her flat without a key.
+   Text: When will you give us your key?
+190. Situation: Yuki and Ben look after the animals at a zoo. The young elephant has not eaten for two days.
+   Text: Let's go and pay the zookeepers!
+191. Situation: Iris is telling Rob how to get to her cabin. The road to the cabin is dry and open.
+   Text: Here she comes.
+192. Situation: Nina and Carl build a web shop for a client. Customers have been charged twice since last night's update.
+   Text: Google, software, office, programs, and We-ibrowser.
+193. Situation: Theo is helping Marie book a trip by train. The tickets cost the same all day.
+   Text: Where are we?
+194. Situation: Eva and her brother Dan look after their father.
+   Text: But actually I really miss him a lot.
+195. Situation: Sam and Judit organise a conference. The main speaker has lost her voice.
+   Text: Could you read her slides out loud for her?
+196. Situation: Gina and Tim take turns to cook for the family. Their cousin who is coming to dinner has stopped eating meat.
+   Text: That's horrible. It must not be that our neighbour John doesnt cook dinner himself.
+197. Situation: Wes and Amina are electricians on a building site. The power on the second floor is still switched on.
+   Text: Don't touch any of the wires up there.
+198. Situation: Kofi is explaining to Jane how to use his old car. The petrol gauge is broken and always shows full.
+   Text: How did you fix it?
+199. Situation: Lucia and Max share a house with their grandmother. Since her hearing aid stopped working, their grandmother hardly hears anything.
+   Text: Dulcinea’s wonderful singing, Donna.
+200. Situation: Rita and Paul have two teenagers.
+   Text: Does she have a cell phone?
+201. Situation: Maja and Oliver have a six-year-old daughter.
+   Text: Can you set up the cooking?
+202. Situation: Petra is telling Gus how to close the shop at night. The alarm starts only thirty seconds after the code is entered.
+   Text: Get your coat and keys before you touch the panel.
+203. Situation: Tara and Nick are brother and sister. Their parents want to keep the family house.
+   Text: Could you help out by plus at weekends?
+204. Situation: Sofia and Emil are getting married in June. The place they booked for the wedding has gone out of business.
+   Text: Their wedding will be nice.
+205. Situation: Gina and Tim take turns to cook for the family. Their cousin who is coming to dinner has stopped eating meat.
+   Text: Make the lasagne with spinach instead.
+206. Situation: Yuki and Ben look after the animals at a zoo. For two days the elephant calf has refused all food.
+   Text: It is eight o’clock now. How long has Yuki waited? You have understandably many examples of the amazing connection between the notions of “A Day in the Life of an Animal” and “
+207. Situation: Lena and Omar work in the kitchen of a restaurant. A guest at table six is allergic to nuts.
+   Text: Leave the pesto off that plate.
+208. Situation: Vera and Leo are taking their children to the seaside.
+   Text: Try my houseboat. I have 6 children and they love the sound
+209. Situation: Moira is teaching Jack to make her chilli. The dried peppers are far stronger than they look.
+   Text: Jack, I am sure the white pepper they are using for making!"
+210. Situation: Anna and Peter have a baby who is eight months old. The baby slept through the whole night.
+   Text: I just couldn’t sleep last night.

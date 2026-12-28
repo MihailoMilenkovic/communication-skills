@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="850" viewBox="0 0 980 850" role="img" aria-labelledby="t d" font-family="&quot;Noto Sans&quot;, sans-serif" font-size="20" fill="#222" text-anchor="middle">
+<title id="t">How refunds work</title>
+<desc id="d">A customer asks for a refund. If the item is damaged, ask for a photo first; then the order date doesn't matter. If it isn't damaged and the order is older than 30 days, there is no refund: offer a voucher. Otherwise the amount decides. Under €50, support refunds it right away. From €50 to €500, the team lead has to approve. Over €500, finance has to approve, which takes 3 days. The money is back in 5 working days, or the same day on a gift card.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666"/></marker></defs>
+<rect width="980" height="850" fill="#fff"/>
+<text x="40" y="54" font-size="32" font-weight="700" text-anchor="start">How refunds work</text>
+<g fill="none" stroke="#666" stroke-width="2">
+<g marker-end="url(#a)">
+<path d="M490 142V182"/><path d="M340 216H280"/><path d="M490 250V304"/><path d="M640 342H700"/><path d="M490 380V434"/>
+<path d="M160 250V468H340"/>
+<path d="M490 502V602"/><path d="M490 534H160V602"/><path d="M490 534H820V602"/>
+<path d="M490 682V744"/>
+</g>
+<path d="M160 682V712H820V682"/>
+</g>
+<g fill="#fff" stroke="#888" stroke-width="1.5">
+<rect x="340" y="86" width="300" height="56" rx="8"/>
+<rect x="40" y="182" width="240" height="68" rx="8"/>
+<rect x="40" y="602" width="240" height="80" rx="8"/><rect x="370" y="602" width="240" height="80" rx="8"/><rect x="700" y="602" width="240" height="80" rx="8"/>
+</g>
+<g fill="#e3edf7" stroke="#5b7fa3" stroke-width="1.5">
+<path d="M364 182H616L640 216L616 250H364L340 216z"/><path d="M364 304H616L640 342L616 380H364L340 342z"/><path d="M364 434H616L640 468L616 502H364L340 468z"/>
+</g>
+<rect x="700" y="304" width="240" height="76" rx="8" fill="#a63a1e"/>
+<rect x="300" y="744" width="380" height="80" rx="8" fill="#cdebd3" stroke="#3b8750" stroke-width="1.5"/>
+<text x="490" y="121">Customer asks for a refund</text>
+<text x="490" y="223" font-weight="700">Is the item damaged?</text>
+<text x="160" y="223">Ask for a photo first</text>
+<text x="490" y="334" font-size="17">Look at the order date.</text><text x="490" y="361" font-weight="700">Older than 30 days?</text>
+<g fill="#fff"><text x="820" y="336" font-weight="700">No refund</text><text x="820" y="363">Offer a voucher</text></g>
+<text x="490" y="475" font-weight="700">How much money?</text>
+<text x="160" y="636" font-weight="700">Support</text><text x="160" y="663" font-size="18">does it right away</text>
+<text x="490" y="636" font-weight="700">Team lead</text><text x="490" y="663" font-size="18">has to approve</text>
+<text x="820" y="636" font-weight="700">Finance</text><text x="820" y="663" font-size="18">has to approve (3 days)</text>
+<text x="490" y="778" font-weight="700">Money is back in 5 working days</text><text x="490" y="806" font-size="18">On a gift card: the same day</text>
+<g font-size="18">
+<text x="312" y="207">Yes</text><text x="668" y="333">Yes</text>
+<g text-anchor="start"><text x="502" y="281">No</text><text x="502" y="411">No</text>
+<text x="172" y="336">The order date</text><text x="172" y="360">doesn’t matter</text>
+<text x="172" y="572">Under €50</text><text x="502" y="572">€50 to €500</text><text x="832" y="572">Over €500</text></g>
+</g>
+</svg>

@@ -1,0 +1,82 @@
+# Which patterns the deck holds, and the problem that each card opens with.
+# Keyed by pattern number; every pattern needs an entry, or the build stops.
+#
+# place: deck     the pattern has a card, with this field:
+#   problem       the headline, in the words of a person whose draft did not land. The
+#                 picker repeats it, so it must fit one picker line.
+# place: covered  no card; the card of pattern `by` answers the same problem.
+# place: dropped  no card, and no card in the deck covers it.
+#
+# The choice of 17 rests on blind readers: three chose 17 of the 25 cards, and six
+# earlier readers named the cards that felt like duplicates.
+"01":
+  place: deck
+  problem: The picture led them wrong
+"02":
+  place: covered
+  by: "23"
+"03":
+  place: deck
+  problem: Everyone needs a different part of it
+"04":
+  place: deck
+  problem: They can't spot what I changed
+"05":
+  place: deck
+  problem: They can't find where it went
+"06":
+  place: deck
+  problem: Their eyes glaze over
+"07":
+  place: deck
+  problem: Is 7 a lot? Nobody can tell
+"08":
+  place: covered
+  by: "23"
+"09":
+  place: deck
+  problem: Too much detail to see the point
+"10":
+  place: dropped
+"11":
+  place: deck
+  problem: I wrote it down. Nobody read it
+"12":
+  place: deck
+  problem: They followed the steps and got stuck
+"13":
+  place: deck
+  problem: Something is missing. Nobody noticed
+"14":
+  place: deck
+  problem: They missed the one thing that matters
+"15":
+  place: covered
+  by: "03"
+"16":
+  place: dropped
+"17":
+  place: deck
+  problem: It keeps getting longer
+"18":
+  place: deck
+  problem: The pattern is there. Nobody sees it
+"19":
+  place: dropped
+"20":
+  place: covered
+  by: "24"
+"21":
+  place: deck
+  problem: We talked for an hour, decided nothing
+"22":
+  place: dropped
+"23":
+  place: deck
+  problem: They have to learn my symbols first
+"24":
+  place: deck
+  problem: It was clear to me, but not to them
+"25":
+  place: deck
+  problem: It only makes sense if I explain it

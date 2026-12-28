@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="&quot;Noto Sans&quot;, sans-serif" font-size="48" fill="#222" role="img" aria-labelledby="t d">
+<title id="t">Ads now bring 29% of our customers, up from 11%</title>
+<desc id="d">Share of customers, last year then this year. Friends 44%, 31%. Ads 11%, 29%. Search 28%, 27%. Shop window 12%, 9%. Don’t know 5%, 4%. There were 1,200 customers last year and 1,850 this year. Numbers of people are share times total, rounded to tens.</desc>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="80" y="120" font-size="70" font-weight="700">Ads now bring 29% of our customers, up from 11%</text>
+<text x="80" y="198" fill="#555">Share of all customers: 1,200 last year, 1,850 this year</text>
+
+<g text-anchor="end">
+<text x="390" y="337">Friends</text>
+<text x="390" y="493" font-weight="700" fill="#c84a00">Ads</text>
+<text x="390" y="649">Search</text>
+<text x="390" y="805">Shop window</text>
+<text x="390" y="961">Don’t know</text>
+</g>
+
+<!-- last year; 14 px = 1% -->
+<g fill="#c9c9c9">
+<rect x="420" y="262" width="616" height="54"/>
+<rect x="420" y="418" width="154" height="54"/>
+<rect x="420" y="574" width="392" height="54"/>
+<rect x="420" y="730" width="168" height="54"/>
+<rect x="420" y="886" width="70" height="54"/>
+</g>
+<g fill="#555">
+<text x="1052" y="306">44% last year, about 530 people</text>
+<text x="590" y="462">11%, about 130 people</text>
+<text x="828" y="618">28%</text>
+<text x="604" y="774">12%</text>
+<text x="506" y="930">5%</text>
+</g>
+
+<!-- this year -->
+<g fill="#666">
+<rect x="420" y="320" width="434" height="54"/>
+<rect x="420" y="476" width="406" height="54" fill="#c84a00"/>
+<rect x="420" y="632" width="378" height="54"/>
+<rect x="420" y="788" width="126" height="54"/>
+<rect x="420" y="944" width="56" height="54"/>
+</g>
+<text x="870" y="364">31% this year, about 570 people</text>
+<text x="842" y="520" font-weight="700" fill="#c84a00">29%, about 540 people</text>
+<text x="814" y="676">27%</text>
+<text x="562" y="832">9%</text>
+<text x="492" y="988">4%</text>
+</svg>

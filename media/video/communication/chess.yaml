@@ -1,0 +1,8 @@
+# One run of SmolLM2-360M at both ends, with arithmetic coding. The two stories differ in one word.
+# `bits` is what the sender's model wrote for `message`, and `read` is what the listener's
+# model made of the same bits.
+sender_story: He is playing in the final of a chess tournament. She is waiting at home for news.
+listener_story: He is playing in the semifinal of a chess tournament. She is waiting at home for news.
+message: I lost my queen, but I think I can still win.
+bits: "00011101100111101010110010000011010011100001100001001101"
+read: I'm leaving for New York City tomorrow.

@@ -1,0 +1,3702 @@
+{
+ "questions": {
+  "S1": {
+   "main": [
+    "Which pages are too slow, meaning they miss the target of loading in under 2.5 seconds?",
+    "Four pages miss the target: /search (6.4 s), /reviews (5.2 s, based on only 12 loads), /checkout (4.9 s) and /orders (3.8 s)."
+   ],
+   "more": [
+    [
+     "Which page is the slowest, and how long does it take to load?",
+     "/search, with a median of 6.4 seconds."
+    ],
+    [
+     "Which page's result should be treated with caution, and why?",
+     "/reviews, because only 12 loads were measured while the other pages have thousands."
+    ],
+    [
+     "Which page meets the target by the smallest margin?",
+     "/account, at 2.3 seconds, is only 0.2 seconds under the 2.5 second limit."
+    ],
+    [
+     "How much faster does /checkout need to get to reach the 2.5 second limit?",
+     "It needs to drop by just over 2.4 seconds, from 4.9 to under 2.5."
+    ]
+   ]
+  },
+  "S2": {
+   "main": [
+    "Did our gas use go down after the insulation was put in in December 2024?",
+    "Yes, in the 11 months that can be compared, gas use fell from 4,311 m3 in 2024 to 3,425 m3 in 2025, about 21% less, with nearly all of the drop in the colder months, which fits the insulation helping, although the data does not show whether the weather was also milder."
+   ],
+   "more": [
+    [
+     "Which month had the biggest drop in gas use from 2024 to 2025, and how big was it?",
+     "January, down 210 m3 (from 820 to 610)."
+    ],
+    [
+     "Did gas use also go down in the summer months, June to August?",
+     "No, it stayed about the same and was slightly higher in 2025, by 1 to 5 m3 a month."
+    ],
+    [
+     "Which month can't be compared between the two years, and why?",
+     "May, because the meter was broken in 2025."
+    ],
+    [
+     "Was the saving bigger in November or in October?",
+     "November, with 150 m3 less compared with 50 m3 less in October."
+    ]
+   ]
+  },
+  "S3": {
+   "main": [
+    "A customer asks for a refund: how do I decide whether they get one and who has to approve it?",
+    "Check the order date first: if it is older than 30 days there is no refund, only a voucher (unless the item is damaged and the customer sends a photo), and otherwise the amount decides, with support refunding under 50 euro right away, the team lead approving 50 to 500 euro, and finance approving over 500 euro."
+   ],
+   "more": [
+    [
+     "A customer wants a refund for an undamaged 30 euro item ordered 45 days ago. Can I refund it myself because it is under 50 euro?",
+     "No, it is older than 30 days, so offer a voucher instead."
+    ],
+    [
+     "A customer reports that an item ordered 40 days ago arrived damaged. What do I do first, and does the order's age rule out a refund?",
+     "Ask for a photo first; after that the order's age doesn't matter, so a refund is still possible."
+    ],
+    [
+     "Two customers with 10-day-old orders want refunds, one for 200 euro and one for 700 euro. Who has to approve each one?",
+     "The team lead approves the 200 euro refund and finance approves the 700 euro one."
+    ],
+    [
+     "Two refunds of 40 euro are made today, one to a gift card and one not. Which customer gets the money first, and when?",
+     "The gift card customer, on the same day; the other one waits 5 working days."
+    ]
+   ]
+  },
+  "S4": {
+   "main": [
+    "Which plan is cheapest for someone who uses about 8 GB a month, and what is the catch?",
+    "Plus is the cheapest at 14.99 euro a month because 8 GB fits within its 10 GB, but it ties you to a 24-month contract."
+   ],
+   "more": [
+    [
+     "What would I really pay per month on Basis if I use 8 GB?",
+     "18.99 euro (9.99 plus 3 extra GB at 3 euro each)."
+    ],
+    [
+     "If I want to be able to cancel every month, which plan is cheapest at 8 GB during the first 6 months?",
+     "Flex, at 15.49 euro a month compared with 18.99 for Basis."
+    ],
+    [
+     "What happens to the monthly cost of Flex at 8 GB after the first 6 months?",
+     "It rises from 15.49 to 20.49 euro, because the base price goes from 7.99 to 12.99."
+    ],
+    [
+     "How much more per month would I pay for unlimited data on Max than for Plus at 8 GB?",
+     "10 euro more (24.99 instead of 14.99)."
+    ]
+   ]
+  },
+  "S5": {
+   "main": [
+    "How do requests from the web and mobile apps get to our data and the services behind them?",
+    "Both apps go through the api, which uses postgres, redis for sessions, stripe, and a queue feeding the worker; the only way around the api is the mobile app's old search path, which goes away in June."
+   ],
+   "more": [
+    [
+     "Which path through the system is old, and when does it go away?",
+     "The mobile app's path through the search service to postgres; it goes away in June."
+    ],
+    [
+     "Which of the two apps can reach postgres without going through the api?",
+     "Only the mobile app, through the search service."
+    ],
+    [
+     "Which services are not ours, and which of our components calls each one?",
+     "Stripe, called by the api, and the mail provider, called by the worker."
+    ],
+    [
+     "If redis were lost, could its sessions be restored from the nightly backup?",
+     "No, the nightly job only copies postgres to the backup bucket."
+    ]
+   ]
+  },
+  "S6": {
+   "main": [
+    "Where on the 6 m by 4 m floor does each thing have to be built or placed?",
+    "With x measured from the left and y from the open front, the machine goes at x 1 to 2.5 m, y 0.5 to 1.5 m on the steel plate, the counter at x 3 to 5 m, y 0.5 to 1.1 m, the table with 4 stools around x 3 m, y 2.6 m, the storage room at x 4.5 to 6 m, y 2.5 to 4 m in the back right corner, the screen on the back wall at x 1.5 to 3 m, and the power socket in the back left corner."
+   ],
+   "more": [
+    [
+     "How wide is the gap between the machine and the counter?",
+     "0.5 m, because the machine ends at 2.5 m and the counter starts at 3 m from the left."
+    ],
+    [
+     "Which item may not stand directly on the normal floor, and what does it need?",
+     "The 400 kg machine; it has to stand on the steel plate."
+    ],
+    [
+     "Is the power socket closer to the screen or to the machine?",
+     "To the screen, which starts 1.5 m along the back wall from the socket's corner, while the machine is more than 2.5 m away."
+    ],
+    [
+     "Can the storage room walls be built 2.6 m high?",
+     "No, nothing on the stand may be higher than 2.5 m."
+    ]
+   ]
+  },
+  "S7": {
+   "main": [
+    "What work happens in which weeks, and when can we move in?",
+    "Scaffold is up weeks 1–8, with roof in 2–4, wiring 3–5, windows 5–6, a holiday break in week 7, plaster in 8, floor 9–10, paint 10–11 and kitchen 11–12, so we move in in week 13."
+   ],
+   "more": [
+    [
+     "Which week has no work at all, and why?",
+     "Week 7, because of the holidays."
+    ],
+    [
+     "Which step has dates that could still change because something is not confirmed?",
+     "The windows (weeks 5–6), because their delivery is not confirmed yet."
+    ],
+    [
+     "If the windows are finished late, which job directly after them cannot start?",
+     "Plaster, because it can only be done after both wiring and windows."
+    ],
+    [
+     "In which weeks are the roof and the wiring being worked on at the same time?",
+     "Weeks 3 and 4."
+    ]
+   ]
+  },
+  "S8": {
+   "main": [
+    "How has where our customers come from changed since last year?",
+    "Ads have grown from 11% to 29% of customers and now nearly match friends, which are still the top source but fell from 44% to 31%."
+   ],
+   "more": [
+    [
+     "Which source brings in the most customers this year?",
+     "Friends, at 31%."
+    ],
+    [
+     "Which is the only source whose share of customers went up?",
+     "Ads, from 11% to 29%."
+    ],
+    [
+     "Friends' share fell, but did fewer customers actually come through friends this year?",
+     "No, slightly more did: about 574, up from about 528, because the total grew from 1200 to 1850."
+    ],
+    [
+     "Did ads bring in more customers than search this year?",
+     "Yes, 29% came from ads and 27% from search."
+    ]
+   ]
+  },
+  "N1": {
+   "main": [
+    "A guest tells you they have an allergy and orders a dish. What do you do before you can serve it?",
+    "Ask what the allergy is and write it on the order, then look the dish up in the allergy folder: serve it if it is on the green list, never serve it if it is on the red list, and ask the chef if it is not in the folder."
+   ],
+   "more": [
+    [
+     "The dish is not in the folder and the chef says it is probably fine but is not sure. Do you serve it?",
+     "No, you serve it only if the chef is sure."
+    ],
+    [
+     "A guest wants a dish that is on the red list. What can you offer instead?",
+     "A dish from the green list."
+    ],
+    [
+     "For which dishes do you need to ask the chef: green list, red list, or not in the folder?",
+     "Only dishes that are not in the folder."
+    ],
+    [
+     "A guest feels unwell after eating and the manager is standing nearby. Who do you contact first?",
+     "112 first, then the manager."
+    ]
+   ]
+  },
+  "N2": {
+   "main": [
+    "Is the new bus line now carrying enough passengers to be kept?",
+    "Yes: it needs 600 passengers a day and carried 720 in September and 760 in October, and since May it has fallen below 600 only in the school holiday months of July and August."
+   ],
+   "more": [
+    [
+     "In which month did the line first reach the 600 passengers a day it needs?",
+     "May, with 610 a day."
+    ],
+    [
+     "Were there more passengers after evening buses were added on 1 April than before?",
+     "Yes, every month from April on was higher than any month from January to March."
+    ],
+    [
+     "Why did passenger numbers fall in July and August after passing the target?",
+     "Those months were school holidays."
+    ],
+    [
+     "Why should March not be read as a normal month for the line?",
+     "A strike meant there were no buses for 9 days."
+    ]
+   ]
+  },
+  "N3": {
+   "main": [
+    "What can each role (viewer, editor, admin, owner) do in the app?",
+    "Everyone can see projects, editors and up can also comment and edit, admins and owners can also invite people and see invoices, only the owner can delete the workspace, and viewers can comment only if the admin turns it on."
+   ],
+   "more": [
+    [
+     "I'm a viewer and I can't comment. Is there any way I could?",
+     "Yes, if the admin turns on commenting for viewers."
+    ],
+    [
+     "What is the lowest role that lets someone edit but not invite people?",
+     "Editor."
+    ],
+    [
+     "What can an owner do that an admin can't?",
+     "Delete the workspace."
+    ],
+    [
+     "I need to see invoices but I'm an editor. Which roles would give me that?",
+     "Admin or owner."
+    ]
+   ]
+  },
+  "V1": {
+   "main": [
+    "When can the general public come for open swim, and when is it not on as usual?",
+    "Open swim is Tuesday and Thursday 16:00-19:00 and Saturday 14:00-17:00, except the first Saturday of the month, when there is no open swim because of galas."
+   ],
+   "more": [
+    [
+     "It's the first Saturday of the month: which session can I still take my family to, and at what time?",
+     "Family swim, 10:00-13:00."
+    ],
+    [
+     "What is the latest we can get in for open swim on a Tuesday?",
+     "16:30 is not the limit; last entry is 18:30, 30 minutes before the 19:00 end."
+    ],
+    [
+     "My child is 3 and I can only come on a weekday morning: which days can we do toddler splash, and do I have to get in the water?",
+     "Tuesday and Thursday, and yes, an adult must be in the water."
+    ],
+    [
+     "On which day does the lunchtime lane swim have fewer lanes, and how many are open?",
+     "Wednesday, with only 3 lanes open."
+    ]
+   ]
+  },
+  "V2": {
+   "main": [
+    "As a new recruit, who will I be with first, and where do I go in the brigade after that?",
+    "You spend your first 6 months with training officer Pete Hallam, who reports to chief Renske Vaal, and then you join crew 1 under Isla Brandt or crew 2 under Jorge Pinto, who both report to deputy chief Tom Adair."
+   ],
+   "more": [
+    [
+     "When I move from training into a crew, does the person my leader reports to change?",
+     "Yes, Pete Hallam reports directly to chief Renske Vaal, while both crew leaders report to deputy chief Tom Adair."
+    ],
+    [
+     "Which of the groups under Tom Adair does not get sent out when an alarm comes in?",
+     "The youth crew led by Mina Solberg, which never goes to call-outs."
+    ],
+    [
+     "Does an alarm go through the chief or deputy chief before it reaches the crews?",
+     "No, the regional control room, which is not part of the brigade, sends it straight to the two crew leaders, Isla Brandt and Jorge Pinto."
+    ],
+    [
+     "Who in the brigade does not answer to the chief, directly or through the deputy, but to the same body that appoints the chief?",
+     "Treasurer Colm Reyes, who answers to the association board."
+    ]
+   ]
+  },
+  "V3": {
+   "main": [
+    "Has the canteen thrown away less food since the smaller plates came in, and by roughly how much?",
+    "Yes, waste fell from about 210 kg a week before the smaller plates to 138 kg in week 46, which is about a third less."
+   ],
+   "more": [
+    [
+     "Have we reached the goal of under 130 kg a week in a normal week yet?",
+     "No, the latest week was 138 kg, still just over 8 kg too much."
+    ],
+    [
+     "Why is week 42 so low at 64 kg?",
+     "It was autumn break and the canteen was only open 2 days, so it doesn't count as a normal week."
+    ],
+    [
+     "In which week did the smaller plates start?",
+     "Week 40."
+    ],
+    [
+     "Was any full week with the smaller plates as wasteful as the weeks before them?",
+     "No, even the highest week with small plates (171 kg) was below the lowest week before them (205 kg)."
+    ]
+   ]
+  }
+ },
+ "results": [
+  {
+   "k": "S1",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "/search, /reviews, /checkout, /orders.",
+    "/search, 6.4 seconds.",
+    "/reviews: its median is rough, based on only 12 loads, not thousands like the others.",
+    "/account, 2.3 seconds, 0.2 seconds under the target.",
+    "2.4 seconds faster (4.9 s to 2.5 s)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "/search, /reviews, /checkout, /orders",
+    "/search, 6.4 seconds",
+    "/reviews: rough, based on only 12 loads",
+    "/account, 2.3 seconds",
+    "2.4 seconds faster (4.9 to 2.5)"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "/search, /reviews, /checkout and /orders miss the target.",
+    "/search is slowest, at 6.4 seconds.",
+    "/reviews: only 12 loads, so its result is uncertain.",
+    "/account meets it by the smallest margin, at 2.3 seconds.",
+    "/checkout needs to get 2.4 seconds faster (4.9 to 2.5)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "/search, /reviews, /checkout, /orders",
+    "/search, 6.4 seconds",
+    "/reviews, because it has only 12 loads, so it is uncertain",
+    "/account, at 2.3 seconds",
+    "2.4 seconds faster, from 4.9 to 2.5"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Yes. Gas use fell 21% in 2025 overall, and most months dropped, including December (790 to 620 m³).",
+    "January had the biggest drop, down 210 m³ (820 to 610 m³).",
+    "No. June, July and August went up slightly: +5, +3 and +1 m³.",
+    "May, because the meter was broken and there is no 2025 reading.",
+    "November's saving was bigger: 150 m³ versus October's 50 m³."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Yes. Most 2025 months were lower, e.g. January 610 m³ vs 820 m³ in 2024.",
+    "January, down 210 m³ (820 to 610 m³).",
+    "No, they rose slightly: June +5, July +3, August +1 m³.",
+    "May, because the 2025 meter was broken, so there is no reading.",
+    "November, down 150 m³ versus October's 50 m³."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Yes, in the cold months: January fell from 820 to 610 m³, and December from 790 to 620 m³.",
+    "January had the biggest drop, 210 m³ (820 to 610 m³).",
+    "No. June, July and August use rose slightly, from 111 to 120 m³ in total.",
+    "May, because its meter was broken, so no reliable 2024 or 2025 reading exists.",
+    "November's saving was bigger: 150 m³ (560 to 410), compared with October's 50 m³ (280 to 230)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Yes. Cold-month gas use fell, for example December dropped from 790 to 620 m³ after insulation in Dec 2024.",
+    "January had the biggest drop: 820 m³ in 2024 to 610 m³ in 2025, down 210 m³.",
+    "No, not clearly. June and August rose slightly, July fell from 35 to 28 m³, and summer use barely changed.",
+    "May can't be compared, because it is left out of both years' totals and the chart gives no reliable reason.",
+    "November. It fell from 560 to 410 m³, a 150 m³ drop, versus October's 280 to 230 m³, a 50 m³ drop."
+   ],
+   "right": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Check damage first; damaged items need a photo. Undamaged and ordered within 30 days? Amount decides: under €50 Support; €50–500 Team lead; over €500 Finance.",
+    "No. Undamaged and older than 30 days means no refund; offer a voucher.",
+    "Ask for a photo first. Order age doesn't matter for damaged items, so it doesn't rule out a refund.",
+    "Team lead approves the €200 refund; Finance approves the €700 refund, taking 3 days.",
+    "The gift card customer gets the money first, the same day. The other gets it within 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Damaged? Ask for photo. Undamaged and over 30 days old? No refund; offer voucher. Otherwise: under €50 Support; €50–500 team lead; over €500 Finance.",
+    "No. Order is older than 30 days, so no refund; offer a voucher instead.",
+    "Ask for a photo first. Order age doesn't rule out a refund for damaged items; it's ignored.",
+    "Team lead approves the €200 refund; Finance approves the €700 refund (taking 3 days).",
+    "The gift card customer gets it first, same day. The other gets it within 5 working days."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Not damaged and older than 30 days: no refund, offer voucher. Otherwise amount decides: under €50 support; €50–500 team lead; over €500 finance.",
+    "No. Undamaged and 45 days old means no refund; offer a voucher instead.",
+    "Ask the customer for a photo first. No, the 40-day age doesn't rule out a refund.",
+    "200 euro: team lead approves. 700 euro: finance approves (takes 3 days).",
+    "Gift card customer gets the money first, the same day. The other gets it in 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Undamaged and ordered over 30 days ago: no refund, offer voucher. Otherwise amount decides: under €50 support, €50–500 team lead, over €500 finance.",
+    "No. Undamaged and older than 30 days means no refund; offer a voucher instead.",
+    "Ask the customer for a photo first. The order's age does not rule out a refund, since the date doesn't matter for damaged items.",
+    "Team lead approves the €200 one; Finance approves the €700 one, taking 3 days.",
+    "Gift card customer first, same day; the other within 5 working days."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Plus, €14.99 a month at 8 GB. The catch: you're tied to a 24-month contract.",
+    "€18.99 a month: the €9.99 plan plus 3 extra GB at €9.00.",
+    "Flex, at €15.49 a month during months 1–6 at 8 GB.",
+    "It rises to €20.49 a month from month 7.",
+    "€10.00 more per month (€24.99 on Max vs €14.99 on Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Plus, €14.99 at 8 GB, but it requires a 24-month contract.",
+    "€18.99 per month on Basis at 8 GB.",
+    "Flex, at €15.49 per month for months 1–6.",
+    "It rises to €20.49 per month from month 7.",
+    "€10 more per month (€24.99 Max vs €14.99 Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Plus, at €14.99. The catch is a 24-month contract tie-in.",
+    "€18.99 per month.",
+    "Flex, at €15.49 per month for months 1–6.",
+    "It rises to €20.49 per month from month 7.",
+    "€10.00 more per month (€24.99 vs €14.99)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Plus, at €14.99; the catch is a 24-month contract that ties you in.",
+    "€18.99 per month.",
+    "Flex, at €15.49 per month for months 1–6.",
+    "It rises to €20.49 per month from month 7.",
+    "€10 more per month (€24.99 vs €14.99)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Both the web app and mobile app send requests to the API, which reaches Postgres, Redis, the queue, and Stripe.",
+    "The mobile app to Search service to Postgres path is old and goes away in June.",
+    "The mobile app can reach Postgres without the API, through the Search service.",
+    "Stripe is called by the API. Mail provider is called by the Worker.",
+    "can't tell"
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Web and mobile apps send requests to the API, which reaches the data and services behind it.",
+    "The dashed search service path from the mobile app to Postgres is old; it goes away in June.",
+    "The mobile app reaches Postgres without the API, through the dashed search service path.",
+    "Stripe is not ours and the API calls it. Mail provider is not ours and the Worker calls it.",
+    "can't tell"
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "The web app and mobile app both send requests to the API, which reaches the queue, Redis, Postgres, and Stripe.",
+    "The mobile app to search service to Postgres path is old, and it goes away in June.",
+    "The mobile app can reach Postgres without the API, through the search service.",
+    "Stripe is called by the API, and the mail provider is called by the worker.",
+    "No. The nightly job backs up only Postgres, and no Redis link goes to the backup bucket."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Web and mobile apps send requests to the API, which reaches the data and the services behind it.",
+    "The Search service path is old; it goes away in June.",
+    "The mobile app reaches Postgres without the API, via the Search service.",
+    "Stripe and the Mail provider are not ours; our Worker calls both.",
+    "can't tell"
+   ],
+   "right": [
+    false,
+    false,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Machine: 1.0 m from left wall, 0.5 m from front wall, on steel plate. Counter: 3.0–5.0 m from left wall, 0.5–1.1 m from front. Table: centre 3.0 m from left, 2.6 m from front. Screen: back wall, 1.5–3.0 m from left. Storage room: back-right corner.",
+    "0.5 m",
+    "The machine (400 kg) must stand on a steel plate under it.",
+    "Closer to the screen: about 1.4 m away, versus about 2.5 m to the machine.",
+    "No. Nothing may be higher than 2.5 m, so 2.6 m walls are too tall."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Machine: 1.0 m from left wall, 0.5 m from front edge, on steel plate. Table center: 3.0 m from left, 2.6 m from front. Counter: 3.0–5.0 m from left, 0.5–1.1 m from front. Screen on back wall, 1.5–3.0 m from left. Power socket: back-left corner. Storage room: back-right corner.",
+    "0.5 m",
+    "The machine (400 kg) may not stand directly on the floor; it must be on a steel plate.",
+    "Closer to the screen.",
+    "can't tell"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Screen back wall; socket back-left; machine 1 m from left, 0.5 m from front; counter 3 m from left, 0.5 m from front; storage back-right.",
+    "0.5 m",
+    "The machine (400 kg) needs a steel plate under it.",
+    "Closer to the screen.",
+    "No. Nothing may be higher than 2.5 m."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Screen: back wall centre. Table: 3 m from left, 2.6 m from front. Machine: on steel plate, 1–2.5 m from left, 0.5–1.5 m from front.",
+    "0.5 m",
+    "The machine, which weighs 400 kg, needs a steel plate under it.",
+    "Screen",
+    "No. Nothing may be higher than 2.5 m."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Scaffold weeks 1-8; roof 2-4; wiring 3-5; windows 5-6; plaster 8; floor 9-10; paint 10-11; kitchen 11-12. Move in week 13.",
+    "Week 7, because of holidays: nobody works.",
+    "Windows, because its delivery is not confirmed yet.",
+    "Plaster cannot start, since it only starts after wiring and windows.",
+    "Weeks 3 and 4."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Scaffold 1–8, roof 2–4, wiring 3–5, windows 5–7, plaster 8, floor 9–10, paint 10–11, kitchen 11–12; move in week 13.",
+    "Week 7 has no work because of holidays; nobody works that week.",
+    "Windows: delivery not confirmed yet, so their dates could still change.",
+    "Plaster cannot start, because it waits for the windows and wiring.",
+    "Roof and wiring overlap roughly in weeks 3 and 4."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Scaffold weeks 1-8, roof 2-4, wiring 3-5, windows 5-6, plaster 8, floor 9-10, paint 10-11, kitchen 11-12. Move in week 13.",
+    "Week 7 has no work because it is holidays and nobody works.",
+    "Windows, weeks 5 to 6, because delivery is not confirmed yet.",
+    "Plaster in week 8, since it can only start after wiring and windows.",
+    "Weeks 3 and 4."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Scaffold weeks 1-8; roof 2-4; wiring 3-5; windows 5-6; plaster 8; floor 9-10; paint 10-11; kitchen 11-12. Move in week 13.",
+    "Week 7, because it is marked holidays and nobody works.",
+    "Windows, weeks 5 to 6, because their delivery is not confirmed yet.",
+    "Plaster (week 8) cannot start, since it only follows wiring and windows.",
+    "Weeks 3 and 4, where the roof (2-4) and wiring (3-5) overlap."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Ads rose from 11% to 29%, friends fell from 44% to 31%, and all other sources' shares also fell.",
+    "Friends, with 31% of customers (about 570 people) this year.",
+    "Ads, rising from 11% last year to 29% this year.",
+    "Yes, about 570 people this year versus about 530 last year.",
+    "Yes. Ads brought 29% (about 540 people), while search's 27% of 1,850 is about 500."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Ads rose from 11% to 29% of customers; friends fell from 44% to 31%; search, shop window and don't know slipped slightly.",
+    "Friends, at 31% of customers (about 570 people) this year.",
+    "Ads, rising from 11% to 29% of customers.",
+    "Yes, friends brought about 570 customers this year, up from about 530 last year.",
+    "Yes, ads brought 29% of 1,850 customers versus search's 27%."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Ads rose from 11% to 29%; friends fell from 44% to 31%; search, shop window and don't know also fell slightly.",
+    "Friends, with about 570 customers (31% share).",
+    "Ads, rising from 11% to 29% of customers.",
+    "Yes, about 570 customers this year versus 530 last year.",
+    "Yes, about 540 ads customers versus 500 from search."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Ads rose from 11% to 29%; friends fell from 44% to 31%; search, shop window, and don't know also fell.",
+    "Friends, with 31% of customers (about 570).",
+    "Ads, rising from 11% to 29%.",
+    "No, friends brought more customers: about 570 this year versus 530 last year.",
+    "Yes: ads brought about 540 customers versus search's 500."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look up the dish in the allergy folder.",
+    "No, don't serve it; the chef is not sure, so it's a don't serve.",
+    "Offer something from the green list instead.",
+    "Ask the chef for dishes not in the folder; green and red list dishes need no chef check.",
+    "Call 112 first, then call the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Ask what the allergy is, write it on the order, then look up the dish in the allergy folder.",
+    "No. If the dish is not in the folder and the chef is not sure, don't serve it.",
+    "Offer something from the green list instead.",
+    "Ask the chef only for dishes not in the folder. Green and red list dishes don't need asking.",
+    "Call 112 first, then call the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Ask what the allergy is, write it on the order, then look for the dish in the allergy folder.",
+    "No. If the chef is not sure, don't serve it.",
+    "Offer something from the green list.",
+    "Not in the folder: ask the chef. Green and red list dishes don't need asking.",
+    "Call 112 first, then call the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look for the dish in the allergy folder.",
+    "No. The chef is not sure, so don't serve it.",
+    "Offer something from the green list.",
+    "Not in the folder: ask the chef. Green and red list dishes don't need asking.",
+    "Call 112 first, then call the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Yes. October had 760 passengers a day, above the 600 needed to keep the line.",
+    "May. It was the first month above 600, at 610 a day.",
+    "Yes. April averaged 520 a day, and every later month was higher than January to March.",
+    "The picture labels July and August as school holidays. It gives no other reason.",
+    "March had a strike with 9 days without buses, so its low figure reflects that disruption."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Yes: it carried 760 a day in October, above the 600 needed to keep the line.",
+    "May, when it reached 610 a day.",
+    "Yes. April averaged 520 a day after evening buses were added, versus 395 in March.",
+    "The picture says July and August fell during school holidays.",
+    "March had a strike that stopped buses for 9 days."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Yes, October's 760 a day is above the 600 needed, though July and August fell below.",
+    "May, the first month with 610 a day.",
+    "Yes. Every month from April onward averaged 470 or more, above January to March's 395 to 430.",
+    "The chart labels July and August as school holidays.",
+    "March had a strike, with 9 days without buses."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Yes. September and October averages were 720 and 760 passengers a day, above the 600 target.",
+    "May, when it reached 610 average daily passengers.",
+    "Yes. April averaged 520 a day, compared with 395 in March before the evening buses.",
+    "The chart labels July and August as school holidays, but does not explain the drop further.",
+    "March had a strike that stopped buses for 9 days, so its low figure reflects that disruption."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Viewer: see projects. Editor: also comment and edit. Admin: also invite people and see invoices. Owner: also delete the workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor",
+    "Delete the workspace, which can't be undone.",
+    "Admin or owner. Admins have invoice access since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Viewers see projects; editors also comment and edit; admins add inviting people and seeing invoices; owners add deleting the workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor. Editors can edit but can't invite people.",
+    "Owners can delete the workspace, which can't be undone.",
+    "Admin or owner. Admins have seen invoices since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Viewer: see projects, comment only if admin enables. Editor: also edit. Admin: also invite people, see invoices. Owner: also delete workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor",
+    "Delete the workspace, which can't be undone.",
+    "Admin or owner."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Viewer: see projects; comment only if an admin turns it on. Editor: also comment and edit. Admin: also invite people and see invoices. Owner: also delete the workspace.",
+    "Yes, if an admin turns on commenting for viewers. Otherwise, no.",
+    "Editor",
+    "Delete the workspace, which can't be undone.",
+    "Admin or owner."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Open swim: Tue and Thu 16:00–19:00, Sat 14:00–17:00. Not on first Saturday of the month (gala).",
+    "Family swim, 10:00 to 13:00 (last entry 12:30).",
+    "18:30",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, with 3 lanes open at the 12:00–13:30 lunchtime lane swim."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Open swim is Tuesday and Thursday 16:00–19:00 and Saturday 14:00–17:00. It is not on the first Saturday of the month (gala).",
+    "Family swim, 10:00–13:00. Open swim is not on the first Saturday of the month.",
+    "18:30",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water with under 4s.",
+    "Wednesday, with only 3 lanes open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Open swim: Tuesday and Thursday 16:00–19:00, and Saturday 14:00–17:00. Not on the first Saturday of the month (gala).",
+    "Family swim, Saturday 10:00–13:00, since open swim is off on the first Saturday of the month.",
+    "18:30. Open swim on Tuesday ends at 19:00, and last entry is 30 minutes before the session ends.",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water with the under-4s.",
+    "Wednesday. Three lanes are open, because the school uses the other three."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Open swim: Tuesday and Thursday 16:00–19:00, and Saturday 14:00–17:00. Not on the first Saturday of the month (gala).",
+    "Family swim, Saturday 10:00–13:00.",
+    "18:30. Last entry is 30 minutes before the 19:00 session end.",
+    "Tuesday and Thursday, 9:30–10:30. Yes, you have to get in the water with your child.",
+    "Wednesday, 12:00–13:30. Only 3 lanes are open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "With Pete Hallam, the training officer. After 6 months, you move to crew 1 or 2.",
+    "Yes. Pete answers to Chief Renske Vaal, but crew leaders answer to Deputy Chief Tom Adair.",
+    "The youth crew, led by Mina Solberg, does not get sent out; it never goes to call-outs.",
+    "No. Alarms go straight from the regional control room to the two crew leaders.",
+    "Colm Reyes, the treasurer, answers to the association board, which appoints the chief."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Pete Hallam, the training officer. After 6 months, you move to crew 1 or 2.",
+    "No. Crew leaders and training officer both sit under deputy chief Tom Adair.",
+    "Youth crew (Mina Solberg). The picture says they never go to call-outs.",
+    "No. Alarms go straight from the regional control room to the two crew leaders.",
+    "No one. The association board's only line in the picture leads to the chief."
+   ],
+   "right": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "New recruits: with Pete Hallam (training officer) for 6 months, then crew 1 or 2 under Tom Adair.",
+    "Yes. Pete Hallam reports to Chief Renske Vaal, but crew leaders Isla Brandt and Jorge Pinto report to Deputy Chief Tom Adair.",
+    "Youth crew (Mina Solberg), since it never goes to call-outs.",
+    "No. Alarms go straight from the regional control room to the two crew leaders.",
+    "Treasurer Colm Reyes, who answers to the association board."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Pete Hallam, the training officer, for six months, then crew 1 or crew 2.",
+    "Yes. Pete Hallam reports to the chief; crew leaders Isla Brandt and Jorge Pinto report to deputy chief Tom Adair.",
+    "The youth crew, led by Mina Solberg. It never goes on call-outs.",
+    "No. Alarms go straight from the regional control room to the two crew leaders.",
+    "Colm Reyes, the treasurer. He answers to the association board, which appoints the chief."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "with",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Yes, about 35% less: from an average of 211 kg a week before to 138 kg in week 46.",
+    "No. Week 46, the latest normal week, was 138 kg, still above the 130 kg goal.",
+    "Week 42 was an autumn break when the canteen was open only 2 days.",
+    "Week 40.",
+    "No. Every smaller-plate week was lower than every old-plate week (205 to 218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "with",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Yes, by roughly 35%, from an average of 211 kg to about 138 kg a week.",
+    "No. The latest normal week, 46, was 138 kg, still above the under-130 goal.",
+    "Autumn break: the canteen was open only 2 days that week.",
+    "Week 40.",
+    "No. The most wasteful smaller-plate week, 40 at 171 kg, was below every old-plate week (205–218)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "without",
+   "n": 0,
+   "size": "large",
+   "answers": [
+    "Yes, roughly a third less: about 211 kg down to about 145 kg average per full week.",
+    "No. Week 46, the latest normal week, was 138 kg, still above the 130 kg goal.",
+    "The canteen was open only 2 days that week, so it was a break week.",
+    "Week 40.",
+    "No. The highest smaller-plate week was 171 kg, below the lowest old-plate week at 205 kg."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "without",
+   "n": 0,
+   "size": "phone",
+   "answers": [
+    "Yes, about a third less: old plates averaged roughly 211 kg a week, and normal weeks since have been about 140–170 kg.",
+    "No. The lowest normal week since the change is 138 kg (week 46), still above the goal.",
+    "Week 42 is labelled 'Break, open 2 days', so the canteen was mostly closed that week.",
+    "Week 40.",
+    "No. The highest smaller-plate week, 171 kg (week 40), is below every old-plate week (205–218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "/search, /reviews, /checkout and /orders miss the goal: 6.4, 5.2, 4.9 and 3.8 seconds.",
+    "/search is slowest, taking 6.4 seconds to load.",
+    "/reviews: only 12 loads, so the result is less certain.",
+    "/account meets the target by the smallest margin, at 2.3 seconds.",
+    "/checkout must get 2.4 seconds faster (4.9 down to 2.5)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "/search, /reviews, /checkout, /orders",
+    "/search, at 6.4 seconds",
+    "/reviews, because it has only 12 loads, so it is less certain",
+    "/account, at 2.3 seconds",
+    "2.4 seconds (4.9 down to 2.5)"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "/search, /reviews, /checkout, and /orders miss the 2.5-second target.",
+    "/search is slowest, taking 6.4 seconds to load.",
+    "/reviews should be treated with caution because it has only 12 loads, so its result is uncertain.",
+    "/account meets the target by the smallest margin, at 2.3 seconds.",
+    "/checkout needs to get 2.4 seconds faster (from 4.9 to 2.5 seconds)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "/search, /reviews, /checkout, /orders",
+    "/search, 6.4 seconds",
+    "/reviews: only 12 loads, so the result is uncertain",
+    "/account, 2.3 seconds (0.2 under target)",
+    "2.4 seconds (from 4.9 down to 2.5)"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Yes. Use fell in most 2025 months after the December 2024 insulation, e.g. December dropped from 790 to 620 m³.",
+    "January had the biggest drop: 210 m³, from 820 m³ in 2024 to 610 m³ in 2025.",
+    "No. Gas use rose slightly in summer: June +5 m³, July +3 m³, August +1 m³.",
+    "May can't be compared, because the meter was broken in May 2025, so there is no 2025 reading.",
+    "November. Its saving was 150 m³, versus 50 m³ in October."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Yes. Every 2025 month shown is lower than 2024, and December 2025 was 620 m³ versus 790 m³.",
+    "January, down 210 m³ (820 to 610).",
+    "No. June, July and August rose: +5, +3 and +1 m³.",
+    "May, because the 2025 meter was broken, so the change is unknown.",
+    "November, saving 150 m³ versus October's 50 m³."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Yes. Gas use fell after insulation: January–December without May dropped 886 m³ (−21%), from 4,311 m³ to 3,425 m³.",
+    "January had the biggest drop, from 820 m³ to 610 m³, a fall of 210 m³.",
+    "No. Summer gas use rose slightly: June +5 m³, July +3 m³, August +1 m³.",
+    "May can't be compared because the 2025 meter was broken, so its 2025 value is unknown.",
+    "November's saving was bigger: 150 m³ (560 to 410), versus 50 m³ in October (280 to 230)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Yes. Gas use fell about a fifth: 3,455 m³ in 2025 versus 4,311 m³ in 2024, with 2025 labelled 'after' insulation.",
+    "January had the biggest drop, down 210 m³ (820 to 610 m³).",
+    "No. June to August stayed roughly flat, with changes of about +5, +1 and -1 m³.",
+    "May, because the 2025 May gas use is unknown (meter reading unknown).",
+    "November's saving was bigger: 150 m³ in November versus 50 m³ in October."
+   ],
+   "right": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Check damage first (ask for a photo if damaged), then order age (30 days or less), then amount: under €50 Support; €50 to €500 Team lead; over €500 Finance.",
+    "No. Orders older than 30 days get no refund; offer a voucher instead.",
+    "First, ask for a photo. No, the order's age doesn't rule out a refund; the date doesn't matter for damaged items.",
+    "€200: Team lead approves. €700: Finance approves, taking 3 days.",
+    "The gift card customer gets the money first, the same day; the other within 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Ask photo first if damaged. Undamaged orders over 30 days: voucher only. Otherwise amount decides: under €50 Support, €50-500 team lead, over €500 Finance.",
+    "No. Undamaged and 45 days old exceeds 30 days, so no refund; offer a voucher.",
+    "Ask for a photo first. No, the order's age doesn't rule out a refund; the date doesn't matter for damaged items.",
+    "€200: team lead approves. €700: Finance approves, which takes 3 days.",
+    "The gift card customer, same day. The other gets it within 5 working days."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Damaged? Ask for a photo. Older than 30 days? No refund, offer a voucher. Then amount: under €50 support; €50–€500 team lead; over €500 finance.",
+    "No. Older than 30 days means no refund; offer a voucher instead.",
+    "Ask for a photo first. No, the order's age doesn't rule out a refund; date doesn't matter.",
+    "The €200 refund needs team lead approval. The €700 refund needs finance approval, which takes 3 days.",
+    "The gift card customer gets money first, the same day. The normal-payment customer gets it in 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Damaged? Ask for a photo first. Undamaged and over 30 days? No refund, offer voucher. Otherwise: under €50 support; €50–€500 team lead; over €500 Finance.",
+    "No. Orders over 30 days old get no refund; offer a voucher instead.",
+    "Ask for a photo first. Order age doesn't rule out refund for damaged items.",
+    "200 euro: team lead approves. 700 euro: Finance approves, taking 3 days.",
+    "Gift card customer, same day; the normal payment customer gets it in 5 working days."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Plus, at €14.99 a month. The catch is that you're tied to it for 24 months.",
+    "€18.99 a month: 5 GB for 9.99 plus 3 extra GB for 9.00.",
+    "Flex, at €15.49 a month for the first 6 months.",
+    "It rises to €20.49 a month after the first 6 months.",
+    "€10 more per month (€24.99 for Max versus €14.99 for Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Plus, €14.99 at 8 GB. The catch: you're tied to a 24-month contract.",
+    "€18.99 per month (5 GB for €9.99 plus 3 extra GB for €9.00).",
+    "Flex, at €15.49 per month during the first 6 months.",
+    "It rises to €20.49 per month after the first 6 months.",
+    "€10 more per month (€24.99 for Max versus €14.99 for Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Plus, at €14.99 a month. The catch is a 24-month contract, so you can't cancel freely.",
+    "€18.99 a month: the €9.99 plan plus €9.00 for the extra 3 GB.",
+    "Flex, at €15.49 a month for months 1–6.",
+    "From month 7 it rises to €20.49 a month.",
+    "€10.00 more per month (€24.99 for Max versus €14.99 for Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Plus, at €14.99 per month, but it requires a 24-month contract.",
+    "€18.99 per month: €9.99 for Basis plus €9.00 for 3 extra GB.",
+    "Flex, at €15.49 per month for months 1–6.",
+    "It rises to €20.49 per month from month 7.",
+    "€10.00 more per month (€24.99 on Max versus €14.99 on Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Web and mobile apps send their requests to the API, which reaches our data and the services behind it.",
+    "The old path is mobile app to Search service to Postgres, and it goes away in June.",
+    "The mobile app, through the Search service, can reach Postgres without going through the API.",
+    "Stripe is called by the API, and the Mail provider is called by the Worker.",
+    "can't tell"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Web and mobile apps send requests to the API, which reaches Redis, Queue, Postgres, and Stripe.",
+    "The mobile app's path through the Search service to Postgres is old and goes away in June.",
+    "The mobile app reaches Postgres without the API, through the Search service.",
+    "Stripe and Mail provider are not ours: the API calls Stripe, and the Worker calls Mail provider.",
+    "can't tell"
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Web and mobile apps send requests to the API, which reaches Postgres, Redis, Queue, and Stripe.",
+    "The Mobile app to Search service to Postgres path is old; it goes away in June.",
+    "The mobile app can reach Postgres without the API, through the Search service.",
+    "Stripe (third party) is called by the API; Mail provider (third party) is called by the Worker.",
+    "can't tell"
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Web and mobile apps reach data and services through the API, which connects to Postgres, Redis, Stripe, and the Queue.",
+    "The search service path is old and goes away in June.",
+    "The mobile app reaches Postgres without the API, through the search service.",
+    "Stripe (API calls it) and the mail provider (Worker calls it) are third-party services.",
+    "can't tell"
+   ],
+   "right": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Socket back-left; screen back-centre; machine 1–2.5×0.5–1.5 m on steel plate; table centre; counter 3–5×0.5–1.1 m; storage back-right.",
+    "0.5 m, between the machine's right edge at 2.5 m and the counter's left edge at 3 m.",
+    "The machine must stand on a steel plate.",
+    "Closer to the screen.",
+    "No. Nothing may be higher than 2.5 m."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Machine: x 1–2.5 m, y 0.5–1.5 m, on steel plate. Counter: x 3–5 m, y 0.5–1.1 m. Screen: top wall, x 1.5–3 m.",
+    "0.5 m. The machine's right edge is at 2.5 m and the counter's left edge at 3 m.",
+    "The machine (400 kg) must stand on a steel plate.",
+    "Closer to the screen, roughly 1.2 m away, versus over 2 m to the machine.",
+    "No. Nothing may be higher than 2.5 m, so 2.6 m walls are not allowed."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Machine: x 1–2.5 m, y 0.5–1.5 m on steel plate; counter: x 3–5 m, y 0.5–1.1 m; table centre (3, 2.6); screen on back wall x 1.5–3 m; storage room x 4.5–6 m, y 2.5–4 m.",
+    "0.5 m, from the machine's right edge at 2.5 m to the counter's left edge at 3 m.",
+    "The machine. It needs a steel plate underneath it.",
+    "Screen. The socket is at the back-left corner, nearer the screen than the machine.",
+    "No. Maximum height is 2.5 m for everything on the stand."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Screen: back wall, 1.5–3 m. Table: 3 m, 2.6 m from front. Machine: 1–2.5 m, 1–1.5 m. Counter: 3–5 m, 0.5–1.1 m.",
+    "0.5 m",
+    "The machine (400 kg) needs a steel plate under it; plate size to be confirmed.",
+    "Screen: it is about 1.5 m away on the same back wall, while the machine is over 2.5 m away.",
+    "No. Everything on the stand must be 2.5 m or less high."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Scaffold 1–8, roof 2–4, wiring 3–5, windows 5–6, plaster 8, floor 9–10, paint 10–11, kitchen 11–12; move in week 13 if windows on time.",
+    "Week 7, because it is a holiday and nobody works.",
+    "Windows, because delivery is not confirmed yet.",
+    "Plaster, because it can only start after wiring and windows.",
+    "Weeks 3 and 4."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Scaffold 1–8, roof 2–4, wiring 3–5, windows 5–6, plaster 8, floor 9–10, paint 10–11, kitchen 11–12; move in week 13.",
+    "Week 7 has no work because it is a holiday week and nobody works.",
+    "The windows step, because its delivery is not confirmed yet.",
+    "Plaster, since it can only start after wiring and windows finish.",
+    "Weeks 3 and 4, where the roof and wiring bars overlap."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Scaffold weeks 1-8, roof 2-4, wiring 3-5, windows 5-6, plaster 8, floor 9-10, paint 10-11, kitchen 11-12; move in week 13.",
+    "Week 7 has no work because it is holidays and nobody works.",
+    "Windows, because delivery is not confirmed yet.",
+    "Plaster, since it can only start after wiring and windows.",
+    "Weeks 3 and 4."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Scaffold weeks 1-8, roof 2-5, wiring 3-6, windows about 6-7, plaster 8, floor 9-10, paint 10-12, kitchen 11-12; we move in week 13.",
+    "Week 7 has no work because it is marked \"Holidays, nobody works.\"",
+    "The windows step, marked \"delivery not confirmed yet\" with a dashed outline, could still change.",
+    "Plaster cannot start, since it is marked \"only after wiring and windows.\"",
+    "The roof and wiring overlap in weeks 3, 4, and 5."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Ads rose from 11% to 29%; friends fell from 44% to 31%; search, shop window and don't know dropped slightly.",
+    "Friends, at 31%, about 570 people this year.",
+    "Ads, rising from 11% to 29%.",
+    "No, about 570 people came through friends this year, up from 530.",
+    "Yes, ads 29% (about 540 people) versus search 27%."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Ads rose from 11% to 29% of customers, while friends fell from 44% to 31%; others slipped slightly.",
+    "Friends, with 31% this year (about 570 people).",
+    "Ads, rising from 11% to 29%.",
+    "No, more came through friends: about 570 this year, up from 530.",
+    "Yes, ads brought 29% of 1,850 customers versus search's 27%."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Ads rose from 11% to 29%; friends, search, shop window and don't know all fell.",
+    "Friends, with 31% of customers (570) this year.",
+    "Ads: its share rose from 11% to 29%.",
+    "Yes: 570 friend-referred customers this year versus 530 last year.",
+    "Yes: ads brought 540 customers this year versus 500 from search."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Ads rose from 11% to 29% of customers, while friends fell from 44% to 31%; search, shop window, and don't know also declined or stayed flat.",
+    "Friends brings in the most customers this year, with 570 customers.",
+    "Ads is the only source whose share went up, from 11% to 29%.",
+    "No, friends brought in more customers this year: 570, up from 530.",
+    "Yes, ads brought in 540 customers this year, versus 500 from search."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Ask what the allergy is, write it on the order, then look up the dish in the allergy folder.",
+    "No. Only serve it if the chef is sure it's fine; if not sure, don't serve it.",
+    "Offer something from the green list.",
+    "Only the dishes not in the folder. Ask the chef about those.",
+    "First call 112, then the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Ask what the allergy is, write it on the order, then look up the dish in the allergy folder.",
+    "No. Ask the chef; serve only if the chef is sure it's fine. Not sure means don't serve.",
+    "Never serve it. Offer something from the green list instead.",
+    "Ask the chef for not-in-folder dishes only. Green list dishes are served; red list are never served.",
+    "First call 112, then the manager."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look in the allergy folder to find the dish.",
+    "No, don't serve it. Ask the chef; if the chef is not sure, don't serve it.",
+    "Offer something from the green list.",
+    "Green list: no, serve it. Red list: no, never serve it. Not in the folder: yes, ask the chef.",
+    "Call 112 first, then call the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look in the allergy folder to find the dish.",
+    "No, don't serve it. Only serve if the chef is sure it's fine.",
+    "Offer something from the green list instead.",
+    "Ask the chef for dishes not in the folder. Red list dishes are never served.",
+    "Call 112 first, then call the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Yes. October reached 760 a day, above the 600 a day needed to keep it.",
+    "May. It was the first month above 600 a day, at 610 passengers.",
+    "Yes. April averaged 520 a day, up from 395 in March, after evening buses began.",
+    "The chart labels July and August as school holidays.",
+    "March had a strike with 9 days without buses, so its 395 average is lower."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Yes. October reached 760 a day, above the 600 needed to keep the line.",
+    "May, at 610 a day.",
+    "Yes. April averaged 520 and May and June reached 610 and 640, versus March's 395.",
+    "The picture labels July and August as school holidays.",
+    "March had a strike, with 9 days without buses."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Yes for now: October's 760 is above the 600 needed, though July and August fell below 600.",
+    "May, at 610 passengers a day.",
+    "Yes. April averaged 520 a day, versus 395 to 430 in January through March.",
+    "The chart labels July and August as school holidays, but doesn't state a cause for the drop.",
+    "March had a strike, with 9 days without buses."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Yes: September's 720 and October's 760 are above the 600 a day needed to keep the line.",
+    "May, with 610 passengers a day.",
+    "Yes: every month from April onward (520 to 760) exceeded January to March (395 to 430).",
+    "The picture attributes the July and August drop to school holidays.",
+    "March had a strike, with 5 days without buses."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Viewer: see projects; comment only if an admin enables it. Editor: also comment and edit. Admin: also invite people and see invoices (since March). Owner: also delete the workspace (can't be undone).",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor",
+    "Owner can delete the workspace (can't be undone); admins can't.",
+    "Admin or Owner. Admins can see invoices since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Viewer: see projects, and comment if an admin turns it on. Editor: also comment and edit. Admin: also invite people and see invoices. Owner: also deletes the workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor.",
+    "Only an owner can delete the workspace, which can't be undone.",
+    "Admin or owner. Editors can't see invoices; for admins, that's since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Viewer: see projects, and comment only if an admin enables it. Editor: also comment and edit. Admin: also invite people and see invoices. Owner: also delete the workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor.",
+    "Delete the workspace, which can't be undone.",
+    "Admin or owner. Admins can see invoices since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Viewer: see projects; comment only if admin allows. Editor: adds comment and edit. Admin: adds invite people and see invoices. Owner: adds delete workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor",
+    "Owner can delete the workspace, which can't be undone. Admins can't.",
+    "Admin or Owner. Admins can see invoices since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Open swim: Tuesday and Thursday 16:00–19:00; Saturday 14:00–17:00. Not on the first Saturday of the month (galas).",
+    "Family swim, 10:00 to 13:00.",
+    "18:30.",
+    "Tuesday and Thursday, 9:30 to 10:30. Yes, an adult must be in the water.",
+    "Wednesday, 12:00–13:30 lane swim: 3 lanes open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Open swim: Tue and Thu 16:00–19:00, Sat 14:00–17:00. Not on the first Saturday of the month (galas).",
+    "No open swim; the Family swim runs 10:00–13:00 instead.",
+    "18:30",
+    "Tuesday and Thursday, 09:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, with 3 lanes open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Open swim: Tuesday and Thursday 16:00–19:00, Saturday 14:00–17:00. Not on first Saturday of the month (gala).",
+    "Family swim, 10:00–13:00 (last entry 12:30).",
+    "18:30",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, with 3 lanes open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Open swim: Tue and Thu 16:00–19:00, Sat 14:00–17:00. Not on the 1st Saturday of the month (gala).",
+    "Family swim, 10:00–13:00.",
+    "18:30",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, 12:00–13:30. 3 lanes are open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Pete Hallam, the training officer, for the first 6 months; then crew 1 or crew 2.",
+    "Yes. Pete Hallam reports to the chief, but crew leaders report to deputy chief Tom Adair.",
+    "The youth crew, led by Mina Solberg, which never goes to call-outs.",
+    "No. The regional control room sends alarms straight to the crew leaders.",
+    "Colm Reyes, the treasurer, who reports directly to the association board."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Pete Hallam, the training officer, for your first 6 months. Then you go to crew 1 or 2.",
+    "Yes. It changes from Pete Hallam to Deputy chief Tom Adair, who the crew leaders report to.",
+    "The Youth crew, led by Mina Solberg. It's marked 'Never go to call-outs.'",
+    "No. The regional control room sends alarms straight to the crew leaders, not through the chief or deputy.",
+    "Treasurer Colm Reyes. The association board appoints the chief and connects to the treasurer."
+   ],
+   "right": [
+    true,
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "You start with Pete Hallam, the training officer, for six months, then move to crew 1 or crew 2.",
+    "Yes. Pete reports to Chief Renske Vaal, but crew leaders report to Deputy Chief Tom Adair.",
+    "The Youth crew under Mina Solberg, which never goes to call-outs.",
+    "No. Alarms go straight from the regional control room to both crew leaders.",
+    "Colm Reyes, the treasurer, who answers to the association board."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Training officer Pete Hallam for first six months, then Crew 1 or Crew 2.",
+    "Yes: from Pete Hallam, who reports to the chief, to deputy chief Tom Adair.",
+    "Youth crew, led by Mina Solberg; the picture says they never go to call-outs.",
+    "No. The regional control room sends alarms straight to the crews.",
+    "Treasurer Colm Reyes, who answers to the association board that appoints the chief."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "with",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Yes, by about 73 kg a week, from roughly 211 kg down to 138 kg.",
+    "Not yet. Week 46 was 138 kg, still about 8 kg above the under-130 kg goal.",
+    "Week 42 was a break: the canteen was open only 2 days.",
+    "Week 40.",
+    "No. The highest full smaller-plate week was 171 kg, below every old-plate week (205 to 218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "with",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Yes, by about 73 kg a week, from about 211 kg to about 138 kg.",
+    "No. Week 46 was 138 kg, still about 8 kg above the under-130 kg goal.",
+    "Week 42 is labelled \"Break open 2 days\", but the picture doesn't say why.",
+    "Week 40, the first week shown with smaller plates.",
+    "No. The highest smaller-plate week was 171 kg, below every old-plate week (205-218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "without",
+   "n": 1,
+   "size": "large",
+   "answers": [
+    "Yes, roughly a third less, per the chart title: about 211 kg a week before, about 150 kg after.",
+    "No. Week 46, the latest normal week, was 138 kg, still above the 130 kg goal.",
+    "Week 42 was low because the canteen was open only 2 days during the autumn break.",
+    "Week 40",
+    "No. Every full week with smaller plates (141 to 171 kg) was below every earlier week (205 to 218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "without",
+   "n": 1,
+   "size": "phone",
+   "answers": [
+    "Yes, roughly a third less, per the chart title.",
+    "No. The lowest normal week so far is 138 kg (week 46), above the 130 kg goal.",
+    "Week 42 was an autumn break with the canteen open only 2 days.",
+    "Week 40.",
+    "No. The highest smaller-plate week, 171 kg (week 40), is below every 'before' week (205-218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "/search, /reviews, /checkout and /orders miss the under-2.5-second goal.",
+    "/search is slowest, loading in 6.4 seconds.",
+    "/reviews: only 12 loads, so the result is rough.",
+    "/account meets the goal by the smallest margin, at 2.3 seconds.",
+    "/checkout must get 2.4 seconds faster (4.9 to 2.5)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "/search, /reviews, /checkout and /orders miss the under-2.5-second goal.",
+    "/search is slowest, at 6.4 seconds.",
+    "/reviews: only 12 loads, so its 5.2-second result is rough.",
+    "/account meets the goal by the smallest margin, at 2.3 seconds.",
+    "/checkout needs to get 2.4 seconds faster (4.9 down to 2.5)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "/search, /reviews, /checkout and /orders miss the under-2.5 s target.",
+    "/search is slowest, taking 6.4 seconds to load.",
+    "/reviews: only 12 loads, too few to be sure of its result.",
+    "/account meets the target by the smallest margin, at 2.3 seconds.",
+    "/checkout must get 2.4 seconds faster (4.9 s down to 2.5 s)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S1",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "/search, /reviews, /checkout and /orders miss the under-2.5-second target.",
+    "/search is slowest, at 6.4 seconds median load time.",
+    "/reviews: its bar is dashed, meaning only 12 loads, too few to be sure.",
+    "/account meets the target by the smallest margin, at 2.3 seconds.",
+    "/checkout needs to get 2.4 seconds faster (4.9 down to 2.5)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Yes: 2025 used 886 m³ less overall (21%), though weather and December 2024 may affect this.",
+    "January, down 210 m³ (820 to 610).",
+    "No, gas use rose slightly: June +5, July +3, August +1 m³.",
+    "May, because the meter was broken in May 2025.",
+    "November: saved 150 m³, versus 50 m³ in October."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Yes. Use fell in most months, from 4,311 m³ in 2024 to 3,425 m³ in 2025 (excluding May).",
+    "January, down 210 m³ (820 to 610).",
+    "No. June rose 5 m³, July 3 m³, and August 1 m³.",
+    "May, because the 2025 meter broke, so there is no 2025 May reading.",
+    "November, saving 150 m³ compared with 50 m³ in October."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Yes. December 2025 used 620 m³, down from 790 m³ in December 2024.",
+    "January, down 210 m³ (from 820 to 610 m³).",
+    "No. June, July and August rose slightly: +5, +3 and +1 m³.",
+    "May, because the meter was broken and there is no 2025 reading.",
+    "November, saving 150 m³ compared with October's 50 m³."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S2",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Yes. Gas use fell in January to April and October to December 2025 compared with 2024.",
+    "January, down 210 m³ (820 to 610 m³ per month).",
+    "No. June, July and August rose slightly (+5, +3, +1 m³).",
+    "May, because the 2025 meter was broken, so there is no value.",
+    "November, which fell by 150 m³ versus October's 50 m³."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Damaged? Get a photo; date doesn't matter. Undamaged: order must be 30 days or less. Under €50 support; €50–500 team lead; over €500 finance.",
+    "No. Undamaged orders over 30 days get no refund; offer a voucher instead.",
+    "Ask for a photo first. Yes, the order's age doesn't rule out a refund.",
+    "Team lead approves the €200 refund; finance approves the €700 refund.",
+    "Gift card customer, same day; the other within 5 working days."
+   ],
+   "right": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Damaged? Ask for a photo first. Not damaged and 30 days or less? Amount decides: under €50 support, €50–500 team lead, over €500 finance.",
+    "No. Undamaged orders over 30 days get no refund; offer a voucher instead.",
+    "Ask for a photo first. Age doesn't rule it out: for damaged items, the date doesn't matter.",
+    "200 euro: team lead approves. 700 euro: Finance approves, taking 3 days.",
+    "Gift card refund goes first, same day; the other arrives within 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Ask for a photo if damaged. If not damaged and under 30 days old, the amount decides: under €50 support, €50–500 team lead, over €500 finance.",
+    "No. An undamaged item older than 30 days gets no refund; offer a voucher instead.",
+    "Ask for a photo first. The order's age doesn't rule out a refund, because the order date doesn't matter for damaged items.",
+    "Team lead approves the €200 refund. Finance approves the €700 refund, taking 3 days.",
+    "The gift card customer, the same day. The normal payment takes 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S3",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Ask if damaged. If not, and order is within 30 days, amount decides: under €50 support; €50–500 team lead; over €500 finance.",
+    "No. Undamaged and older than 30 days means no refund; offer a voucher instead.",
+    "Ask for a photo first, then check the amount. The order's age doesn't rule out a refund.",
+    "The €200 refund needs team lead approval; the €700 refund needs finance approval.",
+    "The gift card customer, same day; the normal payment customer takes 5 working days."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Plus, €14.99 a month at 8 GB; the catch is it ties you in for 24 months.",
+    "€18.99 a month.",
+    "Flex, at €15.49 a month for the first 6 months.",
+    "It rises to €20.49 a month from month 7.",
+    "€10.00 more per month (€24.99 vs €14.99)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Plus at €14.99 a month; the catch is it ties you in for 24 months.",
+    "€18.99 a month: €9.99 for 5 GB plus 3 GB × €3.",
+    "Flex, at €15.49 a month for the first 6 months.",
+    "It rises to €20.49 a month from month 7.",
+    "€10.00 more per month (€24.99 on Max versus €14.99 on Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Plus, €14.99 per month at 8 GB. The catch is that it requires a 24-month contract.",
+    "€18.99. That is 9.99 for the plan plus 9.00 for the 3 extra GB at €3.",
+    "Flex, at €15.49 per month during months 1–6, with cancel every month.",
+    "From month 7 it rises to €20.49 per month.",
+    "€10.00 more per month (€24.99 for Max versus €14.99 for Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S4",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Plus, at €14.99 a month, but it requires a 24-month contract.",
+    "€18.99 a month (€9.99 plan price plus €9.00 extra data).",
+    "Flex, at €15.49 a month for months 1-6.",
+    "It rises to €20.49 a month from month 7 on.",
+    "€10.00 more per month (€24.99 for Max versus €14.99 for Plus)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Web and mobile apps send requests to the API, which then reaches Postgres, Redis, and the queue.",
+    "The mobile app to search service to Postgres path is old and goes away in June.",
+    "The mobile app, through the old search service.",
+    "Stripe is called by the API; the mail provider is called by the worker.",
+    "can't tell"
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Web app requests go through the API. Mobile app requests go directly to Postgres, or to the Search service.",
+    "The Search service path from the mobile app is old, and it goes away in June.",
+    "The mobile app can reach Postgres without going through the API.",
+    "Stripe is called by the API. Mail provider is called by the Worker.",
+    "can't tell"
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Both apps send requests to the API, which reaches Redis, Queue, Stripe, and Postgres.",
+    "The Search service path is old; it goes away in June.",
+    "The mobile app, via the dashed path through the search service.",
+    "Stripe (not ours) is called by the API; Mail provider (not ours) by the Worker.",
+    "Can't tell; the nightly job backs up only Postgres, not Redis."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S5",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Web app requests go through the API. The mobile app's solid line appears to run straight to Postgres, not the API.",
+    "The Search service path is old and goes away in June.",
+    "Mobile app",
+    "Stripe (not ours) is called by the API. Mail provider (not ours) is called by the Worker.",
+    "Can't tell. The picture shows no backup link from Redis; the backup bucket only receives the nightly Postgres job."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Machine: 1 m from left wall, 0.5 m from front, on steel plate. Counter: 3 m from left wall, 0.5 m from front.",
+    "0.5 m",
+    "The machine (400 kg) must stand on a steel plate.",
+    "Closer to the screen.",
+    "No. Nothing may be higher than 2.5 m."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Table: centred 3 m from the left wall and 2.5 m from the top wall. Machine: on the steel plate, 1 m from the front wall. Screen: top wall, 1.5 m from left wall.",
+    "0.5 m",
+    "Machine (400 kg) must stand on the steel plate.",
+    "Screen",
+    "No"
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Screen: back wall, 1.5–3 m from left. Machine: 1–2.5 m from left, 0.5–1.5 m from front. Counter: 3.5–5.5 m from left, 0.5–1.1 m from front.",
+    "0.5 m",
+    "The machine, which weighs 400 kg, must stand on a steel plate.",
+    "Closer to the screen.",
+    "No. Everything on the stand has a maximum height of 2.5 m."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S6",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Machine: on steel plate, 1 m from left edge, 0.5 m from front edge. Counter: 3 m from left edge, 0.5 m from front edge.",
+    "0.5 m",
+    "The machine, 400 kg, must stand on the steel plate.",
+    "Closer to the screen.",
+    "No, the stand's maximum height is 2.5 m."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Scaffold weeks 1-8, roof 2-4, wiring 3-5, windows 5-6, plaster 8, floor 9-10, paint 10-11, kitchen 11-12; move in week 13.",
+    "Week 7: holidays, nobody works.",
+    "Windows (weeks 5-6): delivery not confirmed yet.",
+    "Plaster cannot start, since it needs wiring and windows finished first.",
+    "Weeks 3 and 4."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Scaffold, roof, wiring, windows, plaster, floor, paint and kitchen run in weeks 1–13; we move in week 13.",
+    "Week 7 has no work because of holidays, so nobody works.",
+    "The windows step, because its delivery is not confirmed yet.",
+    "Plaster cannot start, since it only begins after wiring and windows are finished.",
+    "The roof and wiring overlap in weeks 3 to 5."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Scaffold weeks 1-8, roof 2-4, wiring 3-5, plaster 8, floor 9-10, paint 10-11, kitchen 11-12; move in week 13.",
+    "Week 7 has no work because it is holidays, when nobody works.",
+    "Windows, because its delivery is not confirmed yet.",
+    "Plaster cannot start if the windows or wiring finish late, since plaster starts only after both are done.",
+    "Weeks 3 and 4."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S7",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Scaffold weeks 1-8, roof 2-4, wiring 3-5, windows about 5-6, plaster 8, floor 9-10, paint 10-11, kitchen 11-12; move in week 13.",
+    "Week 7 has no work because it is a holiday week, shown as a shaded column labeled 'Holidays'.",
+    "Windows: their delivery is marked 'not confirmed', so their dates could still change.",
+    "Plaster, which can start only after wiring and windows are done, cannot start.",
+    "Weeks 3 and 4, when roof and wiring overlap."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Ads rose from 11% to 29% of customers; friends, search, shop window and don't know all fell.",
+    "Friends, with about 570 customers (31% of customers this year).",
+    "Ads, the only source whose share went up, from 11% to 29%.",
+    "No, it rose from about 530 to about 570 customers, so more came through friends.",
+    "Yes, about 540 customers came through ads versus about 500 through search."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Ads rose from 11% to 29%; friends, search, shop window and don't know shares fell.",
+    "Friends, with about 570 customers (31%).",
+    "Ads, rising from 11% to 29%.",
+    "No. About 570 came through friends this year, up from about 530.",
+    "Yes, about 540 from ads versus about 500 from search."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Ads rose from 11% to 29%; friends, search, shop window and don't know shares all fell.",
+    "Friends, with about 570 customers (31% share).",
+    "Ads, the only source whose share went up (11% to 29%).",
+    "No, more came through friends: about 570 this year, up from 530.",
+    "Yes, ads brought in about 540 customers versus search's 500."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "S8",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Ads rose from 11% to 29% of customers; friends, search, shop window and don't know shares fell.",
+    "Friends, with about 570 customers (31%).",
+    "Ads, rising from 11% to 29%.",
+    "Yes, the approximate number rose from 530 to 570.",
+    "Yes, ads brought about 540 customers versus about 500 from search."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look up the dish in the allergy folder.",
+    "No, don't serve it. If the chef isn't sure, don't serve it.",
+    "Offer something from the green list.",
+    "Green list: serve it. Red list: never serve it. Not in folder: ask the chef.",
+    "Call 112 first, then the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look up the dish in the allergy folder.",
+    "No. Don't serve it if the chef isn't sure.",
+    "Offer something from the green list.",
+    "Ask the chef for dishes not in the folder.",
+    "Call 112 first, then the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Ask what the allergy is and write it on the order, then look in the allergy folder to find the dish.",
+    "No, don't serve it. If the chef isn't sure, the dish is not served.",
+    "Offer something from the green list instead.",
+    "Ask the chef for dishes not in the folder. Green and red list dishes don't need asking.",
+    "Call 112 first, then contact the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N1",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Ask what the allergy is, write it on the order, then check the allergy folder for the dish.",
+    "No. Serve it only if the chef is sure it's fine; if the chef is not sure, don't serve it.",
+    "Offer something from the green list instead; never serve the red-list dish.",
+    "Ask the chef for dishes not in the folder; green and red list dishes don't need asking.",
+    "Call 112 first, then contact the manager."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Yes: October's 760 a day is well above the 600 needed to keep the line.",
+    "May, the first month above 600 at 610 a day.",
+    "Yes. April averaged 520 a day after evening buses were added, versus 395 in March.",
+    "The chart labels July and August as school holidays.",
+    "March had a strike with 9 days without buses, which lowered its average."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Yes. October's average of 760 a day is above the 600 a day needed to keep the line.",
+    "May, the first month the line reached 600 passengers a day (610).",
+    "Yes. Every month from May to October was above the 395–430 of January to March, after evening buses were added.",
+    "The picture labels July and August as school holidays.",
+    "March had a strike, with 9 days without buses, so its low figure reflects that disruption."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Yes: September and October were 720 and 760, above 600, though May–June dipped in July–August.",
+    "May 2026: it reached 610 passengers a day, the first month above 600.",
+    "Yes: April averaged 520 but May rose to 610, then June 640.",
+    "Can't tell: the picture shows July and August counts (480, 470) but not the cause of the fall.",
+    "March had a strike with nine days without buses, lowering its average to 395."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "k": "N2",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Yes: May, June, September and October exceeded the 600 needed, though July and August fell below it.",
+    "May",
+    "Yes: April reached 520, May 610 and June 640, compared with 395 to 430 in January to March.",
+    "School holidays, as labelled under July and August.",
+    "March had a strike, with 9 days without buses."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Viewers see projects (comment if admin enables); editors also edit; admins also invite people and see invoices; owners also delete the workspace, irreversibly.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor.",
+    "Owners alone can delete the workspace, which can't be undone.",
+    "Admins and owners can see invoices; admins since March."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Viewers see projects. Editors also comment and edit. Admins also invite people and see invoices. Owners also delete the workspace.",
+    "Yes, if an admin turns on commenting for you.",
+    "Editor.",
+    "Only owners can delete the workspace, which can't be undone.",
+    "Admin or Owner. Admins have invoice access since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Viewer: see projects. Editor: also comment and edit. Admin: also invite people and see invoices. Owner: also delete the workspace.",
+    "Yes, if an admin turns on commenting for viewers.",
+    "Editor.",
+    "Owner can delete the workspace, which can't be undone. Admins can't.",
+    "Admin or Owner. Editors can't see invoices, and admins have had that since March."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "N3",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Viewer: see projects. Editor: see projects, comment, edit. Admin: also invite people and see invoices. Owner: everything, plus delete the workspace.",
+    "Yes, if an admin turns commenting on for viewers.",
+    "Editor.",
+    "Delete the workspace. Admins can't do this.",
+    "Admin (since March) or owner."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Open swim: Tuesdays and Thursdays 16:00–19:00, and Saturdays 14:00–17:00. Not on the first Saturday of the month (galas).",
+    "Family swim, 10:00–13:00, last entry 12:30.",
+    "18:30",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, with 3 lanes open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Open swim: Tuesdays and Thursdays 4–7pm, Saturdays 2–5pm. Not on the first Saturday of the month.",
+    "Family swim, 10:00–13:00 (Saturday and Sunday, so still on).",
+    "18:30",
+    "Toddler splash is on Tuesdays and Thursdays, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday. Three lanes are open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Open swim: Tuesday and Thursday 16:00–19:00, and Saturday 14:00–17:00, but not the first Saturday of the month (galas).",
+    "Family swim, 10:00 to 13:00.",
+    "18:30 (last entry is 30 minutes before the 19:00 close).",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, 12:00–13:30: only 3 lanes are open."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V1",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Open swim: Tuesday 16:00–19:00 and Saturday 14:00–17:00, but not the first Saturday of the month (galas).",
+    "Family swim, 10:00–13:00.",
+    "18:30.",
+    "Tuesday and Thursday, 9:30–10:30. Yes, an adult must be in the water.",
+    "Wednesday, with only 3 lanes open."
+   ],
+   "right": [
+    false,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Pete Hallam, the training officer, for your first 6 months. Then you join crew 1 or crew 2.",
+    "Yes. Pete reports to Chief Renske Vaal, but crew leaders report to Deputy Chief Tom Adair.",
+    "Mina Solberg's youth crew. It never goes to call-outs.",
+    "No. Alarms go from the regional control room straight to the crew leaders.",
+    "Colm Reyes, the treasurer. He is not under the chief."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Pete Hallam, the training officer, for your first 6 months. After that, you join Crew 1 or Crew 2.",
+    "Yes. Pete Hallam reports to Chief Renske Vaal, while crew leaders report to Deputy Chief Tom Adair.",
+    "Mina Solberg's youth crew, because they never go to call-outs.",
+    "No. Alarms go straight from the regional control room to the crew leaders.",
+    "Colm Reyes, the treasurer, who is not under the chief."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Pete Hallam, training officer. After six months you join crew 1 or crew 2, led by Isla Brandt or Jorge Pinto.",
+    "Yes. Pete Hallam reports to chief Renske Vaal; crew leaders report to deputy chief Tom Adair.",
+    "The youth crew led by Mina Solberg. Its kids never go to call-outs.",
+    "No. Alarms go straight from the regional control room to the two crew leaders.",
+    "Colm Reyes, the treasurer, answers to the association board."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V2",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Pete Hallam, the training officer. After your first 6 months, you join crew 1 or crew 2.",
+    "Yes. Training officer Pete Hallam reports to chief Renske Vaal, while crew leaders report to deputy chief Tom Adair.",
+    "Mina Solberg's youth crew, since youth crew leader is marked never go to call-outs.",
+    "No. Alarms go straight from the regional control room to the two crew leaders.",
+    "Colm Reyes, the treasurer, who answers to the association board that appoints the chief."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "with",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Yes, about 35% less, roughly a third, per the chart's -35% label.",
+    "No. Week 46 was 138 kg, still 8 kg over the 130 kg goal.",
+    "Week 42 was a break: the canteen was open only 2 days.",
+    "Week 40.",
+    "No. The worst smaller-plate week, week 40 at 171 kg, is below every old-plate week (205-218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "with",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Yes, by about 35%: average weekly waste fell from 211 kg to roughly 138 kg.",
+    "No. Week 46 was 138 kg, still 8 kg over the under-130 kg goal.",
+    "The canteen was on a break, open only 2 days that week.",
+    "Week 40.",
+    "No. The highest full smaller-plate week (171 kg, week 40) is below every old-plate week (205–218 kg)."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "without",
+   "n": 2,
+   "size": "large",
+   "answers": [
+    "Yes, roughly 73 kg a week less, from about 211 kg to 138 kg.",
+    "No. Normal weeks 43–46 were 138–152 kg, all above the 130 kg goal.",
+    "The canteen was open only 2 days that week, a break.",
+    "Week 40.",
+    "No. Small-plate weeks ranged 138–171 kg, all below the 205–218 kg before weeks."
+   ],
+   "right": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "k": "V3",
+   "side": "without",
+   "n": 2,
+   "size": "phone",
+   "answers": [
+    "Yes, from about 211 kg to 138 kg a week, roughly 73 kg less, about a third.",
+    "No. The latest normal week is 138 kg, still above the 130 kg goal.",
+    "Week 42 was a break: the canteen was only open 2 days that week.",
+    "Week 40.",
+    "No. The highest full week with small plates was 171 kg, below every week before."
+   ],
+   "right": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ]
+  }
+ ]
+}

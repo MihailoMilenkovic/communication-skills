@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1560" width="1200" height="1560" font-family="'Noto Sans', sans-serif" text-anchor="middle" fill="#1d2733">
+<title>What to do when a guest says they have an allergy</title>
+<defs>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="22" refX="20" refY="11" orient="auto"><path d="M0 0L22 11L0 22z" fill="#4a5663"/></marker>
+<g id="ok"><circle r="38" fill="#fff"/><path d="M-18 1L-5 15L19 -14" fill="none" stroke="#17733c" stroke-width="10"/></g>
+<g id="no"><circle r="38" fill="#fff"/><path d="M-15 -15L15 15M15 -15L-15 15" fill="none" stroke="#b3201f" stroke-width="10"/></g>
+</defs>
+<rect width="1200" height="1560" fill="#fff"/>
+<text x="600" y="98" font-size="58" font-weight="700">A guest says they have an allergy</text>
+
+<g fill="none" stroke="#4a5663" stroke-width="5">
+<g marker-end="url(#a)">
+<path d="M600 270V326"/><path d="M600 440V526"/>
+<path d="M600 480H180V526"/><path d="M600 480H1020V526"/>
+<path d="M600 620V676"/>
+<path d="M460 770V826"/><path d="M740 770V826"/>
+<path d="M460 920V976"/><path d="M740 920V976"/>
+<path d="M180 620V976"/><path d="M1020 620V976"/>
+</g></g>
+
+<g fill="#eef2f6" stroke="#4a5663" stroke-width="3">
+<rect x="190" y="150" width="820" height="120" rx="14"/>
+<rect x="190" y="330" width="820" height="110" rx="14"/>
+<rect x="330" y="530" width="540" height="90" rx="14"/>
+<rect x="330" y="680" width="540" height="90" rx="14"/>
+<rect x="330" y="830" width="260" height="90" rx="14"/>
+<rect x="610" y="830" width="260" height="90" rx="14"/>
+<rect x="50" y="530" width="260" height="90" rx="14" fill="#dff3e5" stroke="#17733c"/>
+<rect x="890" y="530" width="260" height="90" rx="14" fill="#fbe3e1" stroke="#b3201f"/>
+</g>
+<g font-size="36">
+<text x="600" y="201" font-weight="700">Ask what the allergy is</text><text x="600" y="248">Write it on the order</text>
+<text x="600" y="398" font-weight="700">Look for the dish in the allergy folder</text>
+</g>
+<g font-size="28" font-weight="700">
+<text x="180" y="585">On the green list</text><text x="600" y="585">Not in the folder</text><text x="1020" y="585">On the red list</text>
+<text x="600" y="737" font-size="36">Ask the chef</text>
+<text x="460" y="867">Chef is sure<tspan x="460" dy="35">it’s fine</tspan></text>
+<text x="740" y="885">Chef is not sure</text>
+</g>
+
+<g fill="#17733c"><rect x="50" y="980" width="260" height="290" rx="14"/><rect x="330" y="980" width="260" height="290" rx="14"/></g>
+<g fill="#b3201f"><rect x="610" y="980" width="260" height="290" rx="14"/><rect x="890" y="980" width="260" height="290" rx="14"/></g>
+<use href="#ok" x="180" y="1040"/><use href="#ok" x="460" y="1040"/><use href="#no" x="740" y="1040"/><use href="#no" x="1020" y="1040"/>
+<g fill="#fff" font-size="42" font-weight="700">
+<text x="180" y="1125">Serve it</text><text x="460" y="1125">Serve it</text>
+<text x="740" y="1125">Don’t<tspan x="740" dy="45">serve it</tspan></text>
+<text x="1020" y="1125">Never<tspan x="1020" dy="45">serve it</tspan></text>
+<text x="1020" y="1212" font-size="25" font-weight="400">Offer something<tspan x="1020" dy="32">from the green list</tspan></text>
+</g>
+
+<rect x="50" y="1320" width="1100" height="190" rx="14" fill="#ffd83d" stroke="#1d2733" stroke-width="5"/>
+<text x="600" y="1382" font-size="38" font-weight="700">Guest feels unwell after eating?</text>
+<text x="305" y="1470" font-size="62" font-weight="700">Call 112 first</text>
+<path d="M528 1449H610" stroke="#4a5663" stroke-width="5" marker-end="url(#a)"/>
+<text x="862" y="1465" font-size="40">Then call the manager</text>
+</svg>

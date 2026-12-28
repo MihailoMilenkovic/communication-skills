@@ -1,0 +1,184 @@
+[
+ {
+  "name": "S1",
+  "request": "which pages are slow? chart for the team",
+  "data": "seconds to load, median, week of 10 to 16 nov. we want every page under 2.5\n/home 0.8\n/search 6.4\n/basket 2.1\n/checkout 4.9\n/product 1.7\n/account 2.3\n/orders 3.8\n/help 0.9\n/reviews 5.2 (only 12 loads measured, the rest have thousands)\n/login 1.1",
+  "votes": [
+   "same",
+   "same"
+  ],
+  "reasons": [
+   "Both show the same sorted bars, target line, highlighted slow pages and low-sample warning for /reviews, with matching titles. A adds the amount over target and B is a little calmer, but I would be about as happy with either.",
+   "Both have the same sorted bars, target line, headline and flag on /reviews, and both answer the question at a glance. A is a little cleaner, while B adds the seconds over target, which is handy but not needed."
+  ]
+ },
+ {
+  "name": "S2",
+  "request": "graph of our gas use, did the insulation help?",
+  "data": "m3 of gas, 2024 / 2025\njan 820 / 610\nfeb 760 / 580\nmar 590 / 470\napr 310 / 300\nmay 120 / meter broken\njun 40 / 45\njul 35 / 38\naug 36 / 37\nsep 90 / 85\noct 280 / 230\nnov 560 / 410\ndec 790 / 620\ninsulation was put in in december 2024",
+  "votes": [
+   "without",
+   "without"
+  ],
+  "reasons": [
+   "Both give the same honest answer with correct numbers, but B fits in one compact view where the winter gap and flat summer show at a glance. A is very tall and adds a column of changes, though its text is larger.",
+   "Both give the same honest answer with correct numbers, but A fits in one view and shows the winter-summer-winter shape and the cold-month gap at a glance. B is very tall and needs scrolling, though its text is larger and its change column is useful."
+  ]
+ },
+ {
+  "name": "S3",
+  "request": "diagram of how refunds work, for the new people in support",
+  "data": "- customer asks, support looks at the order date\n- older than 30 days: no refund, offer a voucher\n- under 50 euro: support does it right away\n- 50 to 500: team lead has to approve\n- over 500: finance has to approve, takes 3 days\n- damaged item: ask for a photo first, then the date doesn't matter\n- money is back in 5 working days, on gift cards the same day",
+  "votes": [
+   "same",
+   "same"
+  ],
+  "reasons": [
+   "Both show the same correct flow with the same title, the same order of questions and all the facts. The differences are only in styling, such as decision shapes in A and blue branch labels in B.",
+   "Both show the same correct flow with the same title, the same order of questions and every rule from the request. The differences are only in styling, so I would be about as happy with either."
+  ]
+ },
+ {
+  "name": "S4",
+  "request": "compare these phone plans for me, i use about 8 GB a month",
+  "data": "Basis: 9.99 a month, 5 GB, each extra GB 3 euro, can cancel every month\nPlus: 14.99, 10 GB, extra GB 2 euro, 24 month contract\nMax: 24.99, unlimited, 12 month contract\nFlex: 7.99, 3 GB, extra GB 1.50, can cancel every month. price is only for the first 6 months, then 12.99",
+  "votes": [
+   "with",
+   "with"
+  ],
+  "reasons": [
+   "Both give the same correct answer and advice, but A highlights Plus in its own colour and writes what each bar part is directly on it, so I get the answer faster and need no legend.",
+   "Both give the same correct answer and advice, but B highlights Plus in colour, labels every bar segment directly with its euro cost, and puts the totals right at the bar ends. A is also good, and its subtitle brings up the close Flex alternative sooner."
+  ]
+ },
+ {
+  "name": "S5",
+  "request": "diagram of our services for the readme",
+  "data": "web app -> api\nmobile app -> api\nmobile app -> search service -> postgres (old, goes away in june)\napi -> postgres\napi -> redis, sessions\napi -> queue -> worker\nworker -> postgres\nworker -> mail provider (not ours)\napi -> stripe (not ours)\nnightly job: postgres -> backup bucket",
+  "votes": [
+   "without",
+   "same"
+  ],
+  "reasons": [
+   "Both show every service and connection correctly, but B's colour separates services, data stores and outside parties at a glance. Its layout is also tighter, with a straight worker-to-Postgres arrow and the retirement note inside the search box.",
+   "Both show every service and connection correctly, group the parts that are not ours, and mark the old search service in dashed orange. A's colour coding and B's title and shapes are small differences that roughly cancel out in a readme."
+  ]
+ },
+ {
+  "name": "S6",
+  "request": "plan of our stand at the fair for the builders",
+  "data": "floor 6 m wide, 4 m deep. front side is open to the aisle, walls on the other three\nmetres, x from the left, y from the front\nmachine 1 to 2.5, 0.5 to 1.5. weighs 400 kg, has to stand on the steel plate\ncounter 3 to 5, 0.5 to 1.1\ntable with 4 stools around 3, 2.6\nstorage room 4.5 to 6, 2.5 to 4, door on its left side\nscreen on the back wall, 1.5 to 3\npower socket in the back left corner\nnothing may be higher than 2.5 m",
+  "votes": [
+   "without",
+   "same"
+  ],
+  "reasons": [
+   "Both plans are accurate and fully dimensioned, but B is easier to read: the dimensions sit in tidy chains outside the walls, all its text is horizontal, and colour separates the objects. A states the steel plate requirement more forcefully, but it has rotated text and dimension lines running through the floor area.",
+   "Both plans place everything correctly, give builders full dimension chains, show the height limit in red and admit what was not specified. B stresses the steel plate requirement more, while A is tidier with horizontal numbers and an interior free of dimension lines, so it evens out."
+  ]
+ },
+ {
+  "name": "S7",
+  "request": "timeline of the renovation to hang on the wall",
+  "data": "weeks\nscaffold 1 to 8\nroof 2 to 4\nwiring 3 to 5\nwindows 5 to 6 (delivery not confirmed yet)\nweek 7 nobody works, holidays\nplaster 8 (only after wiring and windows)\nfloor 9 to 10\npaint 10 to 11\nkitchen 11 to 12\nwe move in in week 13",
+  "votes": [
+   "with",
+   "with"
+  ],
+  "reasons": [
+   "A puts the names on the bars in large type and makes the unconfirmed windows and the move-in stand out from across a room. B is equally accurate and very tidy, but the delivery risk is quiet and the week numbers are repeated.",
+   "B puts the names on the bars in large type, so it reads from across a room, and the unconfirmed windows and the move-in stand out at once. A is just as accurate but looks more like a table, with the window risk in small plain text."
+  ]
+ },
+ {
+  "name": "S8",
+  "request": "slide that shows where our customers come from, now and last year",
+  "data": "last year 1200 customers, this year 1850\n% of customers, last year / this year\nfriends 44 / 31\nsearch 28 / 27\nads 11 / 29\nshop window 12 / 9\ndon't know 5 / 4",
+  "votes": [
+   "without",
+   "without"
+  ],
+  "reasons": [
+   "B gives approximate customer counts for every source in a tidy column and labels the two years clearly, so it shows that every source grew even where its share fell. A highlights ads better, but it gives counts for only two of the five sources and mixes them into long labels.",
+   "A gives the shares and approximate customer counts for every source in one tidy, consistent layout, and its subtitle says what the slide is about. B highlights ads more strongly, but gives counts for only two of the five sources and has wordier bar labels."
+  ]
+ },
+ {
+  "name": "N1",
+  "request": "picture for the staff room: what to do when a guest says they have an allergy",
+  "data": "- ask what it is, write it on the order\n- look in the allergy folder. dish is on the green list: serve it\n- on the red list: never serve it, offer something from the green list\n- dish is not in the folder: ask the chef. chef is sure it's fine: serve. not sure: don't serve\n- guest feels unwell after eating: call 112 first, then the manager",
+  "votes": [
+   "without",
+   "same"
+  ],
+  "reasons": [
+   "Both have all the steps right, but B reads straight down to four clear outcomes with ticks and crosses, and its yellow emergency box is easy to spot on a wall. A is more compact, but its chef branch runs sideways and it has a date nobody asked for.",
+   "Both show every step correctly, are readable from a distance and make the 112 call stand out. A has clearer outcomes with ticks and crosses, while B is more compact with fewer boxes, so I would be about as happy with either."
+  ]
+ },
+ {
+  "name": "N2",
+  "request": "how did the new bus line do? graph for the council meeting",
+  "data": "passengers a day, average per month\n2026: jan 410, feb 430, mar 395 (strike, 9 days without buses), apr 520, may 610, jun 640, jul 480 (school holidays), aug 470 (school holidays), sep 720, oct 760\nwe need 600 a day to keep it. evening buses were added on 1 april",
+  "votes": [
+   "with",
+   "with"
+  ],
+  "reasons": [
+   "A's title answers the council's question directly, with the latest figure next to the 600 needed, and its larger text would read better in a meeting. B is just as accurate, but its title leaves out May and June, and its legend repeats what the 600 line already shows.",
+   "B's title answers the council's question directly: the line now carries 760 a day and needs 600. A shows the same data well, but its title names only September and October, though May and June also passed 600."
+  ]
+ },
+ {
+  "name": "N3",
+  "request": "overview of who can do what in our app, for the help page",
+  "data": "roles: viewer, editor, admin, owner\nsee projects: all\ncomment: all but viewer. viewers can if the admin turns it on\nedit: editor, admin, owner\ninvite people: admin, owner\nsee invoices: owner, and admins since march\ndelete the workspace: owner only, can't be undone",
+  "votes": [
+   "without",
+   "with"
+  ],
+  "reasons": [
+   "Both are clear permission tables, but B puts the viewer exception right in its cell and has a compact, wide shape that suits a help page. A keeps the March detail and adds a useful summary line, but it is tall and its viewer note sits away from the mark it explains.",
+   "B keeps every fact I gave, including that admins have seen invoices since March, and its subtitle explains how the roles build on each other. A is cleaner and puts the viewer condition right in the cell, but it drops the March detail."
+  ]
+ },
+ {
+  "name": "V1",
+  "request": "need a one page sheet of the pool opening times for the front door, parents read it with kids hanging off them. the exceptions have to be clear",
+  "data": "Marlow Lane pool, from 11 jan\n\nlane swim: mon-fri 6:30-9:00, all 6 lanes\nlane swim lunch: mon-fri 12:00-13:30, only 3 lanes on wed (school has the others)\nfamily swim: sat + sun 10:00-13:00\ntoddler splash: tue + thu 9:30-10:30, small pool, under 4s, adult must be in the water\nschool lessons: mon-thu 13:30-15:30, closed to public\nswim club: mon, wed, fri 17:00-19:00, members only\nopen swim: tue + thu 16:00-19:00\nopen swim: sat 14:00-17:00, NOT first sat of the month (galas)\nwomen only: sun 17:00-18:30\naqua fit: fri 10:00-10:45, book ahead, max 20\n\nunder 8s always need an adult with them, any session\nlast entry 30 min before the end",
+  "votes": [
+   "with",
+   "with"
+  ],
+  "reasons": [
+   "A parent with kids in tow can spot the sessions for them at once from the blue bars, and the last entry time is already worked out for each row. B is tidier and its exceptions are just as clear, but parents have to read every row to find the kids' sessions.",
+   "B picks out the sessions parents can bring kids to in blue bars and works out the last entry time for each one, so a distracted parent finds the answer at a glance. A is cleaner and its yellow exceptions are very clear, but parents have to read every row to find the family sessions."
+  ]
+ },
+ {
+  "name": "V2",
+  "request": "can you draw how our volunteer fire brigade is set up, who reports to who. its for the info evening for new recruits, they don't know anyone yet",
+  "data": "chief: Renske Vaal\ndeputy chief: Tom Adair, reports to Renske\ncrew 1 leader: Isla Brandt, 8 people, under Tom\ncrew 2 leader: Jorge Pinto, 7 people, under Tom\nyouth crew: Mina Solberg, 11 kids 12-17, under Tom, never go to call-outs\ntraining officer: Pete Hallam, under Renske. new people are with him the first 6 months, then go to crew 1 or 2\nequipment + vehicles: Dagny Roth, under Renske\ntreasurer: Colm Reyes, NOT under the chief, answers to the association board\nassociation board: 5 elected members, they appoint the chief\nregional control room: not part of us but they send the alarms, straight to the two crew leaders\nmedic: Isla does this too until we find someone",
+  "votes": [
+   "same",
+   "same"
+  ],
+  "reasons": [
+   "Both show every person, the right reporting lines, the alarms and the recruit's path, and both would work on the info evening. A makes Pete the single red focal point, while B gives recruits their own box and a clear left-to-right step into the crews.",
+   "Both show every person, the right reporting lines, the recruit path and the alarm route clearly. A gives recruits their own box and B puts one strong accent on Pete, but I would be about as happy to show either at the info evening."
+  ]
+ },
+ {
+  "name": "V3",
+  "request": "chart for the screen in the canteen, food waste per week since we started with the smaller plates. people walk past it with a tray so it has to be obvious",
+  "data": "kg thrown away per week, whole canteen\nwk 36  212\nwk 37  205\nwk 38  218\nwk 39  209\nwk 40  171  <- small plates from monday this week\nwk 41  158\nwk 42  64   (autumn break, only open 2 days)\nwk 43  149\nwk 44  152\nwk 45  141\nwk 46  138\n\nabout 640 lunches a day in a normal week, that didn't change\ngoal is under 130",
+  "votes": [
+   "with",
+   "with"
+  ],
+  "reasons": [
+   "The big −35% with the arrow down from the old average gives people walking past the result at a glance. B is cleaner with larger labels, but viewers have to work out the size of the drop from the bars and title.",
+   "Both are accurate and quick to read, but B's big −35% with the arrow down from the old average makes the result obvious to someone walking past, and shows where \"a third less\" comes from. A is calmer and has bigger labels, but leaves the size of the drop to the title."
+  ]
+ }
+]

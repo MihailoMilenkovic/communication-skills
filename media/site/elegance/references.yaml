@@ -1,0 +1,85 @@
+# The references of the page, by the name that a text cites, as in [@minard]. The build numbers them
+# in the order of the page (`ecmedia.site.references`). `more` holds our data and our longer pages.
+minard:
+  author: Minard, C. J.
+  year: 1869
+  title: "Carte figurative des pertes successives en hommes de l'armée française dans la campagne de Russie 1812-1813"
+  href: https://commons.wikimedia.org/wiki/File:Minard.png
+  note: >-
+    We traced it, put the names in English, and left out his chart of the cold; two corps took
+    another road for a while, and he drew them with the rest.
+  more:
+    - {label: The numbers of men that we show (CSV), href: data/minard-men.csv}
+chu:
+  author: Chu, M.
+  year: 2004
+  title: Cooking for Engineers
+  href: https://www.cookingforengineers.com
+  note: We redrew his table of the Toll House cookies, with fewer words.
+lego:
+  author: The LEGO Group
+  title: LEGO building instructions through time
+  href: https://www.lego.com/en-us/history/articles/d-lego-building-instructions-through-time
+  note: The duck is ours. LEGO has nothing to do with this website.
+beck:
+  author: London Transport Museum
+  title: Pocket Underground map, by H. C. Beck, January 1933
+  href: https://www.ltmuseum.co.uk/collections/collections-online/maps/item/1999-321
+  note: He first drew it in 1931, and this is the first one that was printed.
+openstreetmap:
+  author: © OpenStreetMap contributors
+  year: 2026
+  title: Copyright and licence
+  href: https://www.openstreetmap.org/copyright
+  note: >-
+    The streets at the top and the track of the Central line are theirs, and the train lines at the
+    top are ours.
+  more:
+    - {label: The 36 distances on the Central line (CSV), href: data/central-line.csv}
+engraving:
+  author: Leibfried, C.
+  year: 1597
+  title: Kepler's model of the planets, an engraving
+  href: https://commons.wikimedia.org/wiki/File:Mysterium_Cosmographicum_solar_system_model.jpg
+kepler:
+  author: Wikipedia
+  title: Mysterium Cosmographicum
+  href: https://en.wikipedia.org/wiki/Mysterium_Cosmographicum
+  note: Kepler's book is from 1596.
+mendeleev:
+  author: Mendeleev, D.
+  year: 1869
+  title: On the relationship of the properties of the elements to their atomic weights
+  href: https://web.lemoyne.edu/GIUNTA/EA/MENDELEEVann.HTML
+  note: >-
+    His table stood on its side, and we use today's shape; one of his 63 elements, didymium, turned
+    out to be two, so it isn't here.
+predictions:
+  author: Wikipedia
+  title: Mendeleev's predicted elements
+  href: https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements
+  note: The numbers for gallium are from 1871.
+pubchem:
+  author: PubChem
+  title: Periodic table of elements
+  href: https://pubchem.ncbi.nlm.nih.gov/periodic-table/
+  more:
+    - {label: The seven measurements of 85 elements (CSV), href: data/elements.csv}
+eckart:
+  author: Eckart, C. and Young, G.
+  year: 1936
+  title: The approximation of one matrix by another of lower rank
+  href: https://doi.org/10.1007/BF02288367
+svd:
+  author: Eckart, C. and Young, G.
+  year: 1936
+  title: The approximation of one matrix by another of lower rank
+  href: https://doi.org/10.1007/BF02288367
+  note: They proved that no other view keeps more.
+one-page:
+  author: Librande, S.
+  year: 2010
+  title: One-Page Designs
+  href: https://stonetronix.com/gdc-2010/
+  more:
+    - {label: The talk on YouTube, href: "https://www.youtube.com/watch?v=E9_wLks1kAg"}

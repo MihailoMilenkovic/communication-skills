@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="790" viewBox="0 0 960 790" font-family="'Noto Sans', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#333333"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="790" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="480" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#1a1a1a">Refund approval depends on the amount</text>
+  <text x="480" y="82" text-anchor="middle" font-size="15" fill="#555555">Damaged items skip the 30-day rule. Money returns in 5 working days; gift cards the same day.</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#333333" stroke-width="2">
+    <path d="M480 166 V200" marker-end="url(#arrow)"/>
+    <path d="M350 228 H180 V300" marker-end="url(#arrow)"/>
+    <path d="M480 256 V310" marker-end="url(#arrow)"/>
+    <path d="M610 338 H680" marker-end="url(#arrow)"/>
+    <path d="M480 366 V430" marker-end="url(#arrow)"/>
+    <path d="M180 370 V458 H350" marker-end="url(#arrow)"/>
+    <path d="M480 486 V515 M180 515 H780"/>
+    <path d="M180 515 V540" marker-end="url(#arrow)"/>
+    <path d="M480 515 V540" marker-end="url(#arrow)"/>
+    <path d="M780 515 V540" marker-end="url(#arrow)"/>
+    <path d="M180 630 V665 H780 M480 630 V665 M780 630 V665"/>
+    <path d="M480 665 V690" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Branch labels -->
+  <g font-size="14" font-weight="700" fill="#333333">
+    <text x="262" y="221">Yes</text>
+    <text x="492" y="290">No</text>
+    <text x="632" y="330">Yes</text>
+    <text x="492" y="400">No</text>
+  </g>
+
+  <!-- Start -->
+  <rect x="350" y="110" width="260" height="56" rx="28" fill="#f1f1f1" stroke="none"/>
+  <text x="480" y="143" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Customer asks for a refund</text>
+
+  <!-- Decision: damaged -->
+  <rect x="350" y="200" width="260" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="233" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Is the item damaged?</text>
+
+  <!-- Step: photo -->
+  <rect x="50" y="300" width="260" height="70" rx="8" fill="#f1f1f1" stroke="none"/>
+  <text x="180" y="331" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Ask for a photo first</text>
+  <text x="180" y="353" text-anchor="middle" font-size="15" fill="#333333">The order date does not matter</text>
+
+  <!-- Decision: 30 days -->
+  <rect x="350" y="310" width="260" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="343" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Order older than 30 days?</text>
+
+  <!-- Outcome: no refund -->
+  <rect x="680" y="310" width="230" height="56" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <text x="795" y="332" text-anchor="middle" font-size="15" font-weight="700" fill="#c2410c">No refund</text>
+  <text x="795" y="352" text-anchor="middle" font-size="15" fill="#c2410c">Offer a voucher</text>
+
+  <!-- Decision: amount -->
+  <rect x="350" y="430" width="260" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="463" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">What is the refund amount?</text>
+
+  <!-- Approval steps -->
+  <rect x="60" y="540" width="240" height="90" rx="8" fill="#f1f1f1" stroke="none"/>
+  <text x="180" y="580" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Under &#8364;50</text>
+  <text x="180" y="602" text-anchor="middle" font-size="15" fill="#333333">Support approves now</text>
+
+  <rect x="360" y="540" width="240" height="90" rx="8" fill="#f1f1f1" stroke="none"/>
+  <text x="480" y="580" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">&#8364;50 to &#8364;500</text>
+  <text x="480" y="602" text-anchor="middle" font-size="15" fill="#333333">Team lead approves</text>
+
+  <rect x="660" y="540" width="240" height="90" rx="8" fill="#f1f1f1" stroke="none"/>
+  <text x="780" y="572" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Over &#8364;500</text>
+  <text x="780" y="594" text-anchor="middle" font-size="15" fill="#333333">Finance approves</text>
+  <text x="780" y="616" text-anchor="middle" font-size="15" fill="#333333">Takes 3 days</text>
+
+  <!-- Payout -->
+  <rect x="260" y="690" width="440" height="64" rx="8" fill="#1a1a1a" stroke="none"/>
+  <text x="480" y="717" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Money back in 5 working days</text>
+  <text x="480" y="739" text-anchor="middle" font-size="15" fill="#ffffff">Gift card: the same day</text>
+</svg>

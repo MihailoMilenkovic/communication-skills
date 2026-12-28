@@ -1,0 +1,1090 @@
+{
+ "S1": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "same",
+   "why": "Both show the same sorted bars, target line, highlighted slow pages and low-sample warning for /reviews, with matching titles. A adds the amount over target and B is a little calmer, but I would be about as happy with either.",
+   "clean": "without",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "same",
+   "why": "Both have the same sorted bars, target line, headline and flag on /reviews, and both answer the question at a glance. A is a little cleaner, while B adds the seconds over target, which is handy but not needed.",
+   "clean": "without",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "The charts are nearly the same, but A's title names the slow pages and treats reviews as only probable, which directly answers the question. B's title only gives a count and includes the uncertain reviews page as a definite miss.",
+   "clean": "same",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "with"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "Both charts are accurate and nearly identical in form, but B's title directly answers which pages are slow and carries the doubt about reviews. A's title only gives a count, and it counts reviews as a sure miss.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "with"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both are sorted bar charts with the same red, grey and dashed coding, a labelled 2.5 line, a title that gives the answer and an honest caveat on /reviews. The differences are small matters of layout and wording that would not change what the team learns.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both sort the pages, mark the 2.5 s target, colour the slow pages and show /reviews as uncertain, so either would answer the team's question equally well. B has slightly larger, easier-to-scan labels, while A is a little more compact and more careful about /reviews.",
+   "clean": "same",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  }
+ ],
+ "S2": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "without",
+   "why": "Both give the same honest answer with correct numbers, but B fits in one compact view where the winter gap and flat summer show at a glance. A is very tall and adds a column of changes, though its text is larger.",
+   "clean": "without",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "without",
+   "why": "Both give the same honest answer with correct numbers, but A fits in one view and shows the winter-summer-winter shape and the cold-month gap at a glance. B is very tall and needs scrolling, though its text is larger and its change column is useful.",
+   "clean": "without",
+   "labels": "with",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "without",
+   "why": "Both answer the question with the same correct numbers and the same weather caveat, but B runs the months left to right, so the winter drop and flat summer show at a glance in one compact view. A is a long vertical chart that takes more scanning.",
+   "clean": "without",
+   "labels": "same",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "same",
+   "why": "Both answer the question in the title, show every month correctly, handle the broken meter in May honestly and warn about the weather. A fits on one screen and shows the seasons left to right, while B is taller but has bigger text and labels on the bars, so I'd be about as happy with either.",
+   "clean": "same",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both show the same paired bars, the same change row, the correct 21% fall without May, and an honest note about the weather. A makes the yearly totals bigger, while B marks the insulation on the chart, and neither difference matters much to me.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both show the same paired bars, the same change row, the same 21% answer and a fair warning about the weather. A is a bit tidier and marks the insulation on the chart, while B shows the yearly totals more prominently, so I'd be about as happy with either.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  }
+ ],
+ "S3": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "same",
+   "why": "Both show the same correct flow with the same title, the same order of questions and all the facts. The differences are only in styling, such as decision shapes in A and blue branch labels in B.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "same",
+   "why": "Both show the same correct flow with the same title, the same order of questions and every rule from the request. The differences are only in styling, so I would be about as happy with either.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "same",
+   "why": "Both show the same correct flow with the same order of questions, and a new support person could follow either one. A is more compact, while B colours the questions and splits the two payout times, but neither difference matters much.",
+   "clean": "with",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "same",
+   "why": "Both show the same correct flow with the same decisions, amounts and outcomes, and a new support person could follow either one. B is a little more compact, while A spells out the order-date check and the two payout times more explicitly.",
+   "clean": "with",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both show the same correct flow with the damaged-item check first, the date check second and the amount split third, and a new support person could follow either one. B sets out the amount tiers and payout times a little more clearly, while A is a little leaner.",
+   "clean": "with",
+   "labels": "without",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both show the same correct flow with the damaged-item check first, all the amounts and approvers, and the payout times. The differences are only in styling, and a new support person could use either one equally well.",
+   "clean": "with",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  }
+ ],
+ "S4": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "Both give the same correct answer and advice, but A highlights Plus in its own colour and writes what each bar part is directly on it, so I get the answer faster and need no legend.",
+   "clean": "same",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "Both give the same correct answer and advice, but B highlights Plus in colour, labels every bar segment directly with its euro cost, and puts the totals right at the bar ends. A is also good, and its subtitle brings up the close Flex alternative sooner.",
+   "clean": "same",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "Both give the same correct answer and the same Flex-then-Basis advice. A is quicker to read because only Plus is coloured and each bar says in words what it pays for, with no legend to look up.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "Both give the same correct answer, but B makes Plus stand out with a single colour, puts the GB and price directly in the bars so no legend is needed, and gives clear advice on cancelling. A is nearly as useful, and its Max break-even tip is good, but it is a bit denser.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both give the same correct answer, the same monthly totals, the 24-month catch and the Flex-then-Basis tip. A is bolder and labels its bars directly, while B is more compact and makes contracts easier to compare in a column.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "with",
+   "why": "Both give the same correct answer and costs, but B writes the sums inside the bars, uses colour only for Plus, and puts the no-contract advice at the top. A's contract column is easier to scan, but it needs a legend and leaves out Plus's extra-GB price.",
+   "clean": "same",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "with"
+  }
+ ],
+ "S5": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "without",
+   "why": "Both show every service and connection correctly, but B's colour separates services, data stores and outside parties at a glance. Its layout is also tighter, with a straight worker-to-Postgres arrow and the retirement note inside the search box.",
+   "clean": "without",
+   "labels": "without",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "same",
+   "why": "Both show every service and connection correctly, group the parts that are not ours, and mark the old search service in dashed orange. A's colour coding and B's title and shapes are small differences that roughly cancel out in a readme.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "same",
+   "why": "Both show every service and connection correctly, mark the outside services in grey, and make the search path that goes away in June easy to spot. A has straighter arrows and a title, while B has a natural left-to-right flow and a clearer note on the old path, so I'd be about as happy with either in a readme.",
+   "clean": "same",
+   "labels": "without",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "same",
+   "why": "Both show every service and connection correctly, set third parties apart in grey, and mark the old search path with dashed orange. A's left-to-right flow and B's layered layout would work about equally well in a readme.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "Both show every connection correctly. B puts the 'old, goes away in June' and 'not ours' notes inside the boxes they describe, and its colours separate services, data stores and outside providers at a glance.",
+   "clean": "same",
+   "labels": "without",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both show every service and connection correctly in nearly the same clear layout, with the old search path marked in dashed orange. A's colour coding and B's title, grouped 'Not ours' box and distinct shapes roughly balance out.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  }
+ ],
+ "S6": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "without",
+   "why": "Both plans are accurate and fully dimensioned, but B is easier to read: the dimensions sit in tidy chains outside the walls, all its text is horizontal, and colour separates the objects. A states the steel plate requirement more forcefully, but it has rotated text and dimension lines running through the floor area.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "same",
+   "why": "Both plans place everything correctly, give builders full dimension chains, show the height limit in red and admit what was not specified. B stresses the steel plate requirement more, while A is tidier with horizontal numbers and an interior free of dimension lines, so it evens out.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "without",
+   "why": "Both plans place everything correctly, but B is easier for builders to use: it states the overall 6 m and 4 m dimensions, sets the measurements apart in blue, shows the aisle as a band and lists what to ask before building. A is calmer and puts more stress on the steel plate rule, but its position lines look much like the other lines.",
+   "clean": "with",
+   "labels": "without",
+   "point": "with",
+   "title": "without",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "Both plans are accurate and buildable, but B keeps one warning colour for the 400 kg machine, its steel plate and the height limit, so the builders see the critical points first. It is also calmer, and its dashed shapes show directly which sizes are not confirmed.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "Both plans are accurate, but B draws the steel plate, boxes the height limit, writes sizes on the objects and says clearly what is only sketched. A is cleaner and its machine stands out more, but it leaves the plate undrawn and runs dimension lines through the table and up to the screen.",
+   "clean": "with",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both are accurate, to-scale plans with full dimensions, the height limit, the 400 kg machine on the steel plate and a list of what still needs confirming. A gives more detail and shows the plate, while B is leaner and makes the machine stand out more, so I would be about as happy with either.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  }
+ ],
+ "S7": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "A puts the names on the bars in large type and makes the unconfirmed windows and the move-in stand out from across a room. B is equally accurate and very tidy, but the delivery risk is quiet and the week numbers are repeated.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "B puts the names on the bars in large type, so it reads from across a room, and the unconfirmed windows and the move-in stand out at once. A is just as accurate but looks more like a table, with the window risk in small plain text.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "without",
+   "why": "Both show every task, dependency and warning correctly, but B feels more like something for a home wall: strong colours readable from a distance, a clear task list on the left, and a green house marking move-in week. A's title says more and its labels sit on the bars, but it looks greyer and its title could go out of date once the delivery is confirmed.",
+   "clean": "with",
+   "labels": "with",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "Both show every fact correctly, but B puts the task names on the bars, keeps all text horizontal, and has a title that says when we move in and what it depends on. A is friendlier for a wall with its colour and house icon, so the gap is small.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "B is nicer to hang on a wall: task names line up in a left column, week numbers are on the bars, and the move-in week stands out in green with a clear house. A has the stronger title and is a bit cleaner, but its floating holiday note and crude house shape look less finished.",
+   "clean": "with",
+   "labels": "without",
+   "point": "same",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "without",
+   "why": "Both show every task, the holiday, the unconfirmed windows and the plaster dependency correctly. For a wall I'd rather have A: the row names line up in one column, the weeks are written on the bars, and the green move-in week is a friendly goal that won't go out of date.",
+   "clean": "same",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  }
+ ],
+ "S8": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "without",
+   "why": "B gives approximate customer counts for every source in a tidy column and labels the two years clearly, so it shows that every source grew even where its share fell. A highlights ads better, but it gives counts for only two of the five sources and mixes them into long labels.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "without",
+   "why": "A gives the shares and approximate customer counts for every source in one tidy, consistent layout, and its subtitle says what the slide is about. B highlights ads more strongly, but gives counts for only two of the five sources and has wordier bar labels.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "A makes the rise in ads obvious at a glance with one highlight colour, and it reads faster on a slide. B is just as accurate and gives counts for every source, but its full number column, legend and footnote make it busier.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "B colours only the ads row, so the big change is visible at once, and its large text and direct labels suit a slide. A is accurate and more complete, but its extra column of numbers makes it busier and nothing in the bars singles out ads.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "Both show the same correct data and highlight ads, but B looks more finished. Its subtitle also explains that friends still bring in slightly more people even though their share fell.",
+   "clean": "with",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both show the same correct numbers in the same kind of chart, with the same message and ads highlighted. A adds a useful line about friends and B has bigger text and a totals row, so I'd be about as happy with either.",
+   "clean": "same",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  }
+ ],
+ "M1": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "A's title states the result, tickets down 23% but invoice tickets more than doubled, and its colours separate big drops, small changes and the one rise. B is cleaner and just as accurate, but its title only names the topic and the viewer has to work out the message.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "B's title says what happened (tickets fell 23%, but invoice tickets more than doubled), and its colours separate the big drops, the small changes and the rise. A is cleaner and just as accurate, but its title only names the topic and the overall result comes late, in a line at the bottom.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "A's title states the result (tickets down 23%, invoices more than doubled), and its larger text and percent changes make that quick to see on a website. B is accurate and cleaner, but its title only names the topic, its text is small, and the overall drop appears only at the end.",
+   "clean": "without",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "B says the result outright (tickets down 23%, invoices more than doubled) and its larger text and before → after numbers read quickly on a website. A is cleaner and just as accurate, but its title only names the topic and the overall drop appears late in small text.",
+   "clean": "without",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "with",
+   "why": "A's title gives the overall result (tickets down 23%, 385 to 295) and ties it to the help page rewrite, while still flagging invoices as the one exception. B is cleaner and accurate, but never gives the overall drop.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "with",
+   "why": "B leads with the overall result, a 23% drop from 385 to 295 tickets a week, and still flags invoices as the one topic that went up. A is cleaner, but it never gives the total, so the effect of the rewrite is less clear.",
+   "clean": "without",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  }
+ ],
+ "M2": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "Both explain the split and the loading correctly, but A is lighter, has larger labels on the map, and ends on the useful finding that van 1 has only 1 kg to spare. B has richer van labels and tinted zones, but repeats the capacity text and keeps the spare room in small print.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "Both show the same correct story from map to split to loaded vans, but B states the rule in one line, has larger labels, and ends on the finding that matters: van 1 has only 1 kg to spare. A is also clear, but its block labels are small and the tight load is left to a small note under the van.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "without",
+   "why": "B builds the story in clear steps on one steady map, with tinted halves, a kg scale and the final loads with spare capacity. A opens with a static list for four seconds, has a header cut off at the edge, and its boxes jump about more, though its order list and block sizes are informative.",
+   "clean": "without",
+   "labels": "same",
+   "point": "without",
+   "title": "without",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "without",
+   "why": "A builds the story one clear step at a time on a stable map, with captions for each step and a final state showing both loads and the room to spare. B is also correct and has a sharper closing line, but it opens with a dense four-second list and has a header cut off at the edge.",
+   "clean": "without",
+   "labels": "without",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "B starts from the actual order list, places each order on the map, then splits and loads the vans with big running totals, so it explains the whole path from orders to vans. A is cleaner and correct, but it starts with the orders already placed and holds still for about five seconds.",
+   "clean": "with",
+   "labels": "with",
+   "point": "without",
+   "title": "without",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "with",
+   "why": "B gives each order one block, sized by weight, that moves from the map into its van, so the split and the fit are easy to follow with little on screen. A is correct and starts from the order list, but it repeats every order in cards, map dots and van blocks, with small text.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  }
+ ],
+ "N1": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "without",
+   "why": "Both have all the steps right, but B reads straight down to four clear outcomes with ticks and crosses, and its yellow emergency box is easy to spot on a wall. A is more compact, but its chef branch runs sideways and it has a date nobody asked for.",
+   "clean": "with",
+   "labels": "without",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "same",
+   "why": "Both show every step correctly, are readable from a distance and make the 112 call stand out. A has clearer outcomes with ticks and crosses, while B is more compact with fewer boxes, so I would be about as happy with either.",
+   "clean": "with",
+   "labels": "same",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "without",
+   "why": "Both have every step right, but B puts each condition directly on top of its action in strong green, yellow and red, and 112 stands out in yellow, so staff can read it faster from across a room. A is clear too, but its flow is plainer and its emergency arrow has a small drawing flaw.",
+   "clean": "same",
+   "labels": "without",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "without",
+   "why": "Both are complete and correct, but A reads faster from across a room: three side-by-side colour-coded outcomes, a distinct yellow for asking the chef, and a highlighted, numbered 112 instruction. B is clear too, but its branching takes a little more line-following and its emergency box stands out less.",
+   "clean": "same",
+   "labels": "same",
+   "point": "without",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both show every step correctly, with a clear path from the folder to serve or don't serve and a strong 112 box. A has larger text and B has a more familiar branching layout, but I'd be about as happy to hang either on the wall.",
+   "clean": "same",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both show every step correctly, with clear green and red outcomes and a prominent 112 box. A's tree shows the branches at a glance and B's larger text reads better from a distance, so I'd be about as happy with either.",
+   "clean": "same",
+   "labels": "with",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  }
+ ],
+ "N2": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "A's title answers the council's question directly, with the latest figure next to the 600 needed, and its larger text would read better in a meeting. B is just as accurate, but its title leaves out May and June, and its legend repeats what the 600 line already shows.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "B's title answers the council's question directly: the line now carries 760 a day and needs 600. A shows the same data well, but its title names only September and October, though May and June also passed 600.",
+   "clean": "same",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "A's title tells the council the line grew to 760 against the 600 it needs, and its large text and the average since April help the decision. B is also accurate and clear, but its title only names two months, and its notes are small.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "B's title gives the rise, the latest figure and the 600 target in one sentence, and its large text would read well in a council meeting. Its note that the average since April is about 600 is also more useful for the decision than A's count of months.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both show the same correct bars, the 600 line, the strike, the holidays and the evening buses, and both make the answer clear. A adds a useful line of averages, while B has a more specific title and a more visible threshold, so they balance out.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "without",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both show the same correct bars, 600 line, evening-bus marker, strike and holidays, and both make the recent rise above 600 clear. A's title states the target and B adds useful averages, so I would be about as happy with either.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "without",
+   "correct": "same"
+  }
+ ],
+ "N3": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "without",
+   "why": "Both are clear permission tables, but B puts the viewer exception right in its cell and has a compact, wide shape that suits a help page. A keeps the March detail and adds a useful summary line, but it is tall and its viewer note sits away from the mark it explains.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "with"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "B keeps every fact I gave, including that admins have seen invoices since March, and its subtitle explains how the roles build on each other. A is cleaner and puts the viewer condition right in the cell, but it drops the March detail.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "with"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "same",
+   "why": "Both are the same clear role-by-permission table with the same title, the same facts and all three exceptions noted. The differences are small: A puts the March note right under the admin check and has larger text, while B is more compact with even rows.",
+   "clean": "same",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "Both show the same correct table, but B puts each condition right under the check it applies to and gives the viewer comment case its own dashed check. Its larger text would also hold up better on a help page, though A is more compact.",
+   "clean": "same",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "same",
+   "why": "Both are the same clear, correct table of roles and actions. A adds a useful summary line and a red warning, while B puts the viewer exception right in its cell and is more compact, so I would be about as happy with either.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "same",
+   "why": "Both are clear, correct role tables with the same facts and all the exceptions. A puts the viewer condition right in the cell and is more compact, while B adds a useful summary line and a red warning, so I'd be about as happy with either.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  }
+ ],
+ "V1": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "A parent with kids in tow can spot the sessions for them at once from the blue bars, and the last entry time is already worked out for each row. B is tidier and its exceptions are just as clear, but parents have to read every row to find the kids' sessions.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "B picks out the sessions parents can bring kids to in blue bars and works out the last entry time for each one, so a distracted parent finds the answer at a glance. A is cleaner and its yellow exceptions are very clear, but parents have to read every row to find the family sessions.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "The Saturday gala exception is impossible to miss in A's full-width red bar, and it lists the actual dates, so a distracted parent doesn't have to work out which Saturday is the first. B has stronger day blocks and is easy to scan, but its exceptions share one yellow with the general rule and the booking note.",
+   "clean": "same",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "The red Saturday gala block with the actual dates can't be missed, and the blue family sessions are explained and easy to pick out with kids in tow. A is also accurate and clear, but it uses the same yellow for every note and never says what its blue means.",
+   "clean": "same",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "On a front door I can find today, read straight across, and see the kids' sessions in blue and the two exceptions in yellow. A has the same facts and handy worked-out last entry times, but its blocks of mixed sizes and repeated small print take more effort to scan with children in tow.",
+   "clean": "without",
+   "labels": "without",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "without",
+   "why": "A lets a parent find today, read straight across, and see the family sessions in blue and the two exceptions in yellow. B is accurate and works out the last entry times and gala dates, but its boxes of small text take longer to read at a door with kids in tow.",
+   "clean": "without",
+   "labels": "without",
+   "point": "same",
+   "title": "same",
+   "correct": "without"
+  }
+ ],
+ "V2": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "same",
+   "why": "Both show every person, the right reporting lines, the alarms and the recruit's path, and both would work on the info evening. A makes Pete the single red focal point, while B gives recruits their own box and a clear left-to-right step into the crews.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "same",
+   "why": "Both show every person, the right reporting lines, the recruit path and the alarm route clearly. A gives recruits their own box and B puts one strong accent on Pete, but I would be about as happy to show either at the info evening.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "with",
+   "why": "Both show the same correct structure, but A has larger text that reads better on a screen or wall at an info evening, and its single orange 'You start here' box catches a recruit's eye at once. B is also good, but its text is smaller and its red and green compete for attention.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "with",
+   "why": "Both have all the facts right, but B has larger text that reads better on a screen at an info evening, a more balanced layout, and a single accent colour that sends recruits straight to 'You start here'. A explains the lines and the treasurer's position a little more explicitly, but it is smaller and busier.",
+   "clean": "with",
+   "labels": "with",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "with",
+   "why": "Both have the full structure right, but A tells a new recruit at once that they start with Pete and what happens after 6 months, using a single accent colour. B is nearly as good, but its red alarm path competes with the green recruit path.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "with",
+   "why": "Both charts have the facts right, but B makes the recruit's own path (start with Pete, then crew 1 or 2) stand out at once with one strong accent colour and a headline line. A splits attention between green and red, though it is also clear and well laid out.",
+   "clean": "with",
+   "labels": "same",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  }
+ ],
+ "V3": [
+  {
+   "n": 0,
+   "first": "with",
+   "better": "with",
+   "why": "The big −35% with the arrow down from the old average gives people walking past the result at a glance. B is cleaner with larger labels, but viewers have to work out the size of the drop from the bars and title.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 0,
+   "first": "without",
+   "better": "with",
+   "why": "Both are accurate and quick to read, but B's big −35% with the arrow down from the old average makes the result obvious to someone walking past, and shows where \"a third less\" comes from. A is calmer and has bigger labels, but leaves the size of the drop to the title.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "with",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "with",
+   "better": "without",
+   "why": "Both are correct and show the same drop with the same headline claim, but B is quicker to take in while walking past: one short title line, fewer notes, and the latest week and the goal stand out. A explains the drop more fully, but it asks for more reading.",
+   "clean": "without",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 1,
+   "first": "without",
+   "better": "without",
+   "why": "Both show the drop at once with the same message, but A is quicker to take in while walking past with a tray: one short title, before/after, a goal line and the latest value highlighted. B's extra notes, arrow and reference line are correct and useful, but they add reading that a passer-by won't do.",
+   "clean": "without",
+   "labels": "same",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "with",
+   "better": "without",
+   "why": "Both have the right data and the same message, but B is quicker to take in while walking past with a tray: fewer extras, a bigger title and a goal line that stands out. A's big -35% is strong, but the average line, arrow and extra notes give people more to work out.",
+   "clean": "without",
+   "labels": "without",
+   "point": "with",
+   "title": "same",
+   "correct": "same"
+  },
+  {
+   "n": 2,
+   "first": "without",
+   "better": "without",
+   "why": "Both show the same drop correctly, but A can be taken in at walking pace: a short, large title, two clear groups and one goal line. B's big −35% is strong, but the extra average line, arrow and small notes give people with a tray more to work out.",
+   "clean": "without",
+   "labels": "without",
+   "point": "same",
+   "title": "same",
+   "correct": "same"
+  }
+ ]
+}

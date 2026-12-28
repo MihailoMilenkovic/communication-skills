@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="880" viewBox="0 0 1240 880" font-family='"Noto Sans", sans-serif'>
+  <rect x="0" y="0" width="1240" height="880" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="60" y="70" font-size="36" font-weight="700" fill="#1a1a1a">Phone plans for 8 GB a month</text>
+  <text x="60" y="104" font-size="18" fill="#5f6368">Monthly cost at 8 GB, with extra GB charged where a plan includes less</text>
+
+  <!-- Column headers -->
+  <text x="60" y="160" font-size="14" font-weight="700" fill="#5f6368">PLAN</text>
+  <text x="430" y="160" font-size="14" font-weight="700" fill="#5f6368">MONTHLY COST AT 8 GB</text>
+  <text x="1180" y="160" font-size="14" font-weight="700" fill="#5f6368" text-anchor="end">12-MONTH TOTAL</text>
+  <line x1="60" y1="176" x2="1180" y2="176" stroke="#d8dce3" stroke-width="1.5"/>
+
+  <!-- Row separators -->
+  <line x1="60" y1="310" x2="1180" y2="310" stroke="#eceff3" stroke-width="1"/>
+  <line x1="60" y1="430" x2="1180" y2="430" stroke="#eceff3" stroke-width="1"/>
+  <line x1="60" y1="550" x2="1180" y2="550" stroke="#eceff3" stroke-width="1"/>
+
+  <!-- Row 1: Basis -->
+  <text x="60" y="226" font-size="22" font-weight="700" fill="#1a1a1a">Basis</text>
+  <text x="60" y="246" font-size="16" fill="#5f6368">5 GB included &#183; extra GB &#8364;3</text>
+  <text x="60" y="266" font-size="16" fill="#5f6368">Cancel every month</text>
+  <text x="60" y="286" font-size="16" fill="#5f6368">&#8364;9.99 base price</text>
+  <rect x="430" y="210" width="417.8" height="40" rx="6" fill="#4a7bd0"/>
+  <text x="860" y="237" font-size="20" font-weight="700" fill="#1a1a1a">&#8364;18.99</text>
+  <text x="1180" y="237" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="end">&#8364;227.88</text>
+
+  <!-- Row 2: Plus (best value) -->
+  <text x="60" y="346" font-size="22" font-weight="700" fill="#1a1a1a">Plus</text>
+  <text x="60" y="366" font-size="16" fill="#5f6368">10 GB included &#183; extra GB &#8364;2</text>
+  <text x="60" y="386" font-size="16" fill="#5f6368">24-month contract</text>
+  <text x="60" y="406" font-size="16" fill="#5f6368">&#8364;14.99 base price</text>
+  <rect x="430" y="330" width="329.8" height="40" rx="6" fill="#2e9e6a"/>
+  <text x="772" y="357" font-size="20" font-weight="700" fill="#1a1a1a">&#8364;14.99</text>
+  <text x="1180" y="357" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="end">&#8364;179.88</text>
+
+  <!-- Row 3: Max -->
+  <text x="60" y="466" font-size="22" font-weight="700" fill="#1a1a1a">Max</text>
+  <text x="60" y="486" font-size="16" fill="#5f6368">Unlimited data</text>
+  <text x="60" y="506" font-size="16" fill="#5f6368">12-month contract</text>
+  <text x="60" y="526" font-size="16" fill="#5f6368">&#8364;24.99 base price</text>
+  <rect x="430" y="450" width="549.8" height="40" rx="6" fill="#d0743a"/>
+  <text x="992" y="477" font-size="20" font-weight="700" fill="#1a1a1a">&#8364;24.99</text>
+  <text x="1180" y="477" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="end">&#8364;299.88</text>
+
+  <!-- Row 4: Flex (promotional price) -->
+  <text x="60" y="586" font-size="22" font-weight="700" fill="#1a1a1a">Flex</text>
+  <text x="60" y="606" font-size="16" fill="#5f6368">3 GB included &#183; extra GB &#8364;1.50</text>
+  <text x="60" y="626" font-size="16" fill="#5f6368">Cancel every month</text>
+  <text x="60" y="646" font-size="16" fill="#5f6368">&#8364;7.99 for 6 months, then &#8364;12.99</text>
+  <rect x="430" y="570" width="340.8" height="40" rx="6" fill="#8a6fd0"/>
+  <rect x="770.8" y="570" width="110" height="40" rx="6" fill="#8a6fd0" fill-opacity="0.35"/>
+  <text x="893" y="597" font-size="20" font-weight="700" fill="#1a1a1a">&#8364;15.49 &#8594; &#8364;20.49</text>
+  <text x="1180" y="597" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="end">&#8364;215.88</text>
+
+  <!-- Takeaway -->
+  <rect x="60" y="700" width="1120" height="120" rx="12" fill="#f3f6fb"/>
+  <text x="90" y="732" font-size="20" font-weight="700" fill="#1a1a1a">Cheapest for 8 GB: Plus at &#8364;14.99 a month, but it locks you in for 24 months.</text>
+  <text x="90" y="762" font-size="18" fill="#1a1a1a">No lock-in: Flex costs least in the first year, but rises to &#8364;20.49 after 6 months. Basis stays at &#8364;18.99.</text>
+  <text x="90" y="792" font-size="18" fill="#5f6368">Max costs the most per month, but you never pay extra for data.</text>
+
+  <!-- Footnote -->
+  <text x="60" y="858" font-size="15" fill="#5f6368">12-month totals are monthly cost &#215; 12. Flex uses &#8364;15.49 for months 1&#8211;6 and &#8364;20.49 for months 7&#8211;12. Prices as given, before taxes or fees.</text>
+</svg>

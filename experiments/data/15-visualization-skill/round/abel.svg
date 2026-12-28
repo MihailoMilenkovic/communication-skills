@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="720" viewBox="0 0 860 720" font-family="'Noto Sans', sans-serif">
+  <rect width="860" height="720" fill="#ffffff"/>
+
+  <text x="40" y="50" font-size="26" font-weight="700" fill="#1a1a1a">Four of ten pages miss the 2.5 s target</text>
+  <text x="40" y="80" font-size="16" fill="#555555">Median page load time, week of 10 to 16 Nov. Orange bars are over the target.</text>
+
+  <!-- target line -->
+  <line x1="392.5" y1="160" x2="392.5" y2="590" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <text x="392.5" y="152" font-size="14" font-weight="600" fill="#1a1a1a" text-anchor="middle">Target 2.5 s</text>
+
+  <!-- row 1: /search 6.4 -->
+  <text x="165" y="188" font-size="16" fill="#1a1a1a" text-anchor="end">/search</text>
+  <rect x="180" y="170" width="544" height="26" fill="#D55E00"/>
+  <text x="732" y="188" font-size="15" font-weight="600" fill="#1a1a1a">6.4 s</text>
+
+  <!-- row 2: /reviews 5.2 -->
+  <text x="165" y="230" font-size="16" fill="#1a1a1a" text-anchor="end">/reviews</text>
+  <rect x="180" y="212" width="442" height="26" fill="#D55E00"/>
+  <text x="630" y="230" font-size="15" font-weight="600" fill="#1a1a1a">5.2 s <tspan font-weight="400" fill="#555555">(only 12 loads measured)</tspan></text>
+
+  <!-- row 3: /checkout 4.9 -->
+  <text x="165" y="272" font-size="16" fill="#1a1a1a" text-anchor="end">/checkout</text>
+  <rect x="180" y="254" width="416.5" height="26" fill="#D55E00"/>
+  <text x="604.5" y="272" font-size="15" font-weight="600" fill="#1a1a1a">4.9 s</text>
+
+  <!-- row 4: /orders 3.8 -->
+  <text x="165" y="314" font-size="16" fill="#1a1a1a" text-anchor="end">/orders</text>
+  <rect x="180" y="296" width="323" height="26" fill="#D55E00"/>
+  <text x="511" y="314" font-size="15" font-weight="600" fill="#1a1a1a">3.8 s</text>
+
+  <!-- row 5: /account 2.3 -->
+  <text x="165" y="356" font-size="16" fill="#1a1a1a" text-anchor="end">/account</text>
+  <rect x="180" y="338" width="195.5" height="26" fill="#B0B5BA"/>
+  <rect x="380" y="341" width="38" height="20" fill="#ffffff"/>
+  <text x="383.5" y="356" font-size="15" font-weight="600" fill="#1a1a1a">2.3 s</text>
+
+  <!-- row 6: /basket 2.1 -->
+  <text x="165" y="398" font-size="16" fill="#1a1a1a" text-anchor="end">/basket</text>
+  <rect x="180" y="380" width="178.5" height="26" fill="#B0B5BA"/>
+  <rect x="364" y="383" width="38" height="20" fill="#ffffff"/>
+  <text x="366.5" y="398" font-size="15" font-weight="600" fill="#1a1a1a">2.1 s</text>
+
+  <!-- row 7: /product 1.7 -->
+  <text x="165" y="440" font-size="16" fill="#1a1a1a" text-anchor="end">/product</text>
+  <rect x="180" y="422" width="144.5" height="26" fill="#B0B5BA"/>
+  <text x="332.5" y="440" font-size="15" font-weight="600" fill="#1a1a1a">1.7 s</text>
+
+  <!-- row 8: /login 1.1 -->
+  <text x="165" y="482" font-size="16" fill="#1a1a1a" text-anchor="end">/login</text>
+  <rect x="180" y="464" width="93.5" height="26" fill="#B0B5BA"/>
+  <text x="281.5" y="482" font-size="15" font-weight="600" fill="#1a1a1a">1.1 s</text>
+
+  <!-- row 9: /help 0.9 -->
+  <text x="165" y="524" font-size="16" fill="#1a1a1a" text-anchor="end">/help</text>
+  <rect x="180" y="506" width="76.5" height="26" fill="#B0B5BA"/>
+  <text x="264.5" y="524" font-size="15" font-weight="600" fill="#1a1a1a">0.9 s</text>
+
+  <!-- row 10: /home 0.8 -->
+  <text x="165" y="566" font-size="16" fill="#1a1a1a" text-anchor="end">/home</text>
+  <rect x="180" y="548" width="68" height="26" fill="#B0B5BA"/>
+  <text x="256" y="566" font-size="15" font-weight="600" fill="#1a1a1a">0.8 s</text>
+
+  <!-- axis -->
+  <line x1="180" y1="590" x2="775" y2="590" stroke="#555555" stroke-width="1"/>
+  <line x1="180" y1="590" x2="180" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="265" y1="590" x2="265" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="350" y1="590" x2="350" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="435" y1="590" x2="435" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="520" y1="590" x2="520" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="605" y1="590" x2="605" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="690" y1="590" x2="690" y2="596" stroke="#555555" stroke-width="1"/>
+  <line x1="775" y1="590" x2="775" y2="596" stroke="#555555" stroke-width="1"/>
+  <g font-size="14" fill="#555555" text-anchor="middle">
+    <text x="180" y="614">0</text>
+    <text x="265" y="614">1</text>
+    <text x="350" y="614">2</text>
+    <text x="435" y="614">3</text>
+    <text x="520" y="614">4</text>
+    <text x="605" y="614">5</text>
+    <text x="690" y="614">6</text>
+    <text x="775" y="614">7</text>
+  </g>
+  <text x="477.5" y="642" font-size="15" fill="#555555" text-anchor="middle">Median load time (seconds)</text>
+
+  <!-- source -->
+  <text x="40" y="684" font-size="13" fill="#555555">Source: median load time per page, 10 to 16 Nov. /reviews is based on only 12 loads;</text>
+  <text x="40" y="702" font-size="13" fill="#555555">the other pages have thousands of loads each.</text>
+</svg>

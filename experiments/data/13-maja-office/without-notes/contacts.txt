@@ -1,0 +1,6 @@
+# Contacts
+- Nina Kos, nina@brightwater.example
+- Tomas Berg, tomas@brightwater.example
+- Priya Nair, priya@brightwater.example
+- Gerd Weiss, g.weiss@lindner.example
+- Lena Roth, lena@brightwater.example

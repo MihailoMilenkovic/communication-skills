@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 840 1188" font-family="&quot;Noto Sans&quot;, sans-serif">
+<title>Marlow Lane Pool opening times from Monday 11 January</title>
+<style>
+text{fill:#14263a;font-size:21px}
+.d{font-size:25px;font-weight:700;fill:#0b4a6f}
+.b{font-weight:700}
+.e{font-weight:700;text-anchor:end}
+.n{font-size:18.5px}
+.x{font-size:18.5px;font-weight:700}
+.g text{fill:#525b64}
+.g .e{font-weight:400}
+.r{fill:#0b4a6f}
+.gr{fill:#eceeef}
+.am{fill:#ffd34d}
+</style>
+<rect width="840" height="1188" fill="#fff"/>
+<rect width="840" height="120" fill="#0b4a6f"/>
+<text x="36" y="60" style="font-size:48px;font-weight:700;fill:#fff">Marlow Lane Pool</text>
+<text x="36" y="99" style="font-size:27px;fill:#fff">Opening times from Monday 11 January</text>
+
+<rect x="36" y="134" width="376" height="72" rx="8" fill="#dceef7"/>
+<text x="54" y="166" style="font-size:25px;font-weight:700">Under 8s: adult needed</text>
+<text x="54" y="193" style="font-size:19px">With them at every session</text>
+<rect x="428" y="134" width="376" height="72" rx="8" fill="#dceef7"/>
+<text x="446" y="166" style="font-size:25px;font-weight:700">Last entry: 30 min before</text>
+<text x="446" y="193" style="font-size:19px">the session ends</text>
+
+<g transform="translate(0,220)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Monday</text>
+<text class="e" x="250" y="29">6:30</text><text class="b" x="256" y="29">– 9:00</text><text class="b" x="350" y="29">Lane swim</text><text class="n" x="530" y="29">All 6 lanes</text>
+<text class="e" x="250" y="59">12:00</text><text class="b" x="256" y="59">– 13:30</text><text class="b" x="350" y="59">Lane swim</text>
+<g class="g"><rect class="gr" x="188" y="67" width="616" height="28" rx="4"/><text class="e" x="250" y="89">13:30</text><text x="256" y="89">– 15:30</text><text x="350" y="89">School lessons</text><text class="n" x="530" y="89">Closed to public</text>
+<rect class="gr" x="188" y="97" width="616" height="28" rx="4"/><text class="e" x="250" y="119">17:00</text><text x="256" y="119">– 19:00</text><text x="350" y="119">Swim club</text><text class="n" x="530" y="119">Members only</text></g>
+</g>
+
+<g transform="translate(0,353)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Tuesday</text>
+<text class="e" x="250" y="29">6:30</text><text class="b" x="256" y="29">– 9:00</text><text class="b" x="350" y="29">Lane swim</text><text class="n" x="530" y="29">All 6 lanes</text>
+<text class="e" x="250" y="59">9:30</text><text class="b" x="256" y="59">– 10:30</text><text class="b" x="350" y="59">Toddler splash</text><text class="n" x="530" y="59">Under 4s, in the small pool</text><text class="n" x="530" y="81">Adult must be in the water</text>
+<text class="e" x="250" y="111">12:00</text><text class="b" x="256" y="111">– 13:30</text><text class="b" x="350" y="111">Lane swim</text>
+<g class="g"><rect class="gr" x="188" y="119" width="616" height="28" rx="4"/><text class="e" x="250" y="141">13:30</text><text x="256" y="141">– 15:30</text><text x="350" y="141">School lessons</text><text class="n" x="530" y="141">Closed to public</text></g>
+<text class="e" x="250" y="171">16:00</text><text class="b" x="256" y="171">– 19:00</text><text class="b" x="350" y="171">Open swim</text>
+</g>
+
+<g transform="translate(0,538)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Wednesday</text>
+<text class="e" x="250" y="29">6:30</text><text class="b" x="256" y="29">– 9:00</text><text class="b" x="350" y="29">Lane swim</text><text class="n" x="530" y="29">All 6 lanes</text>
+<rect class="am" x="520" y="37" width="284" height="28" rx="4"/><text class="e" x="250" y="59">12:00</text><text class="b" x="256" y="59">– 13:30</text><text class="b" x="350" y="59">Lane swim</text><text class="x" x="530" y="58">ONLY 3 lanes, school has 3</text>
+<g class="g"><rect class="gr" x="188" y="67" width="616" height="28" rx="4"/><text class="e" x="250" y="89">13:30</text><text x="256" y="89">– 15:30</text><text x="350" y="89">School lessons</text><text class="n" x="530" y="89">Closed to public</text>
+<rect class="gr" x="188" y="97" width="616" height="28" rx="4"/><text class="e" x="250" y="119">17:00</text><text x="256" y="119">– 19:00</text><text x="350" y="119">Swim club</text><text class="n" x="530" y="119">Members only</text></g>
+</g>
+
+<g transform="translate(0,671)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Thursday</text>
+<text class="e" x="250" y="29">6:30</text><text class="b" x="256" y="29">– 9:00</text><text class="b" x="350" y="29">Lane swim</text><text class="n" x="530" y="29">All 6 lanes</text>
+<text class="e" x="250" y="59">9:30</text><text class="b" x="256" y="59">– 10:30</text><text class="b" x="350" y="59">Toddler splash</text><text class="n" x="530" y="59">Under 4s, in the small pool</text><text class="n" x="530" y="81">Adult must be in the water</text>
+<text class="e" x="250" y="111">12:00</text><text class="b" x="256" y="111">– 13:30</text><text class="b" x="350" y="111">Lane swim</text>
+<g class="g"><rect class="gr" x="188" y="119" width="616" height="28" rx="4"/><text class="e" x="250" y="141">13:30</text><text x="256" y="141">– 15:30</text><text x="350" y="141">School lessons</text><text class="n" x="530" y="141">Closed to public</text></g>
+<text class="e" x="250" y="171">16:00</text><text class="b" x="256" y="171">– 19:00</text><text class="b" x="350" y="171">Open swim</text>
+</g>
+
+<g transform="translate(0,856)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Friday</text>
+<text class="e" x="250" y="29">6:30</text><text class="b" x="256" y="29">– 9:00</text><text class="b" x="350" y="29">Lane swim</text><text class="n" x="530" y="29">All 6 lanes</text>
+<text class="e" x="250" y="59">10:00</text><text class="b" x="256" y="59">– 10:45</text><text class="b" x="350" y="59">Aqua fit</text><text class="n" x="530" y="59">Book ahead, max 20 people</text>
+<text class="e" x="250" y="89">12:00</text><text class="b" x="256" y="89">– 13:30</text><text class="b" x="350" y="89">Lane swim</text>
+<g class="g"><rect class="gr" x="188" y="97" width="616" height="28" rx="4"/><text class="e" x="250" y="119">17:00</text><text x="256" y="119">– 19:00</text><text x="350" y="119">Swim club</text><text class="n" x="530" y="119">Members only</text></g>
+</g>
+
+<g transform="translate(0,989)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Saturday</text>
+<text class="e" x="250" y="29">10:00</text><text class="b" x="256" y="29">– 13:00</text><text class="b" x="350" y="29">Family swim</text>
+<rect class="am" x="520" y="36" width="284" height="52" rx="4"/><text class="e" x="250" y="59">14:00</text><text class="b" x="256" y="59">– 17:00</text><text class="b" x="350" y="59">Open swim</text><text class="x" x="530" y="58">NOT on the first Saturday</text><text class="x" x="530" y="80">of the month (gala)</text>
+</g>
+
+<g transform="translate(0,1084)">
+<rect class="r" x="36" width="768" height="2"/><text class="d" x="36" y="30">Sunday</text>
+<text class="e" x="250" y="29">10:00</text><text class="b" x="256" y="29">– 13:00</text><text class="b" x="350" y="29">Family swim</text>
+<text class="e" x="250" y="59">17:00</text><text class="b" x="256" y="59">– 18:30</text><text class="b" x="350" y="59">Women only</text>
+</g>
+</svg>

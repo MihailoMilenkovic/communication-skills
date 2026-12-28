@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="'Noto Sans', sans-serif" role="img" aria-labelledby="a b">
+<title id="a">New bus line: passengers a day, January to October 2026</title>
+<desc id="b">Average passengers a day: Jan 410, Feb 430, Mar 395, Apr 520, May 610, Jun 640, Jul 480, Aug 470, Sep 720, Oct 760. 600 a day are needed to keep the line. Evening buses were added on 1 April. March had a strike with 9 days without buses; July and August were school holidays.</desc>
+<rect width="1280" height="720" fill="#fff"/>
+<g font-size="44" font-weight="700" fill="#222">
+<text x="48" y="66">The new bus line now has enough passengers:</text>
+<text x="48" y="120">760 a day in October, and it needs 600</text>
+</g>
+<text x="48" y="166" font-size="28" fill="#555">Passengers a day, average per month, 2026</text>
+<g fill="#cfd3d8">
+<rect x="48" y="373.3" width="84" height="192.7"/>
+<rect x="148" y="363.9" width="84" height="202.1"/>
+<rect x="248" y="380.3" width="84" height="185.7"/>
+<rect x="348" y="321.6" width="84" height="244.4"/>
+<rect x="648" y="340.4" width="84" height="225.6"/>
+<rect x="748" y="345.1" width="84" height="220.9"/>
+</g>
+<g fill="#0b5cad">
+<rect x="448" y="279.3" width="84" height="286.7"/>
+<rect x="548" y="265.2" width="84" height="300.8"/>
+<rect x="848" y="227.6" width="84" height="338.4"/>
+<rect x="948" y="208.8" width="84" height="357.2"/>
+</g>
+<path d="M340 566V208" stroke="#555" stroke-width="2" stroke-dasharray="3 6"/>
+<text x="352" y="230" font-size="28" fill="#222">Evening buses added 1 April</text>
+<path d="M48 284H1046" stroke="#222" stroke-width="3"/>
+<text x="1058" y="294" font-size="30" font-weight="700" fill="#222">600 needed</text>
+<text x="1058" y="330" font-size="28" fill="#222">to keep the line</text>
+<g font-size="32" font-weight="700" text-anchor="middle" fill="#222">
+<text x="90" y="413">410</text>
+<text x="190" y="404">430</text>
+<text x="290" y="420">395</text>
+<text x="390" y="361">520</text>
+<text x="690" y="380">480</text>
+<text x="790" y="385">470</text>
+<g fill="#fff">
+<text x="490" y="326">610</text>
+<text x="590" y="326">640</text>
+<text x="890" y="326">720</text>
+<text x="990" y="326">760</text>
+</g>
+</g>
+<g font-size="28" text-anchor="middle" fill="#222">
+<text x="90" y="600">Jan</text>
+<text x="190" y="600">Feb</text>
+<text x="290" y="600">Mar</text>
+<text x="390" y="600">Apr</text>
+<text x="490" y="600">May</text>
+<text x="590" y="600">Jun</text>
+<text x="690" y="600">Jul</text>
+<text x="790" y="600">Aug</text>
+<text x="890" y="600">Sep</text>
+<text x="990" y="600">Oct</text>
+</g>
+<g font-size="26" text-anchor="middle" fill="#555">
+<text x="290" y="632">strike: 9 days</text>
+<text x="290" y="662">without buses</text>
+<text x="740" y="642">school holidays</text>
+</g>
+<path d="M648 614H832" stroke="#888" stroke-width="2"/>
+<text x="48" y="704" font-size="26" fill="#222">4 of the 10 months were above 600. The average of all 10 months is 544.</text>
+</svg>

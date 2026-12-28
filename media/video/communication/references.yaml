@@ -1,0 +1,85 @@
+# The references of the video, in the order in which it cites them. `at` lists the words at which
+# the small number appears in the corner. The build writes the numbered list for the description.
+# A path without https:// is a file of this repository.
+- name: runs
+  author: Our own test
+  year: 2026
+  title: One small AI at both ends of thirteen messages
+  note: The AI is SmolLM2-360M. The file has every message, both stories and every reading.
+  more: [{label: All thirteen messages (JSON), href: media/video/communication/minds.json}]
+  at: [[squeezes], [thirteen], [tried-it], [once-more]]
+- name: series
+  author: Sanderson, G.
+  year: 2026
+  title: Compression is Intelligence, three videos on 3Blue1Brown
+  href: https://www.youtube.com/watch?v=l6DKRf-fAAM
+  at: [[series]]
+- name: shannon-1948
+  author: Shannon, C. E.
+  year: 1948
+  title: A mathematical theory of communication
+  href: https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+  at: [[entropy], [surprise-you]]
+- name: kullback
+  author: Kullback, S. and Leibler, R. A.
+  year: 1951
+  title: On information and sufficiency
+  href: https://doi.org/10.1214/aoms/1177729694
+  at: [[excess]]
+- name: shannon-1951
+  author: Shannon, C. E.
+  year: 1951
+  title: Prediction and entropy of printed English
+  href: https://doi.org/10.1002/j.1538-7305.1951.tb01366.x
+  at: [[twin]]
+- name: newton
+  author: Newton, E. L.
+  year: 1990
+  title: The rocky road from actions to intentions
+  href: https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1990-newton.pdf
+  note: Our numbers are from Table 1 of this thesis.
+  at: [[newton], [three-of]]
+- name: slepian
+  author: Slepian, D. and Wolf, J. K.
+  year: 1973
+  title: Noiseless coding of correlated information sources
+  href: https://doi.org/10.1109/TIT.1973.1055037
+  at: [[slepian]]
+- name: juba
+  author: Juba, B., Kalai, A. T., Khanna, S. and Sudan, M.
+  year: 2011
+  title: Compression without a common prior
+  href: https://dspace.mit.edu/handle/1721.1/62817
+  at: [[juba], [price]]
+- name: braverman
+  author: Braverman, M. and Juba, B.
+  year: 2019
+  title: The price of uncertain priors in source coding
+  href: https://arxiv.org/abs/1811.08976
+  at: [[braverman]]
+- name: messages
+  author: Our own test
+  year: 2026
+  title: One small AI at both ends of 126 messages
+  note: The AI is Qwen2.5-0.5B.
+  more: [{label: The numbers of the video (JSON), href: media/video/communication/news.json}]
+  at: [[bigger-test], [drops-word]]
+- name: pubchem
+  author: PubChem
+  title: Periodic table of elements
+  href: https://pubchem.ncbi.nlm.nih.gov/periodic-table/
+  more: [{label: The seven facts about 85 elements (CSV), href: media/poster/data/elements.csv}]
+  at: [[eighty-five]]
+- name: eckart
+  author: Eckart, C. and Young, G.
+  year: 1936
+  title: The approximation of one matrix by another of lower rank
+  href: https://doi.org/10.1007/BF02288367
+  at: [[eckart]]
+- name: tishby
+  author: Tishby, N., Pereira, F. C. and Bialek, W.
+  year: 1999
+  title: The information bottleneck method
+  href: https://arxiv.org/abs/physics/0004057
+  note: In the proceedings of the 37th Allerton Conference, pages 368 to 377.
+  at: [[tishby]]

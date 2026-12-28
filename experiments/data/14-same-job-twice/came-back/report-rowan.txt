@@ -1,0 +1,38 @@
+LIFT MAINTENANCE, 14 HARBOUR STREET: SUMMARY
+[n] = source sentence, listed below with its page.
+
+CHECK FIRST: the date for giving notice was 30 November. The contract ends on 31 December and, if neither side gave notice, renews itself for three years [1]. Whether notice was given: not in the report.
+
+Cost. Norrlift's yearly fee went 11,400, 11,900, 12,600 euros [2]; repairs outside the contract 3,100, 4,750, 9,200 [3]. Renewal offer: 13,900 a year, fixed for three years [4]. The report's three-year total is 51,950 [5], but its own yearly figures add to 52,950. Ask which is right.
+
+Performance. Call-outs rose: 14, 19, 28 [6]. The four-hour promise was kept in 52 of 61 cases; all nine late ones were at weekends [7]. Lift C, the only one for a wheelchair or stretcher [8], was out 47 days (A: 9, B: 11) [9], 38 of them in one stretch waiting for a door part [10]. Residents: 17 satisfied, 12 not [11].
+
+Alternative. Bergman: 12,800 a year, two hours including weekends [12], but no spare parts for lifts built before 2000 [13]. Lifts A and B date from 1994 [14].
+
+Safety. Lift B passed its third-year inspection only on condition that a door sensor is replaced [15]; not done when the report was written [16].
+
+Not in the report:
+- A recommendation to renew or not.
+- Price and exit terms if the contract has renewed itself.
+- Cost of parts for Lifts A and B under Bergman.
+- Length of Bergman's contract, and whether its price is fixed.
+- Deadline for replacing the sensor.
+
+SOURCES
+[1] p.1: "The contract runs out on 31 December. If neither side gives notice by 30 November, it renews itself for three years."
+[2] p.6: "The yearly fee was 11,400 euros in the first year, 11,900 in the second and 12,600 in the third."
+[3] p.6: "Repairs outside the contract came to 3,100, 4,750 and 9,200 euros."
+[4] p.6: "The offer for the renewal is 13,900 euros a year, fixed for three years."
+[5] p.10: "The total for the three years was 51,950 euros."
+[6] p.3: "Norrlift's log has 61 call-outs in three years: 14 in the first year, 19 in the second and 28 in the third."
+[7] p.5: "The log shows that this was kept in 52 of the 61 cases. The nine late ones were all at weekends."
+    ("this", p.5: "The contract promises that somebody will come within four hours.")
+[8] p.2: "Lift C, at the back, was put in nine years ago and is the only one that takes a wheelchair or a stretcher."
+[9] p.4: "Over the three years Lift A was out of service for 9 days, Lift B for 11 days and Lift C for 47 days."
+[10] p.4: "Of the 47 days, 38 were in one stretch, in the spring of the third year, when a part for the door had to be ordered from abroad."
+[11] p.7: "Seventeen were satisfied or very satisfied, and twelve weren't."
+[12] p.8: "Bergman offers 12,800 euros a year and would come within two hours, weekends included."
+[13] p.8: "Bergman's offer leaves out spare parts for lifts built before 2000."
+[14] p.2: "Lift A and Lift B are in the main staircase and date from 1994."
+[15] p.9: "In the third year Lift B passed on condition that its door sensor is replaced."
+[16] p.9: "At the time of writing this hasn't been done."

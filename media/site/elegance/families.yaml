@@ -1,0 +1,26 @@
+# What has a color on the map of the elements, in the order of its key. A `chain` is a column of the
+# periodic table, joined by a line from top to bottom; a `crowd` has a color only.
+- name: Alkali metals, the first column
+  color: "#ff8a5c"
+  drawn: chain
+  symbols: [Li, Na, K, Rb, Cs]
+- name: Alkaline earths, the second
+  color: "#5cc4b8"
+  drawn: chain
+  symbols: [Be, Mg, Ca, Sr, Ba, Ra]
+- name: Halogens, the last but one
+  color: "#b39bfa"
+  drawn: chain
+  symbols: [F, Cl, Br, I]
+- name: Aluminium's column, without boron
+  color: "#f79ac0"
+  drawn: crowd
+  symbols: [Al, Ga, In, Tl]
+- name: Lanthanides
+  color: "#a5d46a"
+  drawn: crowd
+  symbols: [La, Ce, Pr, Nd, Sm, Gd, Dy, Ho, Er, Tm, Lu]
+- name: Transition metals, ten columns
+  color: "#a9c3ee"
+  drawn: crowd
+  symbols: [Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn, Y, Zr, Nb, Mo, Tc, Ru, Rh, Pd, Ag, Cd, Hf, Ta, W, Re, Os, Ir, Pt, Au, Hg]

@@ -1,0 +1,71 @@
+{
+  "note": "For each request, whose picture judge 1 and judge 2 preferred, and why, shortened. Judge 1 saw the picture with the skill first, and judge 2 saw it second.",
+  "preferred": {
+    "S1": [
+      "with",
+      "with"
+    ],
+    "S2": [
+      "with",
+      "with"
+    ],
+    "S3": [
+      "with",
+      "with"
+    ],
+    "S4": [
+      "with",
+      "with"
+    ],
+    "S5": [
+      "without",
+      "without"
+    ],
+    "S6": [
+      "with",
+      "with"
+    ],
+    "S7": [
+      "with",
+      "with"
+    ],
+    "S8": [
+      "with",
+      "with"
+    ]
+  },
+  "why": {
+    "S1": [
+      "It puts the 'only 12 loads measured' warning right beside the bar; the other hides it in a footnote.",
+      "The same warning beside the bar. The other is a little tidier, but its caveat is easy to miss."
+    ],
+    "S2": [
+      "The title answers the question, and a row shows the change for each month.",
+      "The same. The other's title is only a label, and the answer sits at the bottom."
+    ],
+    "S3": [
+      "Cleaner: even spacing, labels clear of the arrows, one accent colour.",
+      "The same. In the other, labels collide with arrowheads and the colours have no meaning."
+    ],
+    "S4": [
+      "The title gives the answer and its catch, and the plans are sorted by cost.",
+      "The same. The other is unsorted, and its conclusion sits at the bottom."
+    ],
+    "S5": [
+      "The title makes the removal in June the headline, labels repeat, and arrows are inconsistent. The other has a neutral title and a clear legend.",
+      "The same: a neutral title suits a readme better."
+    ],
+    "S6": [
+      "It draws the steel plate and a real door, and lists the sizes that it assumed.",
+      "The same. The other leaves the plate out."
+    ],
+    "S7": [
+      "The one coloured bar is the unconfirmed delivery. The other's many colours mean nothing.",
+      "The same."
+    ],
+    "S8": [
+      "The title says the main change, and one orange bar shows it.",
+      "The same. The other's title only names the topic."
+    ]
+  }
+}

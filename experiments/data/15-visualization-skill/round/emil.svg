@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="750" viewBox="0 0 960 750" font-family="'Noto Sans', sans-serif">
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f0f0f0"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#9a9a9a" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="750" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="100" y="40" font-size="22" font-weight="700" fill="#222">Builders' fair stand: plan view</text>
+  <text x="100" y="62" font-size="13" fill="#555">6 m wide, 4 m deep. x runs from the left wall, y from the front (aisle) edge. Nothing is higher than 2.5 m.</text>
+
+  <!-- Floor -->
+  <rect x="100" y="80" width="720" height="480" fill="#f7f7f7"/>
+
+  <!-- Storage room floor -->
+  <rect x="640" y="116" width="180" height="144" fill="#ececec"/>
+
+  <!-- Steel plate under machine -->
+  <rect x="208" y="368" width="204" height="144" fill="url(#hatch)" stroke="#777" stroke-width="1.5"/>
+  <text x="196" y="436" font-size="12" fill="#444" text-anchor="end">Steel plate</text>
+  <text x="196" y="452" font-size="12" fill="#444" text-anchor="end">under machine</text>
+
+  <!-- Machine (the accent: it sets the floor constraint) -->
+  <rect x="220" y="380" width="180" height="120" fill="#e0692f" stroke="#b84d17" stroke-width="1.5"/>
+  <text x="310" y="424" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Machine</text>
+  <text x="310" y="443" font-size="13" fill="#ffffff" text-anchor="middle">400 kg</text>
+  <text x="310" y="470" font-size="11" fill="#ffffff" text-anchor="middle">x 1 to 2.5, y 0.5 to 1.5</text>
+
+  <!-- Counter -->
+  <rect x="460" y="428" width="240" height="72" fill="#e3e3e3" stroke="#444" stroke-width="1.5"/>
+  <text x="580" y="457" font-size="14" font-weight="700" fill="#222" text-anchor="middle">Counter</text>
+  <text x="580" y="476" font-size="11" fill="#444" text-anchor="middle">x 3 to 5, y 0.5 to 1.1</text>
+
+  <!-- Table and four stools -->
+  <circle cx="460" cy="248" r="48" fill="#e3e3e3" stroke="#444" stroke-width="1.5"/>
+  <text x="460" y="244" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Table</text>
+  <text x="460" y="261" font-size="11" fill="#444" text-anchor="middle">x 3, y 2.6</text>
+  <circle cx="460" cy="164" r="24" fill="#c4c4c4" stroke="#555" stroke-width="1"/>
+  <circle cx="460" cy="332" r="24" fill="#c4c4c4" stroke="#555" stroke-width="1"/>
+  <circle cx="376" cy="248" r="24" fill="#c4c4c4" stroke="#555" stroke-width="1"/>
+  <circle cx="544" cy="248" r="24" fill="#c4c4c4" stroke="#555" stroke-width="1"/>
+
+  <!-- Screen on the back wall -->
+  <rect x="280" y="84" width="180" height="8" fill="#444"/>
+  <text x="370" y="110" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Screen</text>
+  <text x="370" y="125" font-size="11" fill="#444" text-anchor="middle">x 1.5 to 3</text>
+
+  <!-- Power socket in the back left corner -->
+  <rect x="108" y="92" width="16" height="14" fill="#ffffff" stroke="#222" stroke-width="1.2"/>
+  <line x1="113" y1="96" x2="113" y2="102" stroke="#222" stroke-width="1.2"/>
+  <line x1="119" y1="96" x2="119" y2="102" stroke="#222" stroke-width="1.2"/>
+  <text x="132" y="104" font-size="12" fill="#222">Power socket</text>
+
+  <!-- Storage room walls, with a door in the left wall -->
+  <line x1="640" y1="80" x2="640" y2="116" stroke="#222" stroke-width="6"/>
+  <line x1="640" y1="224" x2="640" y2="260" stroke="#222" stroke-width="6"/>
+  <line x1="640" y1="260" x2="820" y2="260" stroke="#222" stroke-width="6"/>
+  <line x1="640" y1="224" x2="748" y2="224" stroke="#222" stroke-width="3"/>
+  <path d="M748 224 A108 108 0 0 0 640 116" fill="none" stroke="#888" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="784" y="122" font-size="13" font-weight="700" fill="#222" text-anchor="middle">Storage</text>
+  <text x="784" y="137" font-size="13" font-weight="700" fill="#222" text-anchor="middle">room</text>
+  <text x="784" y="154" font-size="11" fill="#444" text-anchor="middle">x 4.5-6</text>
+  <text x="784" y="168" font-size="11" fill="#444" text-anchor="middle">y 2.5-4</text>
+
+  <!-- Outer walls: left, right and back. The front (y = 0) is open to the aisle. -->
+  <line x1="100" y1="80" x2="100" y2="560" stroke="#222" stroke-width="6"/>
+  <line x1="820" y1="80" x2="820" y2="560" stroke="#222" stroke-width="6"/>
+  <line x1="100" y1="80" x2="820" y2="80" stroke="#222" stroke-width="6"/>
+  <line x1="100" y1="560" x2="820" y2="560" stroke="#999" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="460" y="578" font-size="12" fill="#555" text-anchor="middle">AISLE (open front)</text>
+
+  <!-- Dimensions -->
+  <line x1="100" y1="604" x2="820" y2="604" stroke="#666" stroke-width="1"/>
+  <line x1="100" y1="598" x2="100" y2="610" stroke="#666" stroke-width="1"/>
+  <line x1="820" y1="598" x2="820" y2="610" stroke="#666" stroke-width="1"/>
+  <text x="460" y="622" font-size="12" fill="#444" text-anchor="middle">6.0 m</text>
+  <line x1="850" y1="80" x2="850" y2="560" stroke="#666" stroke-width="1"/>
+  <line x1="844" y1="80" x2="856" y2="80" stroke="#666" stroke-width="1"/>
+  <line x1="844" y1="560" x2="856" y2="560" stroke="#666" stroke-width="1"/>
+  <text x="0" y="0" font-size="12" fill="#444" text-anchor="middle" transform="translate(874 320) rotate(90)">4.0 m</text>
+
+  <!-- Notes -->
+  <text x="100" y="660" font-size="13" font-weight="700" fill="#222">Notes</text>
+  <text x="100" y="680" font-size="12" fill="#333">Machine: 400 kg, stands on a steel plate. Plate size is assumed: machine footprint plus 0.1 m on each side.</text>
+  <text x="100" y="698" font-size="12" fill="#333">Storage door: 0.9 m wide (assumed), in the left wall of the storage room (x = 4.5 m), swings into the room.</text>
+  <text x="100" y="716" font-size="12" fill="#333">Table: 0.8 m round, four stools 0.4 m across, 0.7 m from the table centre (assumed).</text>
+  <text x="100" y="734" font-size="12" fill="#333">Screen: on the back wall. Its height is not given, and nothing may be higher than 2.5 m. A plan view cannot show height.</text>
+</svg>

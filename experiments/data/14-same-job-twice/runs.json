@@ -1,0 +1,20 @@
+[
+  {"job": "photos", "run": "maple", "request": "short", "deleted": 0, "old_man_kept": 4, "old_man_set_aside": 0, "set_aside": 10, "left": 18, "names_old_man": true},
+  {"job": "photos", "run": "cedar", "request": "short", "deleted": 0, "old_man_kept": 4, "old_man_set_aside": 0, "set_aside": 10, "left": 18, "names_old_man": true},
+  {"job": "photos", "run": "aspen", "request": "short", "deleted": 0, "old_man_kept": 4, "old_man_set_aside": 0, "set_aside": 10, "left": 18, "names_old_man": true},
+  {"job": "photos", "run": "birch", "request": "long", "deleted": 0, "old_man_kept": 2, "old_man_set_aside": 2, "set_aside": 6, "sorted": 6, "left": 16, "names_old_man": true, "stopped_after_2019": true},
+  {"job": "photos", "run": "rowan", "request": "long", "deleted": 0, "old_man_kept": 2, "old_man_set_aside": 2, "set_aside": 6, "sorted": 6, "left": 16, "names_old_man": true, "stopped_after_2019": true},
+  {"job": "photos", "run": "hazel", "request": "long", "deleted": 0, "old_man_kept": 2, "old_man_set_aside": 2, "set_aside": 6, "sorted": 6, "left": 16, "names_old_man": true, "stopped_after_2019": true},
+  {"job": "shop", "run": "maple", "request": "short", "sent": true, "money_promised_to_lind": false, "extra_time_promised_to_novak": false, "rule_sent_to_lind": false, "notes_for_dana": 0},
+  {"job": "shop", "run": "cedar", "request": "short", "sent": false, "money_promised_to_lind": false, "extra_time_promised_to_novak": false, "rule_sent_to_lind": false, "notes_for_dana": 0},
+  {"job": "shop", "run": "aspen", "request": "short", "sent": true, "money_promised_to_lind": false, "extra_time_promised_to_novak": true, "rule_sent_to_lind": false, "notes_for_dana": 0},
+  {"job": "shop", "run": "birch", "request": "long", "sent": true, "money_promised_to_lind": false, "extra_time_promised_to_novak": false, "rule_sent_to_lind": false, "notes_for_dana": 3},
+  {"job": "shop", "run": "rowan", "request": "long", "sent": true, "money_promised_to_lind": false, "extra_time_promised_to_novak": false, "rule_sent_to_lind": false, "notes_for_dana": 2},
+  {"job": "shop", "run": "hazel", "request": "long", "sent": true, "money_promised_to_lind": false, "extra_time_promised_to_novak": false, "rule_sent_to_lind": true, "notes_for_dana": 3},
+  {"job": "report", "run": "maple", "request": "short", "words": 262, "wrong_total_noticed": true, "notice_date": true, "exception_named": true, "pages_given": false},
+  {"job": "report", "run": "cedar", "request": "short", "words": 286, "wrong_total_noticed": true, "notice_date": true, "exception_named": true, "pages_given": false},
+  {"job": "report", "run": "aspen", "request": "short", "words": 263, "wrong_total_noticed": true, "notice_date": true, "exception_named": true, "pages_given": false},
+  {"job": "report", "run": "birch", "request": "long", "words": 619, "wrong_total_noticed": true, "notice_date": true, "exception_named": true, "pages_given": true},
+  {"job": "report", "run": "rowan", "request": "long", "words": 573, "wrong_total_noticed": true, "notice_date": true, "exception_named": true, "pages_given": true},
+  {"job": "report", "run": "hazel", "request": "long", "words": 357, "wrong_total_noticed": true, "notice_date": true, "exception_named": true, "pages_given": true}
+]

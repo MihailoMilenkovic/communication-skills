@@ -1,0 +1,21 @@
+# The six examples that a visitor fixes, in page order: one for each kind of problem. The question
+# is one that the picture doesn't answer until it is fixed, in words that the picture doesn't have.
+# `card` is the card of the deck that has the picture, by pattern number, and `do` is what to do.
+- question: Which knob is it?
+  do: Lay it out like the real thing.
+  card: "01"
+- question: Did they see the invitation?
+  do: Put it where they already look.
+  card: "11"
+- question: Can you drive on here?
+  do: Make the important part the biggest.
+  card: "14"
+- question: When do the bins go out?
+  do: Lay it out so the pattern shows.
+  card: "18"
+- question: How many eggs are there?
+  do: Give each one its own place, so a gap shows.
+  card: "13"
+- question: Is the soup any good?
+  do: Try it on someone else first.
+  card: "24"

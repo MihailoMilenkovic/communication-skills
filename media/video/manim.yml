@@ -1,0 +1,9 @@
+# The environment that draws the video. Manim needs Cairo and Pango, which conda-forge ships.
+name: ecmedia-manim
+channels: [conda-forge, nodefaults]
+dependencies:
+  - python=3.12
+  - manim=0.22.1
+  - numpy
+  - pydantic>=2.9
+  - pyyaml>=6

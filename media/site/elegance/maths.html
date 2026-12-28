@@ -1,0 +1,77 @@
+<div class="idea wide" id="directions">
+  <div class="words">
+    <h3>Two numbers for each element</h3>
+    <p>We took $elements elements and seven measurements of each, such as its density and its melting point. That's $cells numbers, and the picture shows them all. Orange is high, and teal is low. Drag the handle to rebuild the picture from only a few numbers for each element.</p>
+  </div>
+  <figure class="panel" data-table>
+    <div class="heat"><h4>Measured</h4><ul>$labels</ul><canvas data-measured role="img" aria-label="Seven measurements of $elements elements, as colours."></canvas></div>
+    <div class="heat"><h4>Rebuilt from <span data-k></span></h4><ul>$labels</ul><canvas data-rebuilt role="img" aria-label="The same table, rebuilt."></canvas></div>
+    <div class="slider steps" data-slider data-once><i class="track"></i><i class="knob"></i>
+    <input type="range" min="0" max="7" step="1" value="0" autocomplete="off" data-directions aria-label="How many directions to use"></div>
+    <div class="reads">
+      <p class="big" aria-live="polite"><b data-share></b> of the differences are back</p>
+      <dl><div><dt>Density of sodium, measured $sodium g/cm³</dt><dd data-density="Na"></dd></div><div><dt>Density of gold, measured $gold g/cm³</dt><dd data-density="Au"></dd></div></dl>
+    </div>
+  </figure>
+  <p class="small measured">Electronegativity is how strongly an atom pulls on electrons. Ionization energy is what it takes to pull one off. The top oxidation state is, roughly, how many it can give away. The percentage compares two sums of squares: how far the rebuilt numbers are from the measured ones, and how far the averages are.</p>
+  <div class="columns">
+    <div>
+      <h4>What a direction is</h4>
+      <p>Metals that are hard to melt are often hard to boil too. So if you know one of the two, you can roughly guess the other. A direction makes use of that. It mixes the seven measurements into one number for each element, and from that number you can guess all seven again.</p>
+      <p>A method called singular value decomposition finds the directions, and the most useful one comes first [@eckart]. The third adds only $share_3, so we stopped at two. That takes $kept numbers instead of $cells: two for each element, two for how much each measurement counts, and the average and the spread of each measurement. Some guesses are still very wrong, such as the density of gold.</p>
+    </div>
+    <div>
+      <h4>How much each direction adds</h4>
+      <ol class="shares">$share_bars</ol>
+    </div>
+    <div>
+      <h4>What the two numbers mean</h4>
+      <p>The bars show what goes into each number. Orange raises it, and teal lowers it. So the first number is low for gases and high for most metals. Most elements with a high number are heavy for their size and hard to melt. Caesium has a high number too, but it melts on a hot day. We didn't find a simple name for the second number.</p>
+    </div>
+    <div class="pair">$weights</div>
+  </div>
+  <div class="maths">
+    <math display="block"><munder><mi>min</mi><mrow><mtext>rank</mtext><mo stretchy="false">(</mo><mi>B</mi><mo stretchy="false">)</mo><mo>&#x2264;</mo><mi>k</mi></mrow></munder><msubsup><mrow><mo>&#x2016;</mo><mi>A</mi><mo>&#x2212;</mo><mi>B</mi><mo>&#x2016;</mo></mrow><mi>F</mi><mn>2</mn></msubsup><mo>=</mo><msubsup><mi>&#x3C3;</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mo>&#x2026;</mo><mo>+</mo><msubsup><mi>&#x3C3;</mi><mn>7</mn><mn>2</mn></msubsup></math>
+    <p>A is the table of measurements, and B is a table that you rebuild from k directions. The left side adds up the squares of all the differences between them, for the best B that there is. Each direction has a number &sigma;, and the square of it says how much the direction adds. The percentages above come from these squares. The right side adds up the squares for the directions that you left out, and the two sides are always the same.</p>
+    <p>Before we started, we gave all seven measurements the same average and the same spread. Otherwise the ones with large numbers, such as the boiling point, would count the most. We also took the logarithm of the temperatures and the densities, because a few of them are so much larger than the rest.</p>
+  </div>
+</div>
+
+<div class="idea wide" id="map">
+  <div class="words">
+    <h3>Some columns show up</h3>
+    <p>Here each element stands at its two numbers. Together they give back $share_top_2 of the differences between the elements. We got them from the measurements alone, without the periodic table. Each line joins one column of the table. Follow it, and you meet the elements in the same order as in the table.</p>
+  </div>
+  <figure class="panel on-grid">
+    $map_of_elements
+    $map_key
+    <p class="small">Left to right is roughly gas to metal. Where dots were on top of each other, we moved them a bit apart. <span class="phone">On a small screen, only the dots on a line have a name.</span></p>
+  </figure>
+  <div class="words">
+    <p>You can't see most of the other columns. The ten columns of the transition metals are all mixed up. $grouped of the elements have a column number, and the rest are in the two rows below the table. For $same_column of the $grouped, the nearest element is from the same column. If you shuffled the columns, that would happen about $same_column_chance times.</p>
+    <p>There's another way to see it. If all the elements of a column had the same first number, the column would tell you all of it, and that would be 100%. It's $first_by_column, and for the second number it's $second_by_column. With shuffled columns it would be about $explained_by_chance.</p>
+    <p>Oxygen and fluorine stand higher than the rest of their columns. One reason is that our data gives them a negative top oxidation state. Also, chemists chose what to measure, and they may have picked things that fit the table.</p>
+  </div>
+</div>
+
+<div class="idea" id="test">
+  <div class="words">
+    <h3>Guessing an element from its neighbours</h3>
+    <p>Can you guess an element from the ones around it? We tried that with each element. We hid its seven measurements, and guessed them from the average of the elements that touch it in the periodic table. A perfect guess would get 100%. If you always guessed the average of all the elements, you'd get 0%.</p>
+    <ul class="scores">
+      <li style="--share:$from_table"><span>Periodic table, from up to four neighbours</span><b>$from_table</b><i></i></li>
+      <li style="--share:$from_list"><span>Plain list, from the ones before and after</span><b>$from_list</b><i></i></li>
+    </ul>
+    <p>The plain list has the elements in order of their number. It does well too, because each row of the table is a piece of that list. The table also has the columns, and with them the guesses get better.</p>
+    <p>You can't compare these with the $share_top_2 above, because we hadn't hidden anything there.</p>
+  </div>
+  <figure class="panel" id="gallium">
+    <h4>Gallium's density from its neighbours, in g/cm³</h4>
+    <div class="cross">$tiles</div>
+    <p>The measured density is $density. Mendeleev predicted about $mendeleev_density in 1871, four years before anybody found gallium [@predictions]. Germanium, one of the four neighbours, wasn't known then either.</p>
+    <p>It doesn't work for the melting point. The neighbours give $melting_average&nbsp;°C, but gallium already melts at $melting&nbsp;°C, in your hand.</p>
+    <p class="small">We took the average of the logarithms for densities and temperatures.</p>
+  </figure>
+</div>
+
+<script type="application/json" id="table-data">$table_data</script>

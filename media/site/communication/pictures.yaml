@@ -1,0 +1,62 @@
+# What each half of a card's picture shows, for a visitor who hears the page. Keyed by pattern
+# number, as in media/cards/faces.yaml; the build stops when a card has no entry. `do` is the card's
+# advice in plainer words, for the page only.
+"01":
+  before: "A stove with four rings in a square and four knobs in a row. A pan stands on one ring, a hand turns a knob, and another ring glows."
+  after: "The same stove with the knobs in a square too. The hand turns the knob that lies like the pan's ring, and the pan steams."
+"03":
+  before: "One plan of a house with the furniture, the water pipes and the cables on top of each other. A plumber and an electrician look at it and frown."
+  after: "Two plans of the house. The plumber holds the one with only the pipes, and the electrician the one with only the cables."
+  do: "Give each of them a page with just their part."
+"04":
+  before: "A tower of toy bricks, all in bright colours, with the question: what is new?"
+  after: "The same tower in white, with the one new brick in red."
+"05":
+  before: "A phone before and after an update. All the icons have moved, and somebody asks: where's mail?"
+  after: "The same phone. After the update the old icons are in the same place, with a new one after them."
+  do: "Keep its place, its name and its colour."
+"06":
+  before: "A blackboard with a rule for adding fractions, written in letters. Somebody in front of it falls asleep."
+  after: "Slices of pizza show that one quarter and two quarters are three quarters. The rule in letters comes after, and the same person smiles."
+"07":
+  before: "A bottle of hot sauce that says: heat 7. Somebody asks if that's hot."
+  after: "A scale from 0, a mild pepper, to 10, the hottest chilli, with this sauce at 7."
+  do: "Show the lowest and the highest, and where yours falls."
+"09":
+  before: "A traveller frowns at a street map with every street, the river, and two winding train lines."
+  after: "The traveller smiles at a map with only the two lines, drawn straight, and their stops. It says: not to scale."
+  do: "Leave out what they don't need, and say that you did."
+"11":
+  before: "A party invitation between the files in an open drawer of a cabinet. Somebody beside it asks: what party?"
+  after: "The invitation hangs on the fridge door, and somebody who opens the fridge smiles at it."
+"12":
+  before: "Directions with two steps, up and then left. The road is blocked, and the driver asks: now what?"
+  after: "The directions start with a flag, the place to get to. The car has gone round the block and is at the flag."
+  do: "Tell them where it should end up, and what must not go wrong. Then give the steps."
+"13":
+  before: "A bowl of eggs, with the question: all 12?"
+  after: "The eggs in a box for twelve. One place is empty, so one is missing."
+"14":
+  before: "A road sign with five lines of the same size. The last one says: bridge out. A car drives on towards the broken bridge."
+  after: "The sign says BRIDGE OUT in huge letters, and the car brakes."
+"17":
+  before: "A suitcase so full that it doesn't close. It doesn't fit the frame for cabin bags at the airport."
+  after: "A small suitcase stands in the frame. Its owner holds the clothes that stay at home."
+"18":
+  before: "The days of a month on a notepad, five in a row, with 2, 9, 16, 23 and 30 circled all over the page."
+  after: "The same month on a wall calendar, a week in each row. The circled days are all Tuesdays, in one column."
+"21":
+  before: "A meeting called: the van. Two people talk, blah blah, and the table is full of coffee cups."
+  after: "A meeting called: red or blue van? The two people have picked the blue one."
+  do: "Write down the question that the meeting has to answer."
+"23":
+  before: "A music player with three invented signs on its buttons. A hand hesitates: play?"
+  after: "The same player with the usual signs for play, pause and stop. The hand presses play, and there is music."
+  do: "Use the signs that they know, and explain the few new ones first."
+"24":
+  before: "A cook tastes his own soup and says that it's perfect. The guest who eats it says: yuck."
+  after: "The cook lets the guest taste a spoonful from the pot first. The guest says: less salt!"
+"25":
+  before: "A note says: feed the cat, you know how. Somebody holds two bags of food and doesn't know which, and the bowl is empty."
+  after: "The note says: one cup at 8:00, from the blue bag. The same person fills the bowl from the blue bag."
+  do: "Write down everything that you'd say out loud."

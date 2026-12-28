@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" font-family="Noto Sans, sans-serif">
+  <rect width="800" height="540" fill="#ffffff"/>
+
+  <text x="40" y="44" font-size="24" font-weight="600" fill="#1f2937">Where our customers come from</text>
+  <text x="40" y="68" font-size="14" fill="#6b7280">Share of customers by source, last year vs this year</text>
+
+  <rect x="40" y="88" width="14" height="14" fill="#c4cad3"/>
+  <text x="62" y="100" font-size="13" fill="#374151">Last year (1,200 customers)</text>
+  <rect x="300" y="88" width="14" height="14" fill="#2563eb"/>
+  <text x="322" y="100" font-size="13" fill="#374151">This year (1,850 customers)</text>
+
+  <text x="760" y="132" font-size="13" fill="#6b7280" text-anchor="end">Change (points)</text>
+
+  <line x1="200" y1="140" x2="200" y2="480" stroke="#d1d5db" stroke-width="1"/>
+
+  <!-- Friends -->
+  <text x="40" y="181" font-size="15" fill="#1f2937">Friends</text>
+  <rect x="200" y="150" width="264" height="24" fill="#c4cad3"/>
+  <text x="472" y="167" font-size="13" fill="#374151">44%</text>
+  <rect x="200" y="178" width="186" height="24" fill="#2563eb"/>
+  <text x="394" y="195" font-size="13" fill="#1f2937">31%</text>
+  <text x="760" y="181" font-size="15" fill="#374151" text-anchor="end">-13</text>
+
+  <!-- Search -->
+  <text x="40" y="249" font-size="15" fill="#1f2937">Search</text>
+  <rect x="200" y="218" width="168" height="24" fill="#c4cad3"/>
+  <text x="376" y="235" font-size="13" fill="#374151">28%</text>
+  <rect x="200" y="246" width="162" height="24" fill="#2563eb"/>
+  <text x="370" y="263" font-size="13" fill="#1f2937">27%</text>
+  <text x="760" y="249" font-size="15" fill="#374151" text-anchor="end">-1</text>
+
+  <!-- Ads -->
+  <text x="40" y="317" font-size="15" font-weight="600" fill="#1f2937">Ads</text>
+  <rect x="200" y="286" width="66" height="24" fill="#c4cad3"/>
+  <text x="274" y="303" font-size="13" fill="#374151">11%</text>
+  <rect x="200" y="314" width="174" height="24" fill="#2563eb"/>
+  <text x="382" y="331" font-size="13" fill="#1f2937">29%</text>
+  <text x="760" y="317" font-size="15" font-weight="600" fill="#2563eb" text-anchor="end">+18</text>
+
+  <!-- Shop window -->
+  <text x="40" y="385" font-size="15" fill="#1f2937">Shop window</text>
+  <rect x="200" y="354" width="72" height="24" fill="#c4cad3"/>
+  <text x="280" y="371" font-size="13" fill="#374151">12%</text>
+  <rect x="200" y="382" width="54" height="24" fill="#2563eb"/>
+  <text x="262" y="399" font-size="13" fill="#1f2937">9%</text>
+  <text x="760" y="385" font-size="15" fill="#374151" text-anchor="end">-3</text>
+
+  <!-- Don't know -->
+  <text x="40" y="453" font-size="15" fill="#1f2937">Don't know</text>
+  <rect x="200" y="422" width="30" height="24" fill="#c4cad3"/>
+  <text x="238" y="439" font-size="13" fill="#374151">5%</text>
+  <rect x="200" y="450" width="24" height="24" fill="#2563eb"/>
+  <text x="232" y="467" font-size="13" fill="#1f2937">4%</text>
+  <text x="760" y="453" font-size="15" fill="#374151" text-anchor="end">-1</text>
+
+  <text x="40" y="514" font-size="12" fill="#6b7280">Percent of customers. Each year adds up to 100%.</text>
+</svg>

@@ -1,0 +1,164 @@
+{
+  "abel": {
+    "answers": [
+      "Four of ten pages miss the 2.5 s median load time target.",
+      "/reviews, because it is based on only 12 loads.",
+      "Four: /search, /reviews, /checkout and /orders exceed the 2.5 s target.",
+      "4.9 s median.",
+      "Week of 10 to 16 Nov."
+    ],
+    "wrong": []
+  },
+  "anya": {
+    "answers": [
+      "Plus is cheapest for 8 GB, but locks you in for 24 months.",
+      "Flex: 7.99 to 12.99 after 6 months (8 GB: 15.49 to 20.49).",
+      "18.99 EUR",
+      "Flex and Basis",
+      "Plus, with 24 months"
+    ],
+    "wrong": []
+  },
+  "boris": {
+    "answers": [
+      "Search service is the only piece that goes away in June.",
+      "The old search service, in June.",
+      "The mobile app.",
+      "Stripe and the mail provider (marked not ours).",
+      "Queue (feeds worker), postgres, and the mail provider."
+    ],
+    "wrong": [
+      1
+    ]
+  },
+  "cora": {
+    "answers": [
+      "A renovation timeline for weeks 1 to 13, ending with moving in.",
+      "Windows, because its delivery is not confirmed.",
+      "Wiring and windows.",
+      "Week 7.",
+      "Weeks 11 and 12."
+    ],
+    "wrong": []
+  },
+  "dean": {
+    "answers": [
+      "Ads grew from 11% to 29% of customers.",
+      "1,850",
+      "No: about 574 versus 528, though share fell 44% to 31%.",
+      "29%",
+      "4%"
+    ],
+    "wrong": []
+  },
+  "edda": {
+    "answers": [
+      "A 6 m x 4 m fair stand floor plan for builders.",
+      "The machine, 400 kg.",
+      "Power socket in the back left corner.",
+      "Nothing higher than 2.5 m.",
+      "Its left side, facing into the stand."
+    ],
+    "wrong": []
+  },
+  "emil": {
+    "answers": [
+      "A builders' fair stand plan, with the orange 400 kg machine highlighted.",
+      "The machine, 400 kg.",
+      "Power socket at the back left corner.",
+      "Nothing higher than 2.5 m.",
+      "The storage room's left side (x = 4.5 m)."
+    ],
+    "wrong": []
+  },
+  "fern": {
+    "answers": [
+      "How a refund works: a step-by-step refund approval flowchart.",
+      "The team lead approves (50 to 500 EUR).",
+      "Yes; ask for a photo first. The date does not matter.",
+      "No refund; a voucher is offered.",
+      "Same day."
+    ],
+    "wrong": []
+  },
+  "gina": {
+    "answers": [
+      "Ads' share of customers jumped from 11% to 29% (+18 points).",
+      "1,850",
+      "No: about 574 versus 528, although friends' share fell 44% to 31%.",
+      "29%",
+      "4% (\"Don't know\")"
+    ],
+    "wrong": []
+  },
+  "hank": {
+    "answers": [
+      "Comparison of four phone plans' costs for 8 GB a month; Plus cheapest.",
+      "Flex: after 6 months, 15.49 rises to 20.49 a month.",
+      "18.99",
+      "Basis and Flex",
+      "Plus, with a 24-month contract"
+    ],
+    "wrong": []
+  },
+  "iggy": {
+    "answers": [
+      "Heating-season gas use fell 23% after the insulation.",
+      "May 2025; the meter was broken.",
+      "December 2024.",
+      "January: 820 vs 610 m3 (210 m3); November largest in percent.",
+      "620 m3."
+    ],
+    "wrong": []
+  },
+  "judy": {
+    "answers": [
+      "4 of 10 pages miss the 2.5 s median load time target.",
+      "/reviews: only 12 loads were measured; other pages have thousands.",
+      "4",
+      "4.9 s median",
+      "10 to 16 Nov"
+    ],
+    "wrong": []
+  },
+  "karl": {
+    "answers": [
+      "Monthly gas use 2024 vs 2025; heating-month use fell 22% in 2025.",
+      "May 2025; no reading because the meter was broken.",
+      "December 2024.",
+      "January: 820 versus 610 m3, a difference of 210.",
+      "620 m3."
+    ],
+    "wrong": []
+  },
+  "lola": {
+    "answers": [
+      "A refund decision flowchart; approval depends on the refund amount.",
+      "The team lead approves (50 to 500).",
+      "Yes; ask for a photo first. Order date does not matter.",
+      "No refund; offer a voucher.",
+      "The same day."
+    ],
+    "wrong": []
+  },
+  "nico": {
+    "answers": [
+      "Renovation timeline: move in at week 13, if windows arrive in time.",
+      "Windows (weeks 5 to 6), because delivery is not confirmed.",
+      "Wiring and windows.",
+      "Week 7, holidays.",
+      "Weeks 11 to 12."
+    ],
+    "wrong": []
+  },
+  "opal": {
+    "answers": [
+      "How our services connect: apps, API, queue, worker, data stores, externals.",
+      "The old Search service, going away in June.",
+      "The Mobile app.",
+      "Stripe (payments) and the Mail provider (email).",
+      "Mail provider and Postgres; it receives from the Queue."
+    ],
+    "wrong": []
+  }
+}

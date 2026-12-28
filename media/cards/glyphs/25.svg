@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 500">
+<!-- A note that needs its writer, and one that does not. Drawn by ecmedia.card_scenes. -->
+<rect width="301" height="500" rx="16" fill="#fdeceb"/>
+<rect x="309" width="301" height="500" rx="16" fill="#e2f4f0"/>
+<g>
+<svg width="301" height="500">
+<rect x="19" y="64" width="272" height="118" rx="2" fill="#e3cb82" stroke="#0f172a" stroke-width="3"/>
+<rect x="14" y="60" width="272" height="118" rx="2" fill="#fdecb4" stroke="#0f172a" stroke-width="3"/>
+<path d="M19,64.5 H281" fill="none" stroke="#fff8e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="126" y="50" width="50" height="20" rx="0" fill="#d3e9ee" stroke="#0f172a" stroke-width="1.7"/>
+<text x="150" y="111" font-size="30" fill="#0f172a" font-weight="800" text-anchor="middle">Feed the cat.</text>
+<text x="150" y="152" font-size="30" fill="#0f172a" font-weight="800" text-anchor="middle">You know how!</text>
+<rect x="-6" y="430" width="313" height="80" rx="0" fill="#dccfb4" stroke="#0f172a" stroke-width="3"/>
+<g transform="translate(200,452) rotate(0) scale(1.24)">
+<g transform="translate(13,0) rotate(0) scale(1)">
+<path d="M36,-9 C58,-9 60,-38 48,-50" fill="none" stroke="#0f172a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36,-9 C58,-9 60,-38 48,-50" fill="none" stroke="#74818e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-38,0 C-44,-50 -24,-84 0,-84 C24,-84 44,-50 38,0 Z" fill="#74818e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,-76 C36,-60 42,-30 38,0 H22 C28,-30 28,-54 20,-76 Z" fill="#566370" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-30,-104 L-32,-144 L-8,-128 H8 L32,-144 L30,-104 C30,-84 16,-74 0,-74 C-16,-74 -30,-84 -30,-104 Z" fill="#74818e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12,0 V-30 M12,0 V-30 M0,0 V-12" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-13" cy="-2" rx="12" ry="7" fill="#9aa6b2" stroke="#0f172a" stroke-width="3"/>
+<ellipse cx="13" cy="-2" rx="12" ry="7" fill="#9aa6b2" stroke="#0f172a" stroke-width="3"/>
+<ellipse cx="-12" cy="-108" rx="3.8" ry="3.8" fill="#0f172a"/>
+<ellipse cx="12" cy="-108" rx="3.8" ry="3.8" fill="#0f172a"/>
+<g transform="translate(0,-100) rotate(0) scale(0.8)">
+<path d="M-11,17 Q0,6 11,17" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-40,-104 L-24,-100 M-40,-90 L-24,-93 M40,-104 L24,-100 M40,-90 L24,-93" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(84,474) rotate(0) scale(1.3)">
+<path d="M-36,-24 L-44,0 H44 L36,-24 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,-22 L24,-1.5 H42 L34,-22 Z" fill="#a81c1c" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="0" cy="-24" rx="36" ry="9" fill="#a81c1c" stroke="#0f172a" stroke-width="3"/>
+</g>
+<text x="86" y="392" font-size="76" fill="#dc2626" font-weight="800" text-anchor="middle">?</text>
+</svg>
+<circle cx="28" cy="28" r="20" fill="#dc2626"/>
+<path d="M20 20 L36 36 M36 20 L20 36" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(309,0)">
+<svg width="301" height="500">
+<rect x="19" y="64" width="272" height="196" rx="2" fill="#e3cb82" stroke="#0f172a" stroke-width="3"/>
+<rect x="14" y="60" width="272" height="196" rx="2" fill="#fdecb4" stroke="#0f172a" stroke-width="3"/>
+<path d="M19,64.5 H281" fill="none" stroke="#fff8e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="126" y="50" width="50" height="20" rx="0" fill="#d3e9ee" stroke="#0f172a" stroke-width="1.7"/>
+<text x="150" y="111" font-size="27" fill="#0f172a" font-weight="800" text-anchor="middle">Feed the cat:</text>
+<text x="150" y="152" font-size="27" fill="#0f172a" font-weight="800" text-anchor="middle">1 cup at 8:00,</text>
+<text x="150" y="193" font-size="27" fill="#0f172a" font-weight="800" text-anchor="middle">from the blue bag</text>
+<text x="150" y="234" font-size="27" fill="#0f172a" font-weight="800" text-anchor="middle">under the sink</text>
+<rect x="-6" y="430" width="313" height="80" rx="0" fill="#dccfb4" stroke="#0f172a" stroke-width="3"/>
+<g transform="translate(200,452) rotate(0) scale(1.24)">
+<g transform="translate(13,0) rotate(0) scale(1)">
+<path d="M36,-9 C58,-9 60,-38 48,-50" fill="none" stroke="#0f172a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36,-9 C58,-9 60,-38 48,-50" fill="none" stroke="#74818e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-38,0 C-44,-50 -24,-84 0,-84 C24,-84 44,-50 38,0 Z" fill="#74818e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,-76 C36,-60 42,-30 38,0 H22 C28,-30 28,-54 20,-76 Z" fill="#566370" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-30,-104 L-32,-144 L-8,-128 H8 L32,-144 L30,-104 C30,-84 16,-74 0,-74 C-16,-74 -30,-84 -30,-104 Z" fill="#74818e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-12,0 V-30 M12,0 V-30 M0,0 V-12" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="-13" cy="-2" rx="12" ry="7" fill="#9aa6b2" stroke="#0f172a" stroke-width="3"/>
+<ellipse cx="13" cy="-2" rx="12" ry="7" fill="#9aa6b2" stroke="#0f172a" stroke-width="3"/>
+<ellipse cx="-12" cy="-108" rx="3.8" ry="3.8" fill="#0f172a"/>
+<ellipse cx="12" cy="-108" rx="3.8" ry="3.8" fill="#0f172a"/>
+<g transform="translate(0,-100) rotate(0) scale(0.8)">
+<path d="M-11,9 Q0,20 11,9" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-40,-104 L-24,-100 M-40,-90 L-24,-93 M40,-104 L24,-100 M40,-90 L24,-93" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(84,474) rotate(0) scale(1.3)">
+<path d="M-36,-24 L-44,0 H44 L36,-24 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,-22 L24,-1.5 H42 L34,-22 Z" fill="#a81c1c" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="0" cy="-24" rx="36" ry="9" fill="#a81c1c" stroke="#0f172a" stroke-width="3"/>
+<path d="M-28,-23 Q0,-58 28,-23 Q0,-15 -28,-23 Z" fill="#b5652e" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<circle cx="28" cy="28" r="20" fill="#0f766e"/>
+<path d="M18 29 L25 36 L38 21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

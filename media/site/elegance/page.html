@@ -1,0 +1,156 @@
+<section class="hero" id="top">
+  <div class="words">
+    <h1>$title</h1>
+    <p>Six famous ones, what each one leaves out, and how to make charts, slides, dashboards, videos and more like that.</p>
+    <p class="ways"><a class="go" href="#take">Get the skill</a><a class="go plain" href="#examples">See the examples</a></p>
+  </div>
+  <div class="london" role="img" aria-label="Straight train lines in bright colours over the streets of central London. On the left the streets fade away, and only the lines are left.">
+    <img class="streets" src="$london_streets" alt="">
+    <img class="streets clearing" src="$london_streets" alt="">
+    <img src="$london_lines" alt="">
+  </div>
+  <p class="map-data">Map data [@openstreetmap]</p>
+</section>
+
+<section class="stage" id="examples" data-slides aria-label="Six examples">
+  <h2>Examples</h2>
+  <nav class="tabs" data-slides-bar aria-label="Examples" hidden>
+    <ul><li><a href="#lego">LEGO</a></li><li><a href="#recipe">Recipe</a></li><li><a href="#march">Napoleon</a></li><li><a href="#tube">Tube map</a></li><li><a href="#kepler">Planets</a></li><li><a href="#table">Elements</a></li></ul>
+  </nav>
+  <div class="view">
+  <div class="sides" data-sides hidden>
+    <button type="button" class="arrow" aria-label="Previous example"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="arrow" aria-label="Next example"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="reel" data-reel>
+
+<section class="room" id="lego" data-slide>
+  <div class="label on-grid">
+    <p class="plate">LEGO, since 1955 [@lego]</p>
+    <h2>LEGO instructions</h2>
+    <p>The only thing that changes from one picture to the next is the brick that you add.</p>
+  </div>
+  $bricks
+  <p class="under">LEGO left out all the words, so that children can follow.</p>
+</section>
+
+<section class="room" id="recipe" data-slide>
+  <div class="label on-grid">
+    <p class="plate">Michael Chu, 2004 [@chu]</p>
+    <h2>Cooking for Engineers</h2>
+    <p>The ingredients are on the left. Work your way to the right, and you've made cookies.</p>
+  </div>
+  $recipe
+  <p class="under">That's a recipe of a few pages distilled into a single table.</p>
+</section>
+
+<section class="room" id="march" data-slide>
+  <div class="label on-grid">
+    <p class="plate">Charles Joseph Minard, 1869 [@minard]</p>
+    <h2>Napoleon's march on Moscow</h2>
+    <p>The band is Napoleon's army in 1812, and its width is the number of men. Tan goes to Moscow, and black comes back.</p>
+  </div>
+  <figure class="wide" data-once>$march
+    $march_turned
+  </figure>
+  <p class="under">Of 422,000 men, 10,000 came home. Minard left out the battles and the generals.</p>
+</section>
+
+<section class="room" id="tube" data-slide>
+  <div class="label on-grid">
+    <p class="plate">Harry Beck, 1931 [@beck]</p>
+    <h2>The Tube map</h2>
+    <p>The next dot is your next stop, and where two lines meet, you can change.</p>
+  </div>
+  <figure class="network" data-once>
+    <div data-map><p>A made-up city</p>$city</div>
+    <svg class="becomes" viewBox="0 0 100 40" aria-hidden="true"><path pathLength="1" d="M5 20H94"/><path pathLength="1" d="M78 5L94 20L78 35"/></svg>
+    <div data-map class="becks"><p>The same city, drawn his way</p>$diagram</div>
+  </figure>
+  <p class="under">Beck left out the bends and the distances. Between two real stops it can be $nearest_km km or $farthest_km km, and on his map it's one step [@openstreetmap].</p>
+</section>
+
+<section class="room" id="kepler" data-slide>
+  <figure><img src="pictures/kepler-1597.webp" alt="An old engraving of a huge bowl that holds a cube, which holds a smaller bowl, which holds a pyramid, and so on inwards, on an ornate stand."></figure>
+  <div class="label">
+    <p class="plate">Johannes Kepler, 1596 [@kepler]</p>
+    <h2>Kepler's model of the planets</h2>
+    <p><strong>A beautiful design can still be wrong.</strong> Only five Platonic solids exist, such as the cube. Kepler put one into each gap between the orbits of the planets [@engraving]. Five solids fill five gaps, and that explained why there were exactly six planets. Most of the distances even came out less than a tenth wrong.</p>
+    <p>Then Uranus was found, in 1781. A seventh planet makes a sixth gap, and there was no solid left to put into it.</p>
+  </div>
+</section>
+
+<section class="room night" id="table" data-slide>
+  <div class="screen">
+  <div class="label on-grid">
+    <p class="plate">Dmitri Mendeleev, 1869 [@mendeleev]</p>
+    <h2>The periodic table</h2>
+    <p>Elements that behave alike stand in one column. Where nothing fitted, Mendeleev left a gap.</p>
+  </div>
+  <figure class="wide" data-once>$mendeleev</figure>
+  <p class="under">He even said what was missing: gallium would have a density of about $mendeleev_density [@predictions]. It's $density [@pubchem].</p>
+  </div>
+  <details class="maths-fold">
+    <summary class="way-in" data-once>
+      <span class="picture" aria-hidden="true">$map_of_elements</span>
+      <span class="tells">
+        <strong>Some of its columns show up in the measurements.</strong>
+        <span>These are $elements elements, placed by seven measurements such as density and melting point. Each of the three lines is one column of the table.</span>
+        <span class="go"><i class="open">See the maths</i><i class="shut">Close the maths</i></span>
+      </span>
+    </summary>
+    <div class="inside">$maths
+      <p class="back"><button type="button" class="go" data-close-maths>Close the maths</button></p>
+    </div>
+  </details>
+</section>
+
+  </div>
+  </div>
+</section>
+
+<section class="room by-ai" id="ai">
+  <div class="label on-grid">
+    <h2>Your AI can draw like this too</h2>
+    <p>These were made with the help of an AI, using this skill.</p>
+  </div>
+  <div class="view">
+    <div class="sides" data-sides hidden>
+      <button type="button" class="arrow" aria-label="Previous one"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="arrow" aria-label="Next one"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="strip whole made" data-strip tabindex="0" role="group" aria-label="What an AI made with the skill">
+      <figure>
+        <div class="design">
+          <img src="pictures/one-page.webp" width="2400" height="1350" loading="lazy" alt="This website as a train line. It starts at the opening, goes round a loop with the six examples, stops at You are here, and ends at the skill.">
+          <i class="here" aria-hidden="true"></i>
+          <div class="mirror" data-mirror=".menu, #examples, #ai, #take" aria-hidden="true" inert><img src="pictures/screen.webp" width="960" height="600" loading="lazy" alt=""></div>
+        </div>
+        <figcaption><b>A design on one page.</b> It's the plan of this website, with your own screen in it.</figcaption>
+      </figure>
+      <figure>
+        <video data-film controls muted loop playsinline preload="none" width="1280" height="720" poster="pictures/svd-flattens.webp" src="pictures/svd-flattens.mp4" aria-label="A film without sound about singular value decomposition, applied to the periodic table. A cloud of dots, one for each element, turns in space until the dots are most spread out. Then it turns to the viewer, and every dot takes its place on a flat map. The dots of three families of elements join up into lines, and each line flies to its column of the periodic table."></video>
+        <figcaption><b>A film: SVD applied to the periodic table.</b> Singular value decomposition turns seven measurements of each element into two [@svd].</figcaption>
+      </figure>
+      <figure>
+        <img src="pictures/cards.webp" width="1600" height="900" loading="lazy" alt="Three cards, each with a bad and a good picture: the knobs of a stove, a road sign for a bridge that is out, and a tower with one new brick.">
+        <figcaption><b>Cards.</b> Each one has a problem and a way to fix it.</figcaption>
+      </figure>
+      $to_keep
+    </div>
+  </div>
+</section>
+
+<section class="part" id="take">
+  $skill
+  <a class="next" href="../site-communication/index.html"><span>Next: <b>Clear explanations</b></span></a>
+</section>
+
+<section class="part" id="sources">
+  <h2>Where this comes from</h2>
+  <div class="source">
+    <p>The inspiration for this work was Stone Librande's talk on one-page designs, about distilling complex systems like video games down to a single page [@one-page]. <a href="https://www.youtube.com/watch?v=E9_wLks1kAg">Watch it on YouTube</a> or <a href="https://stonetronix.com/gdc-2010/">see the slides</a>.</p>
+    <details class="refs"><summary>References, data and map credits ([@@count])</summary>[@@list]</details>
+    <p class="small">Made by <a href="https://github.com/MihailoMilenkovic">Mihailo Milenković</a></p>
+  </div>
+</section>

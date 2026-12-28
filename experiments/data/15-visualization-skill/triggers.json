@@ -1,0 +1,166 @@
+{
+ "first wording": [
+  [
+   "write an AGENTS.md for this repo",
+   "clear-explanations"
+  ],
+  [
+   "make a mermaid diagram for the design doc",
+   "clean-data-visualization"
+  ],
+  [
+   "fix the failing test in auth.py",
+   "neither"
+  ],
+  [
+   "why is my docker build so slow?",
+   "neither"
+  ],
+  [
+   "this doc is too long, cut it down",
+   "clear-explanations"
+  ],
+  [
+   "plot this csv",
+   "clean-data-visualization"
+  ],
+  [
+   "add a table to CLAUDE.md that compares the options",
+   "both"
+  ],
+  [
+   "make the graph in the video clearer",
+   "clean-data-visualization"
+  ],
+  [
+   "make slides for the board out of these numbers",
+   "both"
+  ],
+  [
+   "which kind of chart should i use for this survey data?",
+   "clean-data-visualization"
+  ],
+  [
+   "answer this customer so she understands why it's late",
+   "clear-explanations"
+  ],
+  [
+   "nobody gets this error message, make it better",
+   "clear-explanations"
+  ],
+  [
+   "write the q3 sales report, with charts",
+   "both"
+  ],
+  [
+   "brief a subagent to find the bug",
+   "clear-explanations"
+  ],
+  [
+   "rewrite this email",
+   "clear-explanations"
+  ],
+  [
+   "the dashboard is way too cluttered, clean it up",
+   "clean-data-visualization"
+  ],
+  [
+   "write the PR description",
+   "clear-explanations"
+  ],
+  [
+   "draw an architecture diagram of our backend",
+   "clean-data-visualization"
+  ],
+  [
+   "rename getUser to fetchUser everywhere",
+   "neither"
+  ],
+  [
+   "show when each thing happened during the outage on a timeline",
+   "clean-data-visualization"
+  ]
+ ],
+ "second wording": [
+  [
+   "tell the team the launch moves to tuesday",
+   "clear-explanations"
+  ],
+  [
+   "make this comparison table easier to read",
+   "clean-data-visualization"
+  ],
+  [
+   "upgrade react to 19",
+   "neither"
+  ],
+  [
+   "write release notes for 2.4",
+   "clear-explanations"
+  ],
+  [
+   "run the tests again",
+   "neither"
+  ],
+  [
+   "readme needs an overview of the architecture, text and a diagram",
+   "both"
+  ],
+  [
+   "commit message for these changes",
+   "clear-explanations"
+  ],
+  [
+   "can you graph how signups changed since march",
+   "clean-data-visualization"
+  ],
+  [
+   "sketch how a request goes through the services, ascii is fine",
+   "clean-data-visualization"
+  ],
+  [
+   "people keep asking me what this page means, fix the wording",
+   "clear-explanations"
+  ],
+  [
+   "write up the benchmark results for the blog with a figure",
+   "both"
+  ],
+  [
+   "matplotlib: histogram of response times",
+   "clean-data-visualization"
+  ],
+  [
+   "write a skill that teaches claude our deploy steps",
+   "clear-explanations"
+  ],
+  [
+   "polish the script for my talk",
+   "clear-explanations"
+  ],
+  [
+   "one-pager for investors with our growth numbers in a chart",
+   "both"
+  ],
+  [
+   "animate how the queue fills up for the explainer video",
+   "clean-data-visualization"
+  ],
+  [
+   "leave a handoff note for the next agent",
+   "clear-explanations"
+  ],
+  [
+   "find out who calls this endpoint",
+   "neither"
+  ],
+  [
+   "i need a map with our 12 stores on it",
+   "clean-data-visualization"
+  ],
+  [
+   "the bars in this figure are hard to compare",
+   "clean-data-visualization"
+  ]
+ ]
+}

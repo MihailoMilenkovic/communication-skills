@@ -1,0 +1,34 @@
+{
+  "S1": {
+    "with": "abel",
+    "without": "judy"
+  },
+  "S2": {
+    "with": "iggy",
+    "without": "karl"
+  },
+  "S3": {
+    "with": "lola",
+    "without": "fern"
+  },
+  "S4": {
+    "with": "anya",
+    "without": "hank"
+  },
+  "S5": {
+    "with": "boris",
+    "without": "opal"
+  },
+  "S6": {
+    "with": "emil",
+    "without": "edda"
+  },
+  "S7": {
+    "with": "nico",
+    "without": "cora"
+  },
+  "S8": {
+    "with": "dean",
+    "without": "gina"
+  }
+}

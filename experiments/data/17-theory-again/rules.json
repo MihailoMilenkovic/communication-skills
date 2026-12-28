@@ -1,0 +1,2307 @@
+[
+ {
+  "P01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P02": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P03": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Consistency across views: one underlying design coordinates several parties and concerns. The six ideas treat one artifact and one reader at a time."
+  },
+  "P04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P05": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P06": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Order of learning: people induce a rule from a case more easily than they apply an abstract rule cold. The six ideas do not fix an order, and M4 alone would favour the rule first."
+  },
+  "P07": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Contrast: differences are perceived by comparison, and two extremes mark out a range. No idea states the value of contrast directly."
+  },
+  "P08": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P10": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P12": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P13": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Completeness as an aid to the author: empty slots expose cases that nobody has considered. This improves the design itself, not only its communication."
+  },
+  "P14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P15": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P16": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P17": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Discipline on the author: a hard limit forces choices and can simplify the design itself. It is a commitment device, not a property of the message."
+  },
+  "P18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P19": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P21": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Discipline on the author's work: a question fixed in advance sets the scope and a stopping point, and guards against rationalising afterwards."
+  },
+  "P22": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Social motivation: ownership and recognition make people contribute, and their contributions improve the content."
+  },
+  "P23": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P25": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Durability and self-sufficiency: with no author present there is no channel for repair, so the artifact must carry its own context."
+  },
+  "T02": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Visual perception: a single focal point guides the eye, and labels next to their parts save searching between text and picture."
+  },
+  "T03": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Social incentive and fairness: public credit rewards contributors and draws in more contributions."
+  },
+  "T04": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Version control and provenance: copies outlive their source, so a reader needs to know whether a copy is current."
+  },
+  "T05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T06": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T07": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Collaboration and ownership: readers' notes improve the design and commit the team to it. The artifact is a two-way work surface, not only a message."
+  },
+  "T08": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T10": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T11": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T12": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Visual perception: crossing lines are hard to trace. Crossings can also signal that the design itself is too complex."
+  },
+  "T13": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Causal attribution: changing one variable at a time lets each effect be assigned to its cause. This is experimental method and evidence."
+  },
+  "T15": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T16": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Discipline on the author: having to write a title tests whether the page has a purpose at all."
+  },
+  "T17": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Decision making: a ranking settles trade-offs when goals conflict, and forces the author to commit to which goal wins."
+  },
+  "T19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T21": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Discipline on the author: the limit forces cuts in the design itself, not only in its description."
+  },
+  "T22": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Modularity and coordination: parallel groups can add rules without conflict, and the document must work when the designer is absent."
+  },
+  "T23": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T25": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T26": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T27": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Discipline on the author's inquiry: a goal set beforehand limits wasted work and defines what counts as an answer. It concerns finding things out, not conveying them."
+  }
+ },
+ {
+  "P01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P02": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P03": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P05": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P06": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Order of learning: people build a general rule by abstracting from a case they already grasp. The six ideas say what to send, not that the case must come before the rule."
+  },
+  "P07": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Perceptual contrast: differences are seen most easily when both items are in view together, and extremes mark the range. No idea states a principle of comparison."
+  },
+  "P08": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P10": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P12": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P13": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Completeness checking for the author: an empty slot exposes a case that was forgotten. This is about finding gaps in the idea itself, not about conveying it."
+  },
+  "P14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P15": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P16": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P17": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "A commitment device on the author: a hard limit forces cuts, and can simplify the design itself. The limit is fixed in advance rather than derived from the reader's attention."
+  },
+  "P18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P19": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P21": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Author's process: a question fixed in advance gives the work a goal and a stopping criterion. It guides the maker before any artifact or reader exists."
+  },
+  "P22": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Social motivation: ownership and credit make people contribute and care, and their additions improve the design. The six ideas do not cover incentives or co-authorship."
+  },
+  "P23": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P25": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Self-sufficiency: the author is absent and cannot repair misunderstandings, so the artifact must carry its own context. This is a condition of use that no single idea states."
+  },
+  "T02": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Visual layout craft: a focal point gives the eye an entry, and callouts next to their parts save the reader from searching between text and picture."
+  },
+  "T03": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Social incentive: public credit rewards contributors and draws more contributions. It concerns motivation, not transfer of an idea."
+  },
+  "T04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Version control and provenance: copies go stale, and the reader needs to know which version is held. This is about the artifact's validity over time, not the idea's content."
+  },
+  "T05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T06": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T07": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Collaboration: written notes improve the design and give the team ownership of it. The gain is feedback and engagement rather than transfer of the author's idea."
+  },
+  "T08": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T09": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T10": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T11": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T12": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Perceptual legibility: crossings make lines hard for the eye to trace. It is also a warning sign that the design itself is too tangled."
+  },
+  "T13": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Experimental control: changing one thing at a time lets each effect be attributed to its cause, and the measurement is evidence for the claim. This is scientific method more than communication."
+  },
+  "T15": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T16": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Author's discipline of purpose: having to write a title tests whether the page has a point at all. It also helps readers find and select pages."
+  },
+  "T17": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Decision usefulness: a ranking forces the author to settle trade-offs, so that readers can act when goals conflict. It adds a missing decision rather than expressing one better."
+  },
+  "T19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T21": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "A commitment device on the author: a fixed limit forces cuts, and here it simplified the game itself. The limit is arbitrary, not derived from what the reader lacks."
+  },
+  "T22": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T23": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T25": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T26": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T27": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Author's process: goals written beforehand keep the prototype focused and show when it is finished. It governs the maker's inquiry, not the transfer of an idea to a reader."
+  }
+ },
+ {
+  "P01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P02": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P03": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Consistency among several artifacts: the views must agree because they come from one source. The six ideas treat one artifact and one reader at a time."
+  },
+  "P04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P05": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P06": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "An order-of-learning claim: people induce a rule more easily from a case than they apply a bare rule. The six ideas do not fix this order, and M4 taken alone leans the other way."
+  },
+  "P07": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Perceptual contrast: differences are easier to see when things are side by side than when one is held in memory. The six ideas do not state this."
+  },
+  "P08": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P10": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P12": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P13": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "A check on the author: empty slots expose cases the author missed. It is about discovering gaps in the idea, not only about conveying it."
+  },
+  "P14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P15": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P16": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Modularity and coordination: a fixed spine lets rules be found, added and changed locally without conflict. This is a maintenance and lookup benefit."
+  },
+  "P17": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "A commitment device for the author: a hard limit forces cuts, and can simplify the design itself. It governs the author's behaviour and can even cost fidelity."
+  },
+  "P18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P19": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P21": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Author's work process: a question fixed in advance sets the scope and prevents aimless work or after-the-fact goals. It applies before there is an artifact or a reader."
+  },
+  "P22": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Social motivation and ownership: people care about and improve what they helped to build and are credited for. The six ideas have no account of incentives."
+  },
+  "P23": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P25": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Self-sufficiency: with no author present there is no channel for repair, so the artifact must carry its own context. The six ideas do not state this condition."
+  },
+  "T02": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Visual search and split attention: one focal point gives an entry to the page, and labels next to their parts save the reader from matching text to picture."
+  },
+  "T03": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Social incentive and fairness: public credit motivates people to contribute. It concerns contributors, not the transfer of an idea."
+  },
+  "T04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Version control: copies outlive their source, so the reader needs provenance to know whether a page is current."
+  },
+  "T05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T06": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T07": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Collaboration and ownership: notes from readers improve the design and commit the team to it. The flow is from reader to author, which the six ideas mostly omit."
+  },
+  "T08": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T10": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T11": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T12": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Perceptual legibility: crossing lines are hard for the eye to trace even when the relations drawn are correct. It also serves as a warning that the design itself is too complex."
+  },
+  "T13": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Causal attribution: changing one thing and measuring it isolates its effect. This is experimental method and evidence, not only communication."
+  },
+  "T15": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T16": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Author's clarity of purpose: having to write the title tests whether the page has a reason to exist. A title also helps readers find and sort pages."
+  },
+  "T17": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Decision content: a ranking makes the author settle trade-offs that an unranked list hides. It adds missing information to the idea itself."
+  },
+  "T19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T21": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "A commitment device for the author: the limit forces cuts and simplifies the design itself, as when the wizards were dropped. That changes the idea, not just its presentation."
+  },
+  "T22": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Modularity and parallel work: each rule has an obvious place, so groups can add rules without conflict and readers can look them up with no designer present."
+  },
+  "T23": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T25": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T26": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T27": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Author's work process: a goal written before building sets the prototype's scope and defines when it has succeeded. It concerns inquiry and planning, not transfer to a reader."
+  }
+ },
+ {
+  "P01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P02": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P03": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P05": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P06": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Order of learning: people build an abstraction from cases they already hold. The six ideas say what to send, not that the case should come before the rule; M4 alone would favour the rule first."
+  },
+  "P07": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Contrast: people perceive differences better than absolute values, so placing cases side by side makes the varying dimension visible. The six ideas allow this but do not require it."
+  },
+  "P08": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P10": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P12": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P13": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Completeness checking for the author: empty slots expose cases nobody has considered. This is a design and error-prevention benefit, not mainly a communication one, and it pulls against sending only what the reader lacks."
+  },
+  "P14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P15": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P16": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P17": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "A commitment device for the author: a hard limit forces cuts and can simplify the design itself. The six ideas set the amount by the reader's need, not by a fixed size."
+  },
+  "P18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P19": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P21": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Discipline in the author's own work: a question fixed in advance directs effort and prevents aimless work or after-the-fact justification. It concerns the process of making, not the artifact's effect on a reader."
+  },
+  "P22": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Social motivation: ownership, recognition and collaboration make people contribute, and their contributions improve the artifact."
+  },
+  "P23": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P25": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Robustness to the author's absence: there is no live channel for questions or repair, so the artifact must carry its own context. The six ideas do not state this condition."
+  },
+  "T02": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Visual perception and layout: one focal point gives the eye an entry, and callouts next to their parts avoid split attention. The six ideas do not require a single central picture."
+  },
+  "T03": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Social incentive and fairness: public credit rewards contributors and motivates more and better contributions."
+  },
+  "T04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Version control: copies outlive the design they describe, so a reader needs provenance to know whether a page is current."
+  },
+  "T05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T06": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T07": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Collaboration and feedback to the design: readers' notes improve the design and give them ownership of it, beyond any transfer of the idea to them."
+  },
+  "T08": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T10": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T11": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T12": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Perceptual ease of tracing: crossings make lines hard for the eye to follow, even when the relations drawn are correct. The rule also acts as a signal that the design itself is too complex."
+  },
+  "T13": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Experimental control: changing one thing at a time lets each effect be attributed to its cause. This is a rule of evidence more than of communication."
+  },
+  "T15": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T16": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Author's clarity of purpose: having to write a title tests whether the author has a single point and a reason to make the page."
+  },
+  "T17": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T21": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "A commitment device for the author: a hard limit forces cuts and can simplify the design itself, as with the lost wizards. The six ideas do not call for a fixed limit."
+  },
+  "T22": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T23": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T25": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T26": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T27": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Discipline in the author's own inquiry: a goal set before building keeps the prototype focused and makes its result decisive. It concerns what the maker learns, not what a reader receives."
+  }
+ },
+ {
+  "P01": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P02": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P03": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P05": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P06": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Order of learning: people induce a rule more easily from a case they already hold; the six ideas say what to send, not that the case must precede the rule."
+  },
+  "P07": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Perceptual contrast: differences are seen more easily when items are adjacent, and extremes let the reader interpolate the range; no idea states this directly."
+  },
+  "P08": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P09": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P10": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P11": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P12": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P13": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 1,
+   "unexplained": "Completeness checking for the author: empty slots expose cases that nobody has considered, which is a design aid more than a communication property."
+  },
+  "P14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P15": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P16": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Modularity and coordination: attaching local rules to named steps lets rules be found, added and changed independently."
+  },
+  "P17": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Commitment device: a hard limit forces the author to cut and to simplify the design itself, not only its description."
+  },
+  "P18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 2,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P19": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "P20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "P21": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Author's process discipline: a question fixed in advance directs the work and prevents wasted effort or after-the-fact goals."
+  },
+  "P22": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Social motivation: ownership and recognition make people engage and contribute, and their contributions improve the content."
+  },
+  "P23": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Economy and shared convention: a standard saves the cost of inventing and learning a notation, and connects the work to existing material and tools."
+  },
+  "P24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "P25": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Self-sufficiency: the author is absent and cannot repair misunderstandings, so the artifact must supply its own context; this is a condition of use that no idea states."
+  },
+  "T02": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Visual layout and attention guidance: one focal point gives an entry to the page, and callouts next to their parts reduce search."
+  },
+  "T03": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Social incentive and fairness: public credit rewards contributors and draws more contributions."
+  },
+  "T04": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Version control and provenance: copies outlive their source, so the reader needs to know whether a copy is current."
+  },
+  "T05": {
+   "M0": 1,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T06": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T07": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Collaboration and ownership: readers' notes improve the design itself and give the team a stake in it."
+  },
+  "T08": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T09": {
+   "M0": 1,
+   "M1": 1,
+   "M2": 1,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T10": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 2,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T11": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T12": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Perceptual legibility: crossings make lines hard for the eye to trace, even when the relations drawn are correct; crossings can also signal an overcomplicated design."
+  },
+  "T13": {
+   "M0": 2,
+   "M1": 0,
+   "M2": 1,
+   "M3": 0,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T14": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Experimental control: changing one thing per measurement lets each effect be attributed to its cause and gives evidence for the claim."
+  },
+  "T15": {
+   "M0": 0,
+   "M1": 2,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T16": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 1,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Author's purpose and focus: having to write the title tests whether the author knows why the page exists, and tells readers what the page is for."
+  },
+  "T17": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 1,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T18": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T19": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T20": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T21": {
+   "M0": 1,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": "Commitment device: a fixed limit forces the author to cut, and it feeds back to simplify the design itself, as with the lost wizards."
+  },
+  "T22": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 0,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": "Modularity and parallel work: a fixed place for each rule lets groups add rules without conflict and lets readers look rules up without the designer."
+  },
+  "T23": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 0,
+   "M3": 2,
+   "M4": 0,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T24": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 0,
+   "M4": 0,
+   "M5": 2,
+   "unexplained": ""
+  },
+  "T25": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 2,
+   "M3": 1,
+   "M4": 1,
+   "M5": 0,
+   "unexplained": ""
+  },
+  "T26": {
+   "M0": 0,
+   "M1": 1,
+   "M2": 1,
+   "M3": 1,
+   "M4": 2,
+   "M5": 1,
+   "unexplained": ""
+  },
+  "T27": {
+   "M0": 0,
+   "M1": 0,
+   "M2": 0,
+   "M3": 1,
+   "M4": 0,
+   "M5": 1,
+   "unexplained": "Author's process discipline: goals fixed before building keep the prototype small and make its result decidable."
+  }
+ }
+]

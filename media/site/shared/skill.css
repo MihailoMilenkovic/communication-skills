@@ -1,0 +1,139 @@
+/* The page of a skill, after base.css: its text as tiles, steps, pairs of examples and boxes. */
+:root { --red: #c62828; --soft: #ffe3d6; --wrong: #fdeceb; --right: #dcf1eb; --band: #f4ecda; }
+.skill { max-width: 76rem; padding-bottom: 0; }
+.home { display: inline-block; margin-top: 1.4rem; font-weight: 700; text-decoration: none; }
+.home::before { content: "\2190\00a0"; }
+.home:hover { text-decoration: underline; }
+.hero { display: grid; justify-items: center; text-align: center; padding: 1rem 0 2rem; }
+.opening { display: block; width: min(30rem, 100%); margin-bottom: 1.6rem; }
+.hero h1 { font-size: clamp(2.3rem, 5.4vw, 4rem); }
+.hero > p { margin: 0.9rem 0 1.9rem; font-size: clamp(1.2rem, 2vw, 1.45rem); color: var(--muted); text-wrap: balance; }
+.skill .go { display: inline-block; text-decoration: none; box-shadow: 0 5px 0 #0f172a40; }
+.skill .go:hover { translate: 0 -2px; box-shadow: 0 7px 0 #0f172a40; }
+.end { padding: 4.5rem 0 5.5rem; text-align: center; }
+code { font-size: 0.92em; }
+.install { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.install h3 { margin-bottom: 0.6rem; font-size: 1.3rem; }
+.install pre { margin: 0; overflow-x: auto; padding: 1rem 1.2rem; border-radius: 12px; background: var(--ink); color: #fbf6ea; font-size: 0.95rem; line-height: 1.6; }
+.install + .note { max-width: 44rem; margin: 1.4rem auto 0; text-align: center; text-wrap: balance; }
+@media (max-width: 52rem) { .install { grid-template-columns: minmax(0, 1fr); } }
+.skill h2 { text-align: center; font-size: clamp(1.9rem, 3.8vw, 2.7rem); }
+.skill h3 { font-size: 1.45rem; }
+/* The parts of the page. A tint over the whole width sets every second one apart. */
+.band { position: relative; padding: 4.5rem 0; }
+.band:nth-of-type(even)::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--band); }
+.band > h2 + * { margin-top: 2.2rem; }
+.uses, .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.uses { gap: 1rem; }
+.uses li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem; line-height: 1.35; text-align: center; text-wrap: balance; display: grid; place-content: center; }
+.uses li:last-child { background: var(--soft); border-color: transparent; }
+.steps { counter-reset: step; list-style: none; margin-bottom: 0; padding: 0; gap: 2.2rem 2.4rem; }
+.steps li { counter-increment: step; position: relative; padding-left: 3.6rem; line-height: 1.4; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: -0.2rem; width: 2.6rem; height: 2.6rem; display: grid; place-items: center; border-radius: 50%; background: var(--hot); font-weight: 800; font-size: 1.3rem; }
+.note:not(.side *) { margin: 2.2rem auto 0; text-align: center; text-wrap: balance; color: var(--muted); max-width: 48rem; }
+/* One row for each point: the words, and beside them the bad and the good example. */
+.item { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 9fr); gap: 2.8rem; align-items: center; padding: 2.6rem 0; }
+.item + .item { border-top: 1px solid var(--line); }
+.item:first-of-type { padding-top: 0; }
+.item:last-of-type { padding-bottom: 0; }
+.item h3 b { display: block; margin-bottom: 0.3rem; font-size: 1.9rem; color: var(--hot); }
+.words > :not(h3) { margin-top: 0.8rem; }
+.words > ul { padding-left: 1.2rem; list-style: disc; }
+.words > ol { margin-bottom: 0; padding-left: 1.4rem; }
+.words > :first-child { margin-top: 0; }
+/* What somebody says who has the problem. */
+.words > .fixes { margin-top: 0.4rem; font-size: 1rem; line-height: 1.35; color: var(--muted); }
+.fixes b { font-weight: 500; }
+.fixes p { display: inline; font-style: italic; }
+.ask b { color: var(--teal); }
+.ask p { display: inline; }
+.skill .pair { gap: 1rem; margin-top: 0; }
+/* A table needs the room, so its two examples stand on top of each other. */
+.item:has(> .words > table) { grid-template-columns: minmax(0, 8fr) minmax(0, 6fr); }
+.item:has(> .words > table) .pair { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 75rem) { .item .pair:has(.page table) { grid-template-columns: minmax(0, 1fr); } }
+/* A part that has only one example has it under its words. */
+.item:not(:has(h3)) { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
+.item:not(:has(h3)) .words { max-width: 44rem; margin-inline: auto; }
+.words > p:only-child { text-align: center; }
+/* Words without an example stand in the middle. */
+.item:not(:has(> .pair)) { grid-template-columns: minmax(0, 44rem); justify-content: center; }
+/* The two sides have the colours and the marks of the cards. */
+.side { min-width: 0; padding: 1rem 1.1rem 1.2rem; border-radius: 16px; background: var(--wrong); }
+.side.good { background: var(--right); }
+.side > strong { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.8rem; font-weight: 800; color: var(--red); }
+.side.good > strong { color: #0f665e; }
+.side > strong::before { content: ""; width: 1.4rem; height: 1.4rem; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="%23dc2626"/><path d="M12 12 L28 28 M28 12 L12 28" stroke="white" stroke-width="6" stroke-linecap="round"/></svg>'); }
+.side.good > strong::before { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="%230f766e"/><path d="M10 21 L17 28 L30 13" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>'); }
+.side p { line-height: 1.4; }
+.side p + p, .side p + table { margin-top: 0.6rem; }
+.drawn { background: var(--card); border-radius: 10px; padding: 0.7rem 0.8rem; }
+.drawn svg { display: block; width: 100%; max-width: 24rem; margin-inline: auto; }
+.drawn + * { margin-top: 0.8rem; }
+/* A message, an email, a page and a note. */
+.message { display: flex; align-items: end; gap: 0.7rem; }
+.message > svg { flex: none; width: 3.4rem; }
+.message > div { padding: 0.7rem 1rem; border: 2px solid var(--ink); border-radius: 16px 16px 16px 3px; background: #fff; }
+.email { border: 2px solid var(--ink); border-radius: 10px; background: #fff; overflow: hidden; }
+.email > i { display: block; height: 2.3rem; border-bottom: 2px solid var(--ink); background: #e6ecf2 url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 37" fill="none" stroke="%230f172a" stroke-width="2.4" stroke-linejoin="round"><path d="M14 10h26v18h-26zM14 10l13 11l13-11" fill="white"/><path d="M52 15h54M52 24h34" stroke="%23a9b4bf" stroke-width="5" stroke-linecap="round"/></svg>') left / auto 100% no-repeat; }
+.email > div { padding: 0.8rem 1rem 1rem; }
+.page { padding: 1.1rem 1.9rem 1.3rem 1.2rem; border: 2px solid var(--ink); border-radius: 3px; background: linear-gradient(225deg, transparent 1.1rem, #fff 0) no-repeat; clip-path: polygon(0 0, calc(100% - 1.5rem) 0, 100% 1.5rem, 100% 100%, 0 100%); position: relative; }
+.page::after { content: ""; position: absolute; top: -2px; right: -2px; width: 1.5rem; height: 1.5rem; border: 2px solid var(--ink); border-width: 0 0 2px 2px; background: linear-gradient(45deg, #cfd6de 50%, var(--ink) 50% calc(50% + 2px), transparent 0); }
+.side .note { padding: 1.5rem 1.1rem 1.2rem; background: #ffec99 linear-gradient(#0f172a14, #0f172a14) top / 100% 0.7rem no-repeat; box-shadow: 0 8px 14px -8px #0f172a66; font-weight: 600; }
+.page td { white-space: nowrap; }
+.page :is(th, td) { padding-right: 0.5rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.7rem 0.45rem 0; border-bottom: 1px solid var(--line); }
+.side tr:last-child td { border-bottom: 0; }
+/* The media. The pictures, the words and the examples of two neighbours start on one line. */
+.media { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
+@media (min-width: 70.01rem) {
+  /* One that would stand alone in the last row is as wide as the row. */
+  .medium:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+}
+@media (max-width: 70rem) {
+  .media { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* The last of an odd number is as wide as the row. */
+  .medium:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+.medium { display: grid; grid-row: span 4; grid-template-rows: subgrid; gap: 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.2rem 1.4rem 1.4rem; }
+.medium .sketch { display: grid; place-items: center; height: 11rem; }
+.medium .sketch svg { height: 9rem; width: auto; }
+.medium .words { padding: 1.2rem 0 1.4rem; }
+.medium h3 { text-align: center; }
+.medium h3 + p { margin-top: 0.4rem; text-align: center; text-wrap: balance; color: var(--muted); }
+.medium .pair { grid-row: span 2; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; gap: 0.7rem; }
+.medium .side { padding: 0.8rem 1rem 0.9rem; border-radius: 12px; }
+.medium .side > strong { margin-bottom: 0.3rem; }
+.check { columns: 2; column-gap: 2.5rem; padding: 1.8rem 2rem; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+.check li { position: relative; break-inside: avoid; padding: 0.45rem 0 0.45rem 2.1rem; line-height: 1.35; }
+.check li::before { content: ""; position: absolute; left: 0; top: 0.6rem; width: 1.1rem; height: 1.1rem; border: 2px solid var(--teal); border-radius: 5px; }
+/* The robot blinks, and what it makes appears mark by mark, once. */
+@media (prefers-reduced-motion: no-preference) {
+  .opening .made > * { transform-box: fill-box; transform-origin: left; animation: made 0.6s ease-out backwards; animation-delay: calc(0.5s + var(--nth, 0) * 0.25s); }
+  .opening .made > :nth-child(2) { --nth: 1; }
+  .opening .made > :nth-child(3) { --nth: 2; }
+  .opening .made > :nth-child(4) { --nth: 3; }
+  .opening .made > :nth-child(5) { --nth: 4; }
+  @keyframes made { from { transform: scaleX(0); } }
+}
+del { color: #6b7280; }
+ins { background: var(--keep); text-decoration: none; padding: 0 0.25rem; border-radius: 4px; }
+@media (max-width: 52rem) {
+  .stack, .stack tbody, .stack tr, .stack td { display: block; }
+  .stack tr:first-child { display: none; }
+  .stack tr { padding: 0.8rem 1rem; border-bottom: 1px solid var(--line); }
+  .stack td { padding: 0.15rem 0; border: 0; }
+  .hero { padding-bottom: 1rem; }
+  .opening { width: 20rem; max-width: 100%; }
+  .band { padding: 3.2rem 0; }
+  .item { gap: 1.2rem; padding: 2.2rem 0; }
+  .uses, .steps, .skill .pair, .media, .skill .item, .item:has(> .words > table) { grid-template-columns: minmax(0, 1fr); }
+  .uses { gap: 0.7rem; }
+  .uses li { padding: 0.9rem 1.1rem; }
+  .steps { gap: 1.4rem; }
+  .medium { padding: 1rem; }
+  .check { columns: 1; padding: 1.1rem 1.2rem; }
+  .end { padding: 3rem 0 4rem; }
+}
+@media (max-width: 23rem) { .page table { font-size: 0.85rem; } .page { padding-inline: 0.8rem 1.2rem; } }

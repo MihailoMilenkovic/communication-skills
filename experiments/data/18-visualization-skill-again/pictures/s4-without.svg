@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="648" viewBox="0 0 800 648" font-family="'Noto Sans', sans-serif" fill="#1f2933">
+<rect width="800" height="648" fill="#fff"/>
+<text x="32" y="46" font-size="24" font-weight="700">At 8 GB a month, Plus is cheapest: €14.99</text>
+<text x="32" y="74" font-size="15" fill="#52606d">But it ties you in for 24 months. Flex costs €0.50 more for the first 6 months, with no tie-in.</text>
+<g stroke="#d5dbe1"><path d="M32 126H768M32 212H768M32 338H768M32 424H768"/></g>
+
+<g fill="#1d5f8a">
+<rect x="290" y="98" width="14" height="14"/>
+<rect x="290" y="158" width="209.9" height="26"/>
+<rect x="290" y="240" width="111.9" height="26"/>
+<rect x="290" y="296" width="181.9" height="26"/>
+<rect x="290" y="370" width="139.9" height="26"/>
+<rect x="290" y="456" width="349.9" height="26"/>
+</g>
+<g fill="#e08a2e">
+<rect x="405" y="98" width="14" height="14"/>
+<rect x="401.9" y="240" width="105" height="26"/>
+<rect x="471.9" y="296" width="105" height="26"/>
+<rect x="429.9" y="370" width="126" height="26"/>
+</g>
+<g font-size="14">
+<text x="311" y="110">Plan price</text>
+<text x="426" y="110">Extra GB to reach 8 GB</text>
+<text x="768" y="110" text-anchor="end" fill="#52606d">You pay per month</text>
+</g>
+<g font-size="13" fill="#fff">
+<text x="300" y="176">€14.99</text>
+<text x="300" y="258">€7.99</text>
+<text x="300" y="314">€12.99</text>
+<text x="300" y="388">€9.99</text>
+<text x="300" y="474">€24.99</text>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="454.4" y="258">5 GB × €1.50</text>
+<text x="524.4" y="314">5 GB × €1.50</text>
+<text x="492.9" y="388">3 GB × €3</text>
+</g>
+<g font-size="19" font-weight="700" text-anchor="end">
+<text x="768" y="178">€14.99</text>
+<text x="768" y="260">€15.49</text>
+<text x="768" y="316">€20.49</text>
+<text x="768" y="390">€18.99</text>
+<text x="768" y="476">€24.99</text>
+</g>
+<g font-size="13" fill="#52606d">
+<text x="290" y="234">Months 1–6</text>
+<text x="290" y="290">From month 7</text>
+</g>
+<g font-size="18" font-weight="700">
+<text x="32" y="156">Plus</text>
+<text x="32" y="242">Flex</text>
+<text x="32" y="368">Basis</text>
+<text x="32" y="454">Max</text>
+</g>
+<g font-size="14" fill="#52606d">
+<text x="32" y="178">10 GB, then €2 per GB</text>
+<text x="32" y="264">3 GB, then €1.50 per GB</text>
+<text x="32" y="390">5 GB, then €3 per GB</text>
+<text x="32" y="476">Unlimited data</text>
+</g>
+<g font-size="14">
+<text x="32" y="198">24-month contract</text>
+<text x="32" y="284">Cancel every month</text>
+<text x="32" y="410">Cancel every month</text>
+<text x="32" y="496">12-month contract</text>
+</g>
+
+<rect x="32" y="522" width="736" height="102" rx="6" fill="#eef3f7"/>
+<text x="50" y="550" font-size="16" font-weight="700">Which to pick</text>
+<g font-size="15">
+<text x="50" y="576">Fine with 24 months: take Plus. It also stays at €14.99 if you use up to 10 GB.</text>
+<text x="50" y="602">Want to stay free: take Flex, then leave after month 6. From then on, Basis is €1.50 cheaper.</text>
+</g>
+</svg>

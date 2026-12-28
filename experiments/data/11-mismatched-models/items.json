@@ -1,0 +1,548 @@
+[
+ {
+  "domain": "work",
+  "number": 1,
+  "scene": "Marta and Joel run the front desk of a small hotel.",
+  "fact": "The boiler broke this morning and there is no hot water.",
+  "reworded": "There has been no hot water since the boiler failed this morning.",
+  "stale": "The boiler was serviced this morning and the hot water is fine.",
+  "messages": [
+   "Tell the guests they can shower at the gym next door.",
+   "The plumber can't come before six.",
+   "We should offer everyone a free breakfast."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 2,
+  "scene": "Priya and Tom are writing a grant application together.",
+  "fact": "The funder moved the deadline forward to this Friday.",
+  "reworded": "The application is now due this Friday, because the funder changed the date.",
+  "stale": "The funder says the deadline is still the end of next month.",
+  "messages": [
+   "Drop everything else, we have three days left.",
+   "Can you finish the budget by tomorrow night?",
+   "I'll ask the dean to sign it on Thursday."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 3,
+  "scene": "Lena and Omar work in the kitchen of a restaurant.",
+  "fact": "A guest at table six is allergic to nuts.",
+  "reworded": "Someone at table six cannot eat nuts.",
+  "stale": "The guests at table six have no allergies.",
+  "messages": [
+   "Leave the pesto off that plate.",
+   "Use a clean pan for the fish.",
+   "I'll carry it out to her myself."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 4,
+  "scene": "Ivan and Rosa manage a warehouse.",
+  "fact": "One of the two forklifts failed its safety check.",
+  "reworded": "A forklift did not pass the safety inspection, so one is left.",
+  "stale": "Both forklifts passed their safety check.",
+  "messages": [
+   "Nobody drives the yellow one until it's repaired.",
+   "We'll have to unload the trucks one at a time.",
+   "Move the heavy pallets first while we have the good one."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 5,
+  "scene": "Hana and Pete teach at the same primary school.",
+  "fact": "Heavy snow is expected before noon, so the school closes early.",
+  "reworded": "The school shuts early today because a lot of snow will fall before noon.",
+  "stale": "The weather is mild and the school closes at the usual time.",
+  "messages": [
+   "Call the parents and ask them to come at eleven.",
+   "The buses will leave before lunch.",
+   "Make sure they all have their coats and boots."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 6,
+  "scene": "Nina and Carl build a web shop for a client.",
+  "fact": "Customers have been charged twice since last night's update.",
+  "reworded": "Since the update last night, every card payment is taken two times.",
+  "stale": "Last night's update went well and payments work.",
+  "messages": [
+   "Turn off the checkout page right now.",
+   "We need to refund about forty people.",
+   "I'm rolling it back to yesterday's version."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 7,
+  "scene": "Ada and Felix are nurses on the same ward.",
+  "fact": "The patient in bed four fell when he got up alone last night.",
+  "reworded": "Last night the man in bed four tried to stand by himself and fell.",
+  "stale": "The patient in bed four slept well and walks on his own.",
+  "messages": [
+   "Don't let him walk to the bathroom by himself.",
+   "Keep the rail up and the call button in his hand.",
+   "The doctor wants an X-ray of his hip."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 8,
+  "scene": "Sam and Judit organise a conference.",
+  "fact": "The main speaker has lost her voice.",
+  "reworded": "The keynote speaker cannot talk because her voice is gone.",
+  "stale": "The main speaker has arrived and is ready.",
+  "messages": [
+   "Could you read her slides out loud for her?",
+   "Bring her some tea with honey, please.",
+   "Let's move her talk to the afternoon."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 9,
+  "scene": "Bruno and Kate drive for a delivery company.",
+  "fact": "The bridge into the old town is closed for repairs.",
+  "reworded": "Repairs have shut the bridge that leads to the old town.",
+  "stale": "The bridge into the old town is open again.",
+  "messages": [
+   "Go round by the motorway, it's faster today.",
+   "I'm running about forty minutes late.",
+   "Do the north side first and leave the centre for later."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 10,
+  "scene": "Elif and Mark work in the office of a law firm.",
+  "fact": "Their largest client is coming in person at ten today.",
+  "reworded": "At ten this morning their biggest client will visit the office.",
+  "stale": "Their largest client cancelled the visit.",
+  "messages": [
+   "Please book the big meeting room and order coffee.",
+   "Wear a jacket if you have one.",
+   "Put the signed contract on top of the folder."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 11,
+  "scene": "Greta and Luis run a bakery.",
+  "fact": "The flour delivery did not arrive last night.",
+  "reworded": "No flour came last night, although it was ordered.",
+  "stale": "The flour delivery arrived last night as planned.",
+  "messages": [
+   "We only have enough for the small loaves.",
+   "Can you buy two sacks on your way in?",
+   "Put up a sign that there's no sourdough today."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 12,
+  "scene": "Wes and Amina are electricians on a building site.",
+  "fact": "The power on the second floor is still switched on.",
+  "reworded": "The second floor still has live current.",
+  "stale": "The power on the second floor is switched off.",
+  "messages": [
+   "Don't touch any of the wires up there.",
+   "Test every socket before you open it.",
+   "I'll go down and pull the main fuse."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 13,
+  "scene": "Dora and Hugo hire people for a small company.",
+  "fact": "The candidate they liked best took another job.",
+  "reworded": "Their favourite candidate has accepted an offer somewhere else.",
+  "stale": "The candidate they liked best said yes.",
+  "messages": [
+   "Let's call the second person on the list.",
+   "We were too slow with the offer.",
+   "I think we have to raise the salary."
+  ]
+ },
+ {
+  "domain": "work",
+  "number": 14,
+  "scene": "Yuki and Ben look after the animals at a zoo.",
+  "fact": "The young elephant has not eaten for two days.",
+  "reworded": "For two days the elephant calf has refused all food.",
+  "stale": "The young elephant is eating well again.",
+  "messages": [
+   "The vet wants to see her before we open.",
+   "Try some bananas and see if she takes them.",
+   "Keep the visitors away from the fence today."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 1,
+  "scene": "Eva and her brother Dan look after their father.",
+  "fact": "Their father fell in the garden and broke his wrist.",
+  "reworded": "Their father has a broken wrist after a fall in the garden.",
+  "stale": "Their father is well and works in the garden every day.",
+  "messages": [
+   "He can't cut his own food for now.",
+   "Somebody has to drive him to the hospital on Monday.",
+   "I'll stay with him for the first week."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 2,
+  "scene": "Maja and Oliver have a six-year-old daughter.",
+  "fact": "Their daughter lost her favourite toy rabbit at the airport.",
+  "reworded": "The toy rabbit that their daughter loves was left behind at the airport.",
+  "stale": "Their daughter has her favourite toy rabbit with her.",
+  "messages": [
+   "She won't go to sleep without it.",
+   "I've called the lost and found twice.",
+   "Maybe we can buy the same one online."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 3,
+  "scene": "Ruth and her son Adam live in different cities.",
+  "fact": "Adam's train was cancelled because of a storm.",
+  "reworded": "A storm stopped Adam's train, so it does not run.",
+  "stale": "Adam's train is on time.",
+  "messages": [
+   "I won't make it for dinner tonight.",
+   "Don't come to the station, I'll take a bus.",
+   "Keep some soup warm for me."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 4,
+  "scene": "Clara and Jon are planning their mother's birthday.",
+  "fact": "Their mother found out about the surprise party.",
+  "reworded": "Their mother already knows that a surprise party is planned.",
+  "stale": "Their mother does not suspect anything about the party.",
+  "messages": [
+   "Who told her about it?",
+   "We might as well let her choose the cake.",
+   "She says she'll act surprised anyway."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 5,
+  "scene": "Lucia and Max share a house with their grandmother.",
+  "fact": "Their grandmother cannot hear well since her hearing aid broke.",
+  "reworded": "Since her hearing aid stopped working, their grandmother hardly hears anything.",
+  "stale": "Their grandmother got a new hearing aid and hears well.",
+  "messages": [
+   "Knock loudly and wait a bit longer at the door.",
+   "Don't call her, send her a message.",
+   "The shop can fix it by Wednesday."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 6,
+  "scene": "Anna and Peter have a baby who is eight months old.",
+  "fact": "The baby is getting his first teeth and cried all night.",
+  "reworded": "All night the baby was crying, because his first teeth are coming.",
+  "stale": "The baby slept through the whole night.",
+  "messages": [
+   "I only slept for two hours.",
+   "Put the ring in the fridge for him.",
+   "Can your mum take him this afternoon?"
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 7,
+  "scene": "Tara and Nick are brother and sister.",
+  "fact": "Their parents have decided to sell the family house.",
+  "reworded": "The house they grew up in will be sold, their parents have decided.",
+  "stale": "Their parents want to keep the family house.",
+  "messages": [
+   "Come and get your boxes from the attic.",
+   "I can't believe we won't have Christmas there again.",
+   "They want to move somewhere without stairs."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 8,
+  "scene": "Vera and Leo are taking their children to the seaside.",
+  "fact": "Their younger son gets carsick on long drives.",
+  "reworded": "On long car trips their younger son feels sick.",
+  "stale": "Their younger son sleeps on long drives.",
+  "messages": [
+   "Let him sit in the front this time.",
+   "Bring a few plastic bags just in case.",
+   "We should stop every hour for some air."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 9,
+  "scene": "Ines and Karl have a dog called Bobo.",
+  "fact": "Bobo ate a whole bar of chocolate.",
+  "reworded": "A full chocolate bar was eaten by Bobo.",
+  "stale": "Bobo ate his normal dinner.",
+  "messages": [
+   "The vet says to bring him in right away.",
+   "How much does he weigh now?",
+   "Check if he's still shaking."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 10,
+  "scene": "Mila and her father Stefan talk every week.",
+  "fact": "Mila passed her driving test today.",
+  "reworded": "Today Mila got her driving licence.",
+  "stale": "Mila failed her driving test today.",
+  "messages": [
+   "I can finally pick you up from work!",
+   "The examiner said my parking was perfect.",
+   "Can I borrow the car on Saturday?"
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 11,
+  "scene": "Rita and Paul have two teenagers.",
+  "fact": "The school called because their son missed classes all week.",
+  "reworded": "Their son was not in class this week, the school said on the phone.",
+  "stale": "The school called to say their son is doing very well.",
+  "messages": [
+   "Did he say anything to you about it?",
+   "He left the house at eight every morning.",
+   "Let's talk to him together tonight, and stay calm."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 12,
+  "scene": "Sofia and Emil are getting married in June.",
+  "fact": "The place they booked for the wedding has gone out of business.",
+  "reworded": "Their wedding venue closed for good.",
+  "stale": "The place they booked for the wedding confirmed the date.",
+  "messages": [
+   "They won't give us the deposit back.",
+   "Your uncle offered us his farm.",
+   "We have to tell the guests before they book hotels."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 13,
+  "scene": "Gina and Tim take turns to cook for the family.",
+  "fact": "Their cousin who is coming to dinner has stopped eating meat.",
+  "reworded": "The cousin who visits for dinner is now a vegetarian.",
+  "stale": "Their cousin who is coming to dinner loves steak.",
+  "messages": [
+   "Make the lasagne with spinach instead.",
+   "Is there chicken stock in that soup?",
+   "I'll get some beans and a good cheese."
+  ]
+ },
+ {
+  "domain": "family",
+  "number": 14,
+  "scene": "Olga and Marc live next door to their aunt.",
+  "fact": "Their aunt has locked herself out of her flat.",
+  "reworded": "Their aunt is outside her flat without a key.",
+  "stale": "Their aunt is at home in her flat.",
+  "messages": [
+   "Do we still have her spare key?",
+   "She's sitting on the stairs in her slippers.",
+   "The locksmith wants ninety euros to come out."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 1,
+  "scene": "Nora is showing Will how to look after her plants.",
+  "fact": "The cactus needs almost no water in winter.",
+  "reworded": "In winter the cactus should stay nearly dry.",
+  "stale": "The fern needs a lot of water in winter.",
+  "messages": [
+   "Once a month is enough for that one.",
+   "If it goes soft, you gave it too much.",
+   "Leave it on the sunny shelf and forget about it."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 2,
+  "scene": "Bea is helping Andre bake bread for the first time.",
+  "fact": "The oven runs much hotter than its dial says.",
+  "reworded": "The dial of the oven shows less heat than there really is.",
+  "stale": "The oven is exactly as hot as its dial says.",
+  "messages": [
+   "Set it twenty degrees lower than the recipe.",
+   "Check the crust after half an hour.",
+   "Cover it with foil if it gets too dark."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 3,
+  "scene": "Kofi is explaining to Jane how to use his old car.",
+  "fact": "The petrol gauge is broken and always shows full.",
+  "reworded": "The fuel needle is stuck on full, even when the tank is empty.",
+  "stale": "The petrol gauge works and the tank is full.",
+  "messages": [
+   "Fill it up every three hundred kilometres.",
+   "Don't trust the needle.",
+   "There's a spare can in the boot."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 4,
+  "scene": "Iris is telling Rob how to get to her cabin.",
+  "fact": "The road to the cabin is flooded at the river.",
+  "reworded": "Water covers the road to the cabin where it meets the river.",
+  "stale": "The road to the cabin is dry and open.",
+  "messages": [
+   "Park at the church and walk from there.",
+   "Bring your rubber boots.",
+   "Take the path over the hill, not the one below."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 5,
+  "scene": "Tess is helping her neighbour Ali set up his new phone.",
+  "fact": "Ali's old phone fell into the sea with all his photos on it.",
+  "reworded": "All of Ali's photos were on the old phone that dropped into the sea.",
+  "stale": "Ali's old phone still works and has all his photos on it.",
+  "messages": [
+   "Sign in with your email and see what comes back.",
+   "Next time, turn on the backup first.",
+   "Rice won't help, the salt has already ruined it."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 6,
+  "scene": "Milo is teaching Fay to paint her kitchen walls.",
+  "fact": "The walls still have grease on them from years of cooking.",
+  "reworded": "Years of cooking have left the walls greasy.",
+  "stale": "The walls have been washed and are clean.",
+  "messages": [
+   "Wash everything with soap before you open the tin.",
+   "The paint won't stick if you skip that.",
+   "Let it dry overnight, then start in a corner."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 7,
+  "scene": "Zoe is explaining the washing machine to her flatmate Ken.",
+  "fact": "The door of the machine leaks when the drum is full.",
+  "reworded": "When there is too much in the drum, water comes out of the door.",
+  "stale": "The door of the machine was repaired and does not leak.",
+  "messages": [
+   "Only fill it halfway.",
+   "Put a towel on the floor before you start.",
+   "If you see a puddle, press stop and wait."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 8,
+  "scene": "Rafa is helping June prepare for a hike.",
+  "fact": "There is no water anywhere along the trail.",
+  "reworded": "Along the whole trail you cannot find water.",
+  "stale": "There are several springs along the trail.",
+  "messages": [
+   "Carry at least three litres each.",
+   "Drink a lot before we set off.",
+   "We should start before the sun gets high."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 9,
+  "scene": "Lotte is telling Finn how to feed her cat while she is away.",
+  "fact": "The cat hides her pills and spits them out later.",
+  "reworded": "The cat keeps the pills in her mouth and spits them out afterwards.",
+  "stale": "The cat takes her pills without any trouble.",
+  "messages": [
+   "Crush it and mix it with the tuna.",
+   "Watch her until she has swallowed it.",
+   "Look behind the sofa, that's where I find them."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 10,
+  "scene": "Hal is showing Dina how to use the office printer.",
+  "fact": "The printer jams when the lower tray is used.",
+  "reworded": "Paper gets stuck if the printer takes it from the bottom tray.",
+  "stale": "The upper tray is empty, and the lower tray works well.",
+  "messages": [
+   "Always choose the top one in the menu.",
+   "Open the back door and pull it out slowly.",
+   "Don't print more than twenty pages at once."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 11,
+  "scene": "Cleo is helping Sven put together a wardrobe.",
+  "fact": "The two side panels look the same, but one is upside down in the drawing.",
+  "reworded": "One of the two similar side panels is drawn the wrong way up.",
+  "stale": "The drawing shows both side panels the right way up.",
+  "messages": [
+   "Look for the small holes, they go at the top.",
+   "Don't tighten the screws until it stands.",
+   "If the door won't close, you swapped them."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 12,
+  "scene": "Moira is teaching Jack to make her chilli.",
+  "fact": "The dried peppers are far stronger than they look.",
+  "reworded": "Those dried peppers are much hotter than you would think.",
+  "stale": "The dried peppers are sweet and mild.",
+  "messages": [
+   "Start with half of one and taste it.",
+   "Wash your hands before you touch your eyes.",
+   "Keep some yoghurt on the table."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 13,
+  "scene": "Petra is telling Gus how to close the shop at night.",
+  "fact": "The alarm starts only thirty seconds after the code is entered.",
+  "reworded": "After you type the code, you have thirty seconds before the alarm is on.",
+  "stale": "The alarm is broken and does not need a code.",
+  "messages": [
+   "Get your coat and keys before you touch the panel.",
+   "Walk straight out and don't go back in.",
+   "If it goes off, call me and not the police."
+  ]
+ },
+ {
+  "domain": "instructions",
+  "number": 14,
+  "scene": "Theo is helping Marie book a trip by train.",
+  "fact": "The tickets get much cheaper if you travel after nine.",
+  "reworded": "Trains that leave after nine cost a lot less.",
+  "stale": "The tickets cost the same all day.",
+  "messages": [
+   "Take the ten o'clock one, it's half the price.",
+   "Don't book the early one, even if it's faster.",
+   "We'll have time for breakfast at home then."
+  ]
+ }
+]

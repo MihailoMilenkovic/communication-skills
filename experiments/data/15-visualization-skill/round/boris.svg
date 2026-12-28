@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="750" viewBox="0 0 1060 750" font-family="&quot;Noto Sans&quot;, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4A4F57"/>
+    </marker>
+    <marker id="arrow-old" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#C2661A"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1060" height="750" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="600" fill="#1F2328">Search is the only piece that goes away in June</text>
+  <text x="40" y="68" font-size="14" fill="#5A6170">Solid boxes: our services and stores. Dashed grey: not ours. Orange: old, goes away in June.</text>
+
+  <g transform="translate(0,70)">
+    <!-- arrows -->
+    <g fill="none" stroke="#4A4F57" stroke-width="1.8" marker-end="url(#arrow)">
+      <path d="M240,193 H300"/>
+      <path d="M240,333 H270 V212 H300"/>
+      <path d="M140,366 V440" stroke="#C2661A" marker-end="url(#arrow-old)"/>
+      <path d="M340,226 V440"/>
+      <path d="M400,160 V106"/>
+      <path d="M500,193 H560" stroke-dasharray="6,4"/>
+      <path d="M460,226 V333 H560"/>
+      <path d="M760,333 H820"/>
+      <path d="M860,366 V473 H500"/>
+      <path d="M960,366 V580"/>
+      <path d="M400,506 V580"/>
+    </g>
+    <path d="M240,473 H300" fill="none" stroke="#C2661A" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrow-old)"/>
+
+    <!-- edge labels -->
+    <text x="412" y="137" font-size="13" fill="#4A4F57">sessions</text>
+    <text x="412" y="548" font-size="13" fill="#4A4F57">nightly job</text>
+    <text x="140" y="532" font-size="13" fill="#C2661A" text-anchor="middle">old, goes away in June</text>
+
+    <!-- our services -->
+    <g stroke="#3B5B7A" stroke-width="1.5" fill="#E8EEF5">
+      <rect x="40" y="160" width="200" height="66" rx="6"/>
+      <rect x="40" y="300" width="200" height="66" rx="6"/>
+      <rect x="300" y="160" width="200" height="66" rx="6"/>
+      <rect x="560" y="300" width="200" height="66" rx="6"/>
+      <rect x="820" y="300" width="200" height="66" rx="6"/>
+    </g>
+    <rect x="40" y="440" width="200" height="66" rx="6" fill="#FDF1E6" stroke="#C2661A" stroke-width="1.5"/>
+
+    <!-- stores -->
+    <g stroke="#5A6170" stroke-width="1.5" fill="#F3F4F6">
+      <rect x="300" y="40" width="200" height="66" rx="6"/>
+      <rect x="300" y="440" width="200" height="66" rx="6"/>
+      <rect x="300" y="580" width="200" height="66" rx="6"/>
+    </g>
+
+    <!-- not ours -->
+    <g stroke="#8A8F98" stroke-width="1.5" stroke-dasharray="6,4" fill="#FFFFFF">
+      <rect x="560" y="160" width="200" height="66" rx="6"/>
+      <rect x="820" y="580" width="200" height="66" rx="6"/>
+    </g>
+
+    <!-- box labels -->
+    <g text-anchor="middle">
+      <text x="140" y="190" font-size="16" font-weight="600" fill="#1F2328">web app</text>
+      <text x="140" y="210" font-size="12" fill="#5A6170">client</text>
+
+      <text x="140" y="330" font-size="16" font-weight="600" fill="#1F2328">mobile app</text>
+      <text x="140" y="350" font-size="12" fill="#5A6170">client</text>
+
+      <text x="400" y="190" font-size="16" font-weight="600" fill="#1F2328">api</text>
+      <text x="400" y="210" font-size="12" fill="#5A6170">service</text>
+
+      <text x="660" y="330" font-size="16" font-weight="600" fill="#1F2328">queue</text>
+      <text x="660" y="350" font-size="12" fill="#5A6170">queue</text>
+
+      <text x="920" y="330" font-size="16" font-weight="600" fill="#1F2328">worker</text>
+      <text x="920" y="350" font-size="12" fill="#5A6170">service</text>
+
+      <text x="140" y="470" font-size="16" font-weight="600" fill="#1F2328">search service</text>
+      <text x="140" y="490" font-size="12" fill="#C2661A">service, old</text>
+
+      <text x="400" y="70" font-size="16" font-weight="600" fill="#1F2328">redis</text>
+      <text x="400" y="90" font-size="12" fill="#5A6170">sessions store</text>
+
+      <text x="400" y="470" font-size="16" font-weight="600" fill="#1F2328">postgres</text>
+      <text x="400" y="490" font-size="12" fill="#5A6170">database</text>
+
+      <text x="400" y="610" font-size="16" font-weight="600" fill="#1F2328">backup bucket</text>
+      <text x="400" y="630" font-size="12" fill="#5A6170">storage</text>
+
+      <text x="660" y="190" font-size="16" font-weight="600" fill="#1F2328">stripe</text>
+      <text x="660" y="210" font-size="12" fill="#5A6170">not ours</text>
+
+      <text x="920" y="610" font-size="16" font-weight="600" fill="#1F2328">mail provider</text>
+      <text x="920" y="630" font-size="12" fill="#5A6170">not ours</text>
+    </g>
+  </g>
+</svg>

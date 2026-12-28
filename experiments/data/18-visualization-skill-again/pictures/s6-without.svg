@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 1050" width="1260" height="1050" font-family="'Noto Sans', sans-serif" font-size="20" fill="#1d2329">
+<title>Floor plan of the fair stand, 6 m by 4 m</title>
+<!-- scale: 160 px = 1 m; floor corner front left = (170, 830) -->
+<defs><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#e3e7eb"/><path d="M0 0V9" stroke="#8b96a1" stroke-width="2"/></pattern></defs>
+<rect width="1260" height="1050" fill="#fff"/>
+<text x="60" y="52" font-size="30" font-weight="700">Fair stand, floor plan seen from above</text>
+<text x="60" y="86">All measurements in metres</text>
+<text x="1200" y="86" font-size="24" font-weight="700" text-anchor="end" fill="#b3261e">Nothing may be higher than 2.5 m</text>
+
+<rect x="170" y="190" width="960" height="640" fill="#f6f7f8"/>
+
+<!-- extension lines -->
+<path fill="none" stroke="#a3acb5" stroke-width="1" d="M170 830V966M330 750V921M570 750V921M650 750V921M970 750V921M1130 830V966
+M170 190V129M410 190V129M650 190V129M890 190V129M1130 190V129
+M170 830H49M330 750H109M330 590H109M170 190H49
+M1130 830H1201M970 750H1201M970 654H1201M1130 430H1201M1130 190H1201"/>
+<!-- dimension lines -->
+<path fill="none" stroke="#1d2329" stroke-width="1.5" d="M170 140H1130M170 910H1130M170 955H1130M120 830V190M60 830V190M1190 830V190"/>
+<path fill="none" stroke="#1d2329" stroke-width="2.5" d="M164 146l12-12M404 146l12-12M644 146l12-12M884 146l12-12M1124 146l12-12
+M164 916l12-12M324 916l12-12M564 916l12-12M644 916l12-12M964 916l12-12M1124 916l12-12M164 961l12-12M1124 961l12-12
+M114 836l12-12M114 756l12-12M114 596l12-12M114 196l12-12M54 836l12-12M54 196l12-12
+M1184 836l12-12M1184 756l12-12M1184 660l12-12M1184 436l12-12M1184 196l12-12"/>
+<g text-anchor="middle">
+<text x="290" y="132">1.5</text><text x="530" y="132">1.5</text><text x="770" y="132">1.5</text><text x="1010" y="132">1.5</text>
+<text x="250" y="902">1</text><text x="450" y="902">1.5</text><text x="610" y="902">0.5</text><text x="810" y="902">2</text><text x="1050" y="902">1</text>
+<text x="650" y="947">6</text>
+</g>
+<g text-anchor="end"><text x="110" y="797">0.5</text><text x="110" y="677">1</text><text x="110" y="397">2.5</text><text x="50" y="517">4</text></g>
+<text x="1200" y="797">0.5</text><text x="1200" y="709">0.6</text><text x="1200" y="549">1.4</text><text x="1200" y="317">1.5</text>
+
+<!-- walls -->
+<path d="M154 830V174H1146V830H1130V190H170V830Z" fill="#3b444d"/>
+
+<!-- steel plate and machine -->
+<rect x="306" y="566" width="288" height="208" fill="url(#h)" stroke="#5c6772" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="450" y="552" text-anchor="middle">Steel plate under the machine</text>
+<rect x="330" y="590" width="240" height="160" fill="#f2c14e" stroke="#1d2329" stroke-width="2"/>
+<text x="450" y="664" font-size="24" font-weight="700" text-anchor="middle">Machine</text>
+<text x="450" y="694" font-size="22" text-anchor="middle">400 kg</text>
+
+<!-- counter -->
+<rect x="650" y="654" width="320" height="96" fill="#c5dcef" stroke="#1d2329" stroke-width="2"/>
+<text x="810" y="710" font-size="22" font-weight="700" text-anchor="middle">Counter</text>
+
+<!-- table and stools -->
+<g stroke="#1d2329" stroke-width="2" fill="#fff">
+<circle cx="576" cy="340" r="28"/><circle cx="724" cy="340" r="28"/><circle cx="576" cy="488" r="28"/><circle cx="724" cy="488" r="28"/>
+<circle cx="650" cy="414" r="64" fill="#c5dcef"/><path d="M638 414H662M650 402V426"/>
+</g>
+<g text-anchor="end">
+<text x="534" y="396" font-size="22" font-weight="700">Table with 4 stools</text>
+<text x="534" y="423">centre about 3 from the left,</text>
+<text x="534" y="449">2.6 from the front</text>
+</g>
+
+<!-- storage room -->
+<rect x="890" y="190" width="240" height="240" fill="#e6e0d4"/>
+<path d="M890 190H898V422H1130V430H890Z" fill="#3b444d"/>
+<rect x="889" y="246" width="10" height="128" fill="#fff" stroke="#1d2329" stroke-width="1.5"/>
+<text x="878" y="317" text-anchor="end">Door</text>
+<text x="1014" y="317" font-size="22" font-weight="700" text-anchor="middle">Storage room</text>
+
+<!-- screen and socket -->
+<rect x="410" y="190" width="240" height="11" fill="#1769aa"/>
+<text x="530" y="228" text-anchor="middle">Screen on the back wall</text>
+<circle cx="190" cy="210" r="14" fill="#fff" stroke="#b3261e" stroke-width="2.5"/>
+<circle cx="185" cy="210" r="2.5" fill="#b3261e"/><circle cx="195" cy="210" r="2.5" fill="#b3261e"/>
+<text x="212" y="217">Power socket</text>
+
+<text x="810" y="868" font-size="22" font-weight="700" text-anchor="middle">Front, open to the aisle</text>
+<text x="60" y="1004" font-size="18">Not specified, so do not measure these from the drawing: size of the steel plate, sizes of the table and stools,</text>
+<text x="60" y="1030" font-size="18">width and position of the door, mounting height of the screen.</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family='"Noto Sans", sans-serif'>
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <text x="24" y="36" font-size="20" font-weight="700" fill="#0f172a">Renovation timeline, weeks 1 to 13</text>
+
+  <!-- holiday column (week 7) -->
+  <rect x="572.31" y="84" width="55.38" height="406" fill="#f1f5f9"/>
+
+  <!-- week grid -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="240" y1="84" x2="240" y2="490"/>
+    <line x1="295.38" y1="84" x2="295.38" y2="490"/>
+    <line x1="350.77" y1="84" x2="350.77" y2="490"/>
+    <line x1="406.15" y1="84" x2="406.15" y2="490"/>
+    <line x1="461.54" y1="84" x2="461.54" y2="490"/>
+    <line x1="516.92" y1="84" x2="516.92" y2="490"/>
+    <line x1="572.31" y1="84" x2="572.31" y2="490"/>
+    <line x1="627.69" y1="84" x2="627.69" y2="490"/>
+    <line x1="683.08" y1="84" x2="683.08" y2="490"/>
+    <line x1="738.46" y1="84" x2="738.46" y2="490"/>
+    <line x1="793.85" y1="84" x2="793.85" y2="490"/>
+    <line x1="849.23" y1="84" x2="849.23" y2="490"/>
+    <line x1="904.62" y1="84" x2="904.62" y2="490"/>
+    <line x1="960" y1="84" x2="960" y2="490"/>
+  </g>
+
+  <!-- week header -->
+  <g font-size="12" fill="#64748b" text-anchor="middle">
+    <text x="267.69" y="76">1</text>
+    <text x="323.08" y="76">2</text>
+    <text x="378.46" y="76">3</text>
+    <text x="433.85" y="76">4</text>
+    <text x="489.23" y="76">5</text>
+    <text x="544.62" y="76">6</text>
+    <text x="600.00" y="76">7</text>
+    <text x="655.38" y="76">8</text>
+    <text x="710.77" y="76">9</text>
+    <text x="766.15" y="76">10</text>
+    <text x="821.54" y="76">11</text>
+    <text x="876.92" y="76">12</text>
+    <text x="932.31" y="76">13</text>
+  </g>
+  <text x="24" y="76" font-size="12" fill="#64748b">Week</text>
+
+  <!-- row separators -->
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="24" y1="90" x2="960" y2="90"/>
+    <line x1="24" y1="130" x2="960" y2="130"/>
+    <line x1="24" y1="170" x2="960" y2="170"/>
+    <line x1="24" y1="210" x2="960" y2="210"/>
+    <line x1="24" y1="250" x2="960" y2="250"/>
+    <line x1="24" y1="290" x2="960" y2="290"/>
+    <line x1="24" y1="330" x2="960" y2="330"/>
+    <line x1="24" y1="370" x2="960" y2="370"/>
+    <line x1="24" y1="410" x2="960" y2="410"/>
+    <line x1="24" y1="450" x2="960" y2="450"/>
+    <line x1="24" y1="490" x2="960" y2="490"/>
+  </g>
+
+  <!-- row labels -->
+  <g font-size="14" font-weight="600" fill="#0f172a">
+    <text x="24" y="115">Scaffold</text>
+    <text x="24" y="155">Roof</text>
+    <text x="24" y="195">Wiring</text>
+    <text x="24" y="227">Windows</text>
+    <text x="24" y="267">Holidays</text>
+    <text x="24" y="307">Plaster</text>
+    <text x="24" y="355">Floor</text>
+    <text x="24" y="395">Paint</text>
+    <text x="24" y="435">Kitchen</text>
+    <text x="24" y="467">Move in</text>
+  </g>
+  <g font-size="11" fill="#64748b">
+    <text x="24" y="242">delivery not confirmed</text>
+    <text x="24" y="282">nobody works</text>
+    <text x="24" y="322">after wiring and windows</text>
+  </g>
+
+  <!-- bars: start of first week to end of last week -->
+  <rect x="240" y="99" width="443.08" height="22" rx="4" fill="#475569"/>
+  <rect x="295.38" y="139" width="166.15" height="22" rx="4" fill="#b45309"/>
+  <rect x="350.77" y="179" width="166.15" height="22" rx="4" fill="#7c3aed"/>
+  <rect x="461.54" y="219" width="110.77" height="22" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <rect x="572.31" y="259" width="55.38" height="22" rx="4" fill="#94a3b8"/>
+  <rect x="627.69" y="299" width="55.38" height="22" rx="4" fill="#db2777"/>
+  <rect x="683.08" y="339" width="110.77" height="22" rx="4" fill="#0891b2"/>
+  <rect x="738.46" y="379" width="110.77" height="22" rx="4" fill="#16a34a"/>
+  <rect x="793.85" y="419" width="110.77" height="22" rx="4" fill="#2563eb"/>
+
+  <!-- move-in milestone -->
+  <polygon points="932.31,459 943.31,470 932.31,481 921.31,470" fill="#111827"/>
+
+  <!-- footer -->
+  <text x="24" y="528" font-size="12" fill="#64748b">Dashed bar: delivery not confirmed. Grey column: holidays, nobody works. Diamond: we move in in week 13.</text>
+</svg>

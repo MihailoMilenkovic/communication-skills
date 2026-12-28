@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="'Noto Sans', sans-serif" fill="#1f2933">
+<title>Where our customers come from, last year and this year</title>
+<rect width="1280" height="720" fill="#fff"/>
+<text x="64" y="82" font-size="38" font-weight="700">Ads now bring in 29% of our customers, up from 11%</text>
+<text x="64" y="124" font-size="22" fill="#52606d">Where our customers come from: 1,200 customers last year, 1,850 this year</text>
+<g font-size="20" fill="#52606d">
+<text x="250" y="186">Share of customers</text>
+<text x="1216" y="186" text-anchor="end">Number of customers, approx.</text>
+</g>
+<g font-size="24">
+<text x="64" y="248">Friends</text>
+<text x="64" y="346" font-weight="700">Ads</text>
+<text x="64" y="444">Search</text>
+<text x="64" y="542">Shop window</text>
+<text x="64" y="640">Don’t know</text>
+</g>
+<g fill="#c3ccd5">
+<rect x="250" y="206" width="528" height="33"/>
+<rect x="250" y="304" width="132" height="33"/>
+<rect x="250" y="402" width="336" height="33"/>
+<rect x="250" y="500" width="144" height="33"/>
+<rect x="250" y="598" width="60" height="33"/>
+</g>
+<g fill="#0b5cab">
+<rect x="250" y="241" width="372" height="33"/>
+<rect x="250" y="339" width="348" height="33"/>
+<rect x="250" y="437" width="324" height="33"/>
+<rect x="250" y="535" width="108" height="33"/>
+<rect x="250" y="633" width="48" height="33"/>
+</g>
+<text x="262" y="230" font-size="20">Last year</text>
+<text x="262" y="265" font-size="20" fill="#fff">This year</text>
+<g font-size="22" fill="#52606d">
+<text x="788" y="231">44%</text>
+<text x="392" y="329">11%</text>
+<text x="596" y="427">28%</text>
+<text x="404" y="525">12%</text>
+<text x="320" y="623">5%</text>
+</g>
+<g font-size="22" font-weight="700" fill="#0b5cab">
+<text x="632" y="266">31%</text>
+<text x="608" y="364">29%</text>
+<text x="584" y="462">27%</text>
+<text x="368" y="560">9%</text>
+<text x="308" y="658">4%</text>
+</g>
+<g font-size="24" text-anchor="end">
+<text x="1216" y="248">530 → 570</text>
+<text x="1216" y="346" font-weight="700">130 → 540</text>
+<text x="1216" y="444">340 → 500</text>
+<text x="1216" y="542">140 → 170</text>
+<text x="1216" y="640">60 → 70</text>
+</g>
+</svg>

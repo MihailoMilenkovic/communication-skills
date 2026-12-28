@@ -1,0 +1,175 @@
+/* The cards' own colors: pink for what goes wrong, mint for the fix, and one color per kind of
+   problem (--color, set by the build). Yellow is what the reader needs, in every text on the page. */
+:root { --faint: #7b8594; --wrong: #fdeceb; --right: #d8f0ea; --note: #fef3c7; --red: #c81e1e; }
+
+/* The email. Each sentence is a row. The script folds a row flat and gives its room to the
+   yellow ones, so the sheet keeps its size. The yellow type has one optical size, because the
+   script counts on a line that is twice as wide at twice the size. */
+.opener { display: grid; grid-template-columns: var(--two) minmax(0, 1fr); grid-template-areas: "head head" "mail team" "drag ."; gap: 0 var(--gap); }
+.opener header { grid-area: head; text-align: center; text-wrap: balance; }
+.opener { padding-top: 0.6rem; }
+.opener h1 { font-size: clamp(2.1rem, 4vw, 2.9rem); }
+.opener .start { font-size: 1.25rem; margin-top: 0.4rem; }
+.message { grid-area: mail; margin-top: 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 0.6rem 1.6rem 0.6rem; box-shadow: 0 14px 30px -22px #0f172a99; }
+.subject { font-weight: 700; padding-bottom: 0.5rem; border-bottom: 1px solid var(--line); }
+.sheet { min-height: 18rem; margin-top: 0.5rem; }
+.sheet p { font-size: 0.95rem; line-height: 1.3; color: var(--faint); }
+.sheet span { display: block; transform-origin: 0 0; }
+.sheet .needed { font-size: 1.2rem; line-height: 1.28; letter-spacing: -0.015em; color: var(--ink); font-variation-settings: "opsz" 40; }
+.needed span { padding: 0.18em 0; }
+mark { display: block; width: max-content; max-width: 100%; background: var(--keep); color: inherit; font-weight: 700; padding: 0 0.22em; border-radius: 0.14em; }
+.live mark { max-width: none; }
+mark u { color: #1d4ed8; text-underline-offset: 0.12em; text-decoration-thickness: 0.07em; }
+.opener .handle { grid-area: drag; margin-top: 0.5rem; }
+.status { font-size: 1.25rem; min-height: 1.9rem; margin-top: 0.3rem; }
+.status b { font-weight: 800; }
+[data-phase="enough"] .status b, [data-phase="cutting"] .status b { color: #0f6b5f; }
+[data-phase="short"] .status { color: var(--red); }
+/* The reader's column is as tall as the email beside it. */
+.team { grid-area: team; margin-top: 1rem; display: flex; flex-direction: column; }
+.team ul { flex: 1; display: grid; gap: 0.8rem; }
+.face svg { display: block; width: 6.5rem; margin: 0 0 0.8rem; }
+/* The reader is only happy at the right length. */
+.opener:not([data-phase="enough"]) .smile { display: none; }
+[data-phase="whole"] .flat, [data-phase="cutting"] .flat { display: inline; }
+[data-phase="short"] .frown { display: inline; }
+.team li { transition: background-color 0.25s, color 0.25s; display: flex; align-items: center; min-height: 3.6rem; padding: 0.4rem 1rem 0.4rem 3rem; border-radius: 14px; border: 1px solid var(--line); background: var(--card); position: relative; font-weight: 600; line-height: 1.25; }
+/* A question gets its mark when the visitor has cut the email down to the answers, or too far. */
+[data-phase="enough"] .team li, [data-phase="short"] .team li { background: var(--right); border-color: transparent; }
+.team li::before { content: "?"; position: absolute; left: 1.1rem; font-weight: 800; color: #0f6b5f; }
+[data-phase="enough"] .team li::before, [data-phase="short"] .team li::before { content: "\2713"; }
+.team .reply { display: none; }
+[data-phase] .team li.lost { background: var(--red); color: #fff; }
+[data-phase] .team li.lost::before { content: "\21a9"; color: #fff; }
+.team li.lost .ask { display: none; }
+.team li.lost .reply { display: inline; }
+
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* An example: a question or a problem, one picture, a button. The fix belongs to it alone. */
+.scene { --mark: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="%23dc2626"/><path d="M12 12 L28 28 M28 12 L12 28" stroke="white" stroke-width="6" stroke-linecap="round"/></svg>'); background: var(--wrong); border-radius: 12px; display: grid; place-items: center; }
+.scene.fixed { --mark: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="%230f766e"/><path d="M10 21 L17 28 L30 13" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>'); background: var(--right); }
+.scene[role="img"] { position: relative; }
+.scene[role="img"]::before { content: ""; position: absolute; left: 0.5rem; top: 0.5rem; width: 1.7rem; height: 1.7rem; background: var(--mark); }
+.scene > svg { display: block; width: 100%; }
+.scene svg text, .sketch text { font-family: "Noto Sans", "Bricolage", sans-serif; }
+.card:target { outline: 4px solid var(--hot); outline-offset: 3px; }
+/* The picture is one half of a printed card, and as large as the row lets it be. */
+/* The heading of the section and a whole card fit in one window. */
+.card .scene { margin: 0.6rem auto 0; height: clamp(17rem, 100svh - 24rem, 28rem); max-width: 100%; aspect-ratio: 301 / 500; overflow: hidden; }
+.strip h3 { font-size: 1.2rem; }
+.foot { padding-top: 0.9rem; }
+.card [data-fix] { width: 100%; }
+/* Once pressed, the button gives its room to the words, and waits beside what to do. */
+.is-fixed .foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 0.8rem; align-items: start; }
+.is-fixed .advice, .is-fixed .advice > div { display: contents; }
+.is-fixed .do { grid-area: 1 / 1; text-wrap: pretty; }
+.is-fixed [data-fix] { grid-area: 1 / 2; width: auto; min-height: 2.4rem; padding: 0.1rem 0.8rem; font-size: 1rem; }
+.do { font-weight: 700; font-size: 1.05rem; line-height: 1.25; }
+/* The room for the words is there from the start, so a fix moves nothing below it. */
+/* Every card has the same height, before and after. */
+.strip .card { display: grid; grid-row: span 3; grid-template: subgrid / minmax(0, 1fr); row-gap: 0; border-top: 1px solid var(--line); }
+/* Room for the longest advice, so that a fix moves nothing. */
+.strip .foot { min-height: 7.6rem; padding-top: 0; margin-top: 0.4rem; display: grid; align-content: center; }
+.strip .is-fixed .foot { align-content: center; align-items: center; }
+.strip .do { font-size: 1rem; }
+.strip .is-fixed [data-fix] { min-height: 0; padding: 0.3rem 0.8rem; font-size: 0.95rem; }
+@media (max-width: 23rem) { .strip .foot { min-height: 10rem; } }
+
+.count { display: flex; flex-wrap: wrap; gap: 5px; align-content: center; max-width: 25rem; }
+.count i { width: 1.15rem; height: 1.15rem; border-radius: 4px; background: #dfe4ea; }
+.count .yes { background: var(--teal); }
+
+/* The same task for another AI, short and long. */
+/* A text before and after, side by side. */
+.twice { display: grid; grid-template: auto minmax(24rem, 1fr) / repeat(2, minmax(0, 1fr)); gap: 1rem var(--gap); }
+.twice h3 { grid-column: 1 / -1; text-align: center; font-size: 1.5rem; }
+/* Bad is red and good is green, and each says so with a word and a mark as well. */
+.twice .scene { --edge: #dc2626; position: relative; padding: 3.6rem 1.6rem 1.6rem; border: 3px solid var(--edge); border-radius: 18px; background: #fecaca; }
+.twice .scene.fixed { --edge: #0f766e; background: #a7e8d3; }
+.twice .scene::before { content: "\d7\a0 Before"; position: absolute; left: -3px; top: -3px; padding: 0.3rem 1.1rem 0.35rem 0.9rem; border-radius: 18px 0 14px 0; background: var(--edge); color: #fff; font-size: 1.15rem; font-weight: 800; }
+.twice .scene.fixed::before { content: "\2713\a0 After"; }
+.twice .to-ai { place-items: stretch; align-content: center; gap: 2rem; }
+.to-ai .note { padding: 1rem 1.2rem; font-size: 1.1rem; }
+.to-ai .note p { padding: 0; border: 0; border-radius: 0; background: none; margin: 0; }
+.to-ai .note p + p { width: fit-content; margin: 0.35rem 0 0 -0.3rem; padding: 0 0.3rem; border-radius: 4px; background: var(--keep); }
+/* Where the design leaves room for the screen, and its stop. */
+.design { --screen-x: 66.25%; --screen-y: 33.33%; --stop-y: 55.56%; }
+/* The description of a change, as a page for reviewers shows it. */
+.pr { width: min(100%, 27rem); padding: 1.2rem 1.4rem; border-radius: 10px; background: #fff; box-shadow: 0 1px 2px #0f172a33, 0 10px 24px #0f172a1f; font-size: 1rem; line-height: 1.4; }
+.pr h4 { margin: 0 0 0.7rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--line); font-size: 1.25rem; line-height: 1.25; }
+.pr > * + * { margin-top: 0.7rem; }
+.pr ul { padding-left: 1.2rem; list-style: disc; }
+.pr code { font-size: 0.9em; }
+.pr table { width: 100%; border-collapse: collapse; }
+.pr :is(th, td) { padding: 0.35rem 0.6rem; border: 1px solid #d5dce5; text-align: left; font-weight: 400; }
+.pr thead th { background: #f1f5f9; font-weight: 700; }
+.press { display: inline-block; padding: 0.15rem 1rem; border-radius: 8px; background: var(--ink); color: #fff; font-weight: 700; }
+.press.off { background: #cbd2dc; color: var(--muted); }
+.phone { width: 15.5rem; height: 21rem; padding: 0.8rem; border: 0.5rem solid var(--ink); border-radius: 2rem; background: #cfd8e3; display: grid; align-items: center; }
+.alert { background: #fff; border-radius: 14px; overflow: hidden; text-align: center; font-size: 1rem; line-height: 1.35; }
+.alert h4 { margin: 1rem 0.8rem 0.4rem; font-size: 1.15rem; }
+.alert p { margin: 0 0.9rem 1rem; }
+.alert span { display: block; padding: 0.6rem; border-top: 1px solid #d5dce5; color: #1d4ed8; }
+.alert .first { font-weight: 700; }
+.note { background: var(--note); border: 2px solid var(--ink); border-radius: 4px; padding: 0.8rem 1rem; font-weight: 600; }
+.note p + p { margin-top: 0.35rem; width: fit-content; background: var(--keep); padding: 0 0.3rem; margin-left: -0.3rem; border-radius: 4px; }
+.says { display: flex; align-items: end; gap: 0.9rem; }
+.says svg { width: 5.5rem; flex: none; }
+.says svg + p { margin-bottom: 1.6rem; }
+.says p { background: #fff; border: 2px solid var(--ink); border-radius: 16px 16px 16px 2px; padding: 0.7rem 1rem; font-weight: 600; }
+
+/* The tapping study, and one note to two people. */
+.tapping { display: grid; grid-template-columns: minmax(0, 1fr) var(--two); gap: var(--gap); margin-top: 1.8rem; align-items: center; }
+.tapping .panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem 1.6rem; padding: 1.4rem 1.6rem 1.6rem; }
+/* The two grids of squares start at one height, however many lines their headings take. */
+.tapping .panel > div { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+.tapping h3 { font-size: 1.125rem; }
+.tapping .count { display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px; }
+.tapping .count i { width: auto; height: auto; aspect-ratio: 1; border-radius: 3px; }
+.tapping .count .yes { background: var(--hot); }
+.turn { font-size: 1.6rem; margin-top: 3.4rem; text-align: center; }
+.three { align-items: stretch; margin-top: 1rem; }
+.three .scene { place-items: stretch; align-content: space-between; padding: 1.2rem; gap: 1rem; border-radius: 18px; }
+.three mark { display: inline; }
+.three h4 { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 -0.4rem; line-height: 1.2; }
+.three h4::before { content: ""; flex: none; width: 1.7rem; height: 1.7rem; background: var(--mark) center / contain no-repeat; }
+.three .note { min-height: 6.6rem; }
+.three .scene { align-content: start; grid-template-rows: auto 1fr auto; }
+.three .note { align-self: start; width: 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .used .scene, .used .do { animation: arrive 0.35s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) { .team li { transition: none; } }
+@media (max-width: 52rem) {
+  .opener { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "mail" "drag" "team"; padding-top: 0.5rem; }
+  .opener h1 { font-size: min(2.1rem, 6.4vw); white-space: nowrap; }
+  .opener .start { font-size: 1rem; line-height: 1.35; margin-top: 0.4rem; }
+  .message { padding: 0.6rem 1rem 0.7rem; margin-top: 0.7rem; }
+  .sheet { min-height: 17rem; margin-top: 0.3rem; }
+  .sheet p { font-size: 0.64rem; line-height: 1.3; }
+  .subject { font-size: 1rem; padding-bottom: 0.3rem; }
+  .opener .handle { margin-top: 0.2rem; }
+  /* Two lines from the start, so that the link moves nothing. */
+  .status { font-size: 1.05rem; line-height: 1.35; margin-top: 0; min-height: 2.9rem; }
+  .face { display: none; }
+  /* The four questions stand in two short rows, so that they show while the email gets shorter. */
+  .team { margin-top: 0.2rem; }
+  .team ul { gap: 0.4rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team li { min-height: 2.2rem; padding: 0.2rem 0.4rem 0.2rem 1.5rem; font-size: 0.85rem; line-height: 1.15; border-radius: 10px; }
+  .team li::before { left: 0.6rem; }
+  .tapping { grid-template-columns: minmax(0, 1fr); }
+  .twice { grid-template: none / minmax(0, 1fr); align-content: start; }
+  .twice .scene { grid-template-columns: minmax(0, 1fr); padding: 3.4rem 0.9rem 0.9rem; }
+  .pr { padding: 1rem; }
+  .pr :is(th, td) { padding: 0.3rem 0.4rem; }
+  .pr table { font-size: 0.92rem; }
+  .press { padding-inline: 0.6rem; }
+  .tapping .panel { gap: 0.7rem 1.2rem; padding: 1rem; }
+  .tapping .count { grid-template-columns: repeat(10, 1fr); gap: 3px; }
+  .tapping h3 { font-size: 1rem; }
+  .three .note { min-height: 0; }
+}
+
+/* The book and the skill are what most people come for, so their link looks like a button. */

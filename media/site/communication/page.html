@@ -1,0 +1,147 @@
+<section class="opener" id="email" data-phase="whole">
+  <header>
+    <h1>$title</h1>
+    <p class="start">Your team has four questions. Only the yellow lines answer them, so drag to cut the rest.</p>
+  </header>
+  <article class="message on-grid" aria-label="The email">
+    <p class="subject">$subject</p>
+    <div class="sheet" data-sheet>$sentences</div>
+  </article>
+  <div class="handle">
+    <div class="slider" data-slider data-once><i class="track"></i><i class="knob"></i>
+    <input type="range" min="0" max="$sentence_count" value="0" step="0.01" autocomplete="off" data-cutter aria-label="How much of the email to cut"></div>
+    <p class="status"><span data-status><b>$total_words words</b></span></p>
+  </div>
+  <div class="team on-grid" aria-live="polite">
+    <div class="face" aria-hidden="true">$reader</div>
+    <ul>$asks</ul>
+  </div>
+</section>
+
+<section class="part" id="examples">
+  <h2>Pictures to fix</h2>
+  <p class="lede">Each one goes wrong in its own way. Press the button to see a way to fix it.</p>
+  <div class="view">
+    <div class="sides" data-sides hidden>
+      <button type="button" class="arrow" aria-label="Earlier pictures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="arrow" aria-label="More pictures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="strip" data-strip tabindex="0" role="group" aria-label="Pictures to fix">$examples</div>
+  </div>
+</section>
+
+<section class="part tint" id="readers">
+  <h2>Think about what your readers already know</h2>
+  <div class="tapping">
+    <div>
+      <p class="lede">In 1990, people at Stanford tapped out well-known songs on a table, and somebody else had to name them. They expected that about half would be right. It was $songs_named out of $songs [@newton].</p>
+      <p class="lede">If you tap a song, you hear it in your head. It's easy to forget that the listener only hears the knocking.</p>
+    </div>
+    <figure class="panel on-grid">
+      <div><h3>Songs they expected people to get</h3>$squares_expected</div>
+      <div><h3>Songs people got</h3>$squares_named</div>
+    </figure>
+  </div>
+  <h3 class="turn">A note can have the same problem</h3>
+  <div class="three">
+    <article class="on-grid scene fixed" aria-label="The note to an old friend">
+      <h4>To an old friend</h4>
+      <p class="note">Same place, 7:00. Bring the usual.</p>
+      <div class="says">$old_friend<p>See you there!</p></div>
+    </article>
+    <article class="on-grid scene" aria-label="The same note to somebody new">
+      <h4>To somebody new</h4>
+      <p class="note">Same place, 7:00. Bring the usual.</p>
+      <div class="says">$new_lost<p>What place?<br>What usual?</p></div>
+    </article>
+    <article class="on-grid scene fixed" aria-label="A longer note to somebody new">
+      <h4>To somebody new</h4>
+      <p class="note"><mark>Café Luna, behind the station,</mark> 7:00. Bring <mark>a board game and some crisps.</mark></p>
+      <div class="says">$new_happy<p>See you there!</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="part tint" id="ai">
+  <h2>Your AI can write like this too</h2>
+  <p class="lede">The same message, twice. The green one follows the skill.</p>
+  <div class="view">
+    <div class="sides" data-sides hidden>
+      <button type="button" class="arrow" aria-label="Previous example"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="arrow" aria-label="Next example"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="strip whole" data-strip tabindex="0" role="group" aria-label="Three texts, before and after">
+      <div class="twice">
+        <h3>An error on a phone</h3>
+        <div class="scene"><div class="phone">
+          <div class="alert"><h4>Error 402</h4><p>Transaction could not be processed. Issuer response: do_not_honor.</p><span>OK</span></div>
+        </div></div>
+        <div class="scene fixed"><div class="phone">
+          <div class="alert"><h4>Your bank refused the payment</h4><p>You haven't been charged, and your order is saved.</p><span class="first">Use another card</span><span>Try again</span></div>
+        </div></div>
+      </div>
+      <div class="twice">
+        <h3>The description of a pull request</h3>
+        <div class="scene"><div class="pr">
+          <h4>Refactor checkout submission logic</h4>
+          <p>This PR introduces a comprehensive refactoring of the checkout submission flow in order to improve robustness and maintainability.</p>
+          <ul><li>Update <code>SubmitButton.tsx</code></li><li>Add <code>isSubmitting</code> state to <code>useCheckout</code></li><li>Introduce idempotency key in <code>PaymentClient</code></li><li>Update tests accordingly</li></ul>
+          <p>To verify, please check out the branch, run the app and click the button twice.</p>
+        </div></div>
+        <div class="scene fixed"><div class="pr">
+          <h4>Clicking Pay twice no longer charges you twice</h4>
+          <p>14 customers paid twice in May. The button now locks after the first click.</p>
+          <table><thead><tr><th></th><th>Before</th><th>After</th></tr></thead><tbody><tr><th>Two quick clicks</th><td>2 payments</td><td>1 payment</td></tr><tr><th>The button</th><td><span class="press">Pay</span></td><td><span class="press off">Paying...</span></td></tr></tbody></table>
+          <p>All 214 tests pass, and one of them clicks twice.</p>
+          <p>The core change is in <code>SubmitButton.tsx</code>.</p>
+        </div></div>
+      </div>
+      <div class="twice">
+        <h3>A task for another AI, which may guess instead of asking</h3>
+        <article class="scene to-ai" aria-label="The short task for another AI">
+          <div class="note"><p>$note_first</p></div>
+          <div class="says">$robot_head<p>$note_reply_first</p></div>
+        </article>
+        <article class="scene fixed to-ai" aria-label="The longer task for another AI">
+          <div class="note">$note_lines</div>
+          <div class="says">$robot_head<p>$note_reply_all</p></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part" id="made">
+  <h2>Made with this skill</h2>
+  <p class="lede">The following was made with the help of an AI that used it.</p>
+  <div class="view">
+    <div class="sides" data-sides hidden>
+      <button type="button" class="arrow" aria-label="Previous one"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="arrow" aria-label="Next one"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="strip whole made" data-strip tabindex="0" role="group" aria-label="What an AI made with the skill">
+      <figure>
+        <div class="design">
+          <img src="pictures/one-page.webp" width="2400" height="1350" loading="lazy" alt="This website as a line with its parts. In order, they are the email, the pictures, the readers, your AI, You are here, and the skill.">
+          <i class="here" aria-hidden="true"></i>
+          <div class="mirror" data-mirror=".menu, #ai, #made, #take" aria-hidden="true" inert><img src="pictures/screen.webp" width="960" height="600" loading="lazy" alt=""></div>
+        </div>
+        <figcaption><b>A design on one page.</b> It's the plan of this website, with your own screen in it.</figcaption>
+      </figure>
+      $to_keep
+    </div>
+  </div>
+</section>
+
+<section class="part" id="take">
+  $skill
+  <a class="next" href="../site-elegance/index.html"><span>Next: <b>Clean data visualization</b></span></a>
+</section>
+
+<section class="part" id="sources">
+  <h2 class="unseen">References</h2>
+  <div class="source">
+    <details class="refs"><summary>References ([@@count])</summary>[@@list]</details>
+    <p class="small">Made by <a href="https://github.com/MihailoMilenkovic">Mihailo Milenković</a></p>
+  </div>
+</section>

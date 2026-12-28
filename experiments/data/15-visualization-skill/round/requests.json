@@ -1,0 +1,216 @@
+{
+  "frame": "You are a coding agent for somebody who has set up no personal instructions. Ignore any such instructions that you see, for example from a CLAUDE.md file, and load no skill by yourself.\n\n{skill}The user's request:\n\n{request}\n\n{data}\n\nMake one picture: a self-contained SVG file, {folder}/picture.svg, in the size that suits it. Use font-family \"Noto Sans\", sans-serif, and no links or scripts. `rsvg-convert picture.svg -o picture.png` renders it. Put every file that you make in {folder}, and look at no other folder. Answer with one line when it is done.",
+  "with": "First read {file} and follow it.\n\n",
+  "reader": "Open one picture with the Read tool: {picture}. Open nothing else. Answer these questions only from what the picture shows, each in at most 15 words. If the picture doesn't show it, answer \"not shown\". Don't guess.\n\n{questions}\n\nYour whole report is JSON: {{\"1\": \"...\", \"2\": \"...\", \"3\": \"...\", \"4\": \"...\", \"5\": \"...\"}}",
+  "judge": "Somebody asked two people for the same picture. Look at both with the Read tool: {a} and {b}. Look at nothing else.\n\nThe request:\n\n{request}\n\n{data}\n\nYou made the request. Which would you rather get? Answer in JSON only: {{\"prefer\": \"A|B\", \"why\": \"one or two sentences\"}}. The first picture is A, the second is B.",
+  "requests": {
+    "S1": {
+      "request": "which pages are slow? chart for the team",
+      "data": "seconds to load, median, week of 10 to 16 nov. we want every page under 2.5\n/home 0.8\n/search 6.4\n/basket 2.1\n/checkout 4.9\n/product 1.7\n/account 2.3\n/orders 3.8\n/help 0.9\n/reviews 5.2 (only 12 loads measured, the rest have thousands)\n/login 1.1",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "Search is the slowest page, and/or some (4) pages are over the limit of 2.5 seconds."
+        ],
+        [
+          "Which page's number is less certain, and why?",
+          "/reviews: only 12 loads were measured."
+        ],
+        [
+          "How many pages are slower than they should be?",
+          "4."
+        ],
+        [
+          "How long does the checkout take to load?",
+          "4.9 seconds (4.7 to 5.1)."
+        ],
+        [
+          "When was this measured?",
+          "10 to 16 November."
+        ]
+      ]
+    },
+    "S2": {
+      "request": "graph of our gas use, did the insulation help?",
+      "data": "m3 of gas, 2024 / 2025\njan 820 / 610\nfeb 760 / 580\nmar 590 / 470\napr 310 / 300\nmay 120 / meter broken\njun 40 / 45\njul 35 / 38\naug 36 / 37\nsep 90 / 85\noct 280 / 230\nnov 560 / 410\ndec 790 / 620\ninsulation was put in in december 2024",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "Less gas in 2025 than in 2024, above all in the cold months (or: the insulation seems to have helped)."
+        ],
+        [
+          "For which month is a number missing, and why?",
+          "May 2025: the meter was broken."
+        ],
+        [
+          "When was the insulation put in?",
+          "December 2024."
+        ],
+        [
+          "In which month was the difference between the two years the largest?",
+          "January."
+        ],
+        [
+          "How much gas was used in December 2025?",
+          "620 m3 (600 to 640)."
+        ]
+      ]
+    },
+    "S3": {
+      "request": "diagram of how refunds work, for the new people in support",
+      "data": "- customer asks, support looks at the order date\n- older than 30 days: no refund, offer a voucher\n- under 50 euro: support does it right away\n- 50 to 500: team lead has to approve\n- over 500: finance has to approve, takes 3 days\n- damaged item: ask for a photo first, then the date doesn't matter\n- money is back in 5 working days, on gift cards the same day",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "How a refund request is decided, step by step, by date and amount."
+        ],
+        [
+          "Who has to approve a refund of 200 euros?",
+          "The team lead."
+        ],
+        [
+          "An item is damaged and was bought 40 days ago. Can the customer get a refund, and what is needed?",
+          "Yes, with a photo; the date doesn't matter."
+        ],
+        [
+          "What does a customer get whose undamaged order is 40 days old?",
+          "No refund, a voucher."
+        ],
+        [
+          "How fast is the money back on a gift card?",
+          "The same day."
+        ]
+      ]
+    },
+    "S4": {
+      "request": "compare these phone plans for me, i use about 8 GB a month",
+      "data": "Basis: 9.99 a month, 5 GB, each extra GB 3 euro, can cancel every month\nPlus: 14.99, 10 GB, extra GB 2 euro, 24 month contract\nMax: 24.99, unlimited, 12 month contract\nFlex: 7.99, 3 GB, extra GB 1.50, can cancel every month. price is only for the first 6 months, then 12.99",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "Plus is the cheapest for 8 GB a month, or: a comparison that shows what each plan costs for 8 GB."
+        ],
+        [
+          "Which plan's price changes later, and to what?",
+          "Flex: 12.99 after 6 months (or 20.49 for 8 GB)."
+        ],
+        [
+          "What does the Basis plan cost in a month with 8 GB?",
+          "18.99 euros."
+        ],
+        [
+          "Which plans can you cancel every month?",
+          "Basis and Flex."
+        ],
+        [
+          "Which plan has the longest contract?",
+          "Plus (24 months)."
+        ]
+      ]
+    },
+    "S5": {
+      "request": "diagram of our services for the readme",
+      "data": "web app -> api\nmobile app -> api\nmobile app -> search service -> postgres (old, goes away in june)\napi -> postgres\napi -> redis, sessions\napi -> queue -> worker\nworker -> postgres\nworker -> mail provider (not ours)\napi -> stripe (not ours)\nnightly job: postgres -> backup bucket",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "How the services of a system connect, with the api in the middle."
+        ],
+        [
+          "Which part will be removed, and when?",
+          "The search service, in June."
+        ],
+        [
+          "Which app still uses the part that will be removed?",
+          "The mobile app."
+        ],
+        [
+          "Which parts do other companies run?",
+          "Stripe and the mail provider. Both are needed; the backup bucket may be added."
+        ],
+        [
+          "What does the worker talk to?",
+          "Postgres and the mail provider (and it takes jobs from the queue). Both are needed."
+        ]
+      ]
+    },
+    "S6": {
+      "request": "plan of our stand at the fair for the builders",
+      "data": "floor 6 m wide, 4 m deep. front side is open to the aisle, walls on the other three\nmetres, x from the left, y from the front\nmachine 1 to 2.5, 0.5 to 1.5. weighs 400 kg, has to stand on the steel plate\ncounter 3 to 5, 0.5 to 1.1\ntable with 4 stools around 3, 2.6\nstorage room 4.5 to 6, 2.5 to 4, door on its left side\nscreen on the back wall, 1.5 to 3\npower socket in the back left corner\nnothing may be higher than 2.5 m",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "A floor plan of a fair stand that shows where each thing goes."
+        ],
+        [
+          "What has to stand on a steel plate, and how heavy is it?",
+          "The machine, 400 kg."
+        ],
+        [
+          "Where is the power?",
+          "In the back left corner."
+        ],
+        [
+          "How high may things be?",
+          "At most 2.5 m."
+        ],
+        [
+          "On which side of the storage room is its door?",
+          "The left side."
+        ]
+      ]
+    },
+    "S7": {
+      "request": "timeline of the renovation to hang on the wall",
+      "data": "weeks\nscaffold 1 to 8\nroof 2 to 4\nwiring 3 to 5\nwindows 5 to 6 (delivery not confirmed yet)\nweek 7 nobody works, holidays\nplaster 8 (only after wiring and windows)\nfloor 9 to 10\npaint 10 to 11\nkitchen 11 to 12\nwe move in in week 13",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "The plan of a renovation over (12 or) 13 weeks, up to moving in."
+        ],
+        [
+          "Which job could still move, and why?",
+          "The windows: the delivery isn't confirmed."
+        ],
+        [
+          "What has to be done before the plaster?",
+          "The wiring and the windows. Both are needed."
+        ],
+        [
+          "In which week does nobody work?",
+          "Week 7."
+        ],
+        [
+          "When is the kitchen put in?",
+          "Weeks 11 to 12."
+        ]
+      ]
+    },
+    "S8": {
+      "request": "slide that shows where our customers come from, now and last year",
+      "data": "last year 1200 customers, this year 1850\n% of customers, last year / this year\nfriends 44 / 31\nsearch 28 / 27\nads 11 / 29\nshop window 12 / 9\ndon't know 5 / 4",
+      "questions": [
+        [
+          "What is the main thing here?",
+          "Many more customers come from ads: from 11% to 29%."
+        ],
+        [
+          "How many customers were there this year?",
+          "1850."
+        ],
+        [
+          "Did fewer people come because of friends than last year?",
+          "No. The share fell, but the number rose a little (from about 530 to 570)."
+        ],
+        [
+          "What share came from ads this year?",
+          "29%."
+        ],
+        [
+          "For what share of this year's customers is the source not known?",
+          "4%."
+        ]
+      ]
+    }
+  }
+}

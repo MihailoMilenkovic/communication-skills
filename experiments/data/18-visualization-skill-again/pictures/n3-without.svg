@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="516" viewBox="0 0 800 516" role="img" aria-labelledby="t d" font-family="&quot;Noto Sans&quot;, sans-serif" fill="#1f2937">
+<title id="t">Who can do what</title>
+<desc id="d">Everyone can see projects. Editors, admins and owners can comment; viewers can only if an admin turns it on. Editors, admins and owners can edit. Admins and owners can invite people and see invoices. Only the owner can delete the workspace, which can’t be undone.</desc>
+<rect width="800" height="516" fill="#fff"/>
+<text x="32" y="52" font-size="24" font-weight="700">Who can do what</text>
+<g font-size="16" font-weight="700" text-anchor="middle">
+<text x="348" y="104">Viewer</text>
+<text x="468" y="104">Editor</text>
+<text x="588" y="104">Admin</text>
+<text x="708" y="104">Owner</text>
+</g>
+<path d="M32 124H768" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M32 184H768M32 244H768M32 304H768M32 364H768M32 424H768" stroke="#e1e4e9"/>
+<g font-size="16">
+<text x="32" y="160">See projects</text>
+<text x="32" y="220">Comment</text>
+<text x="32" y="280">Edit</text>
+<text x="32" y="340">Invite people</text>
+<text x="32" y="400">See invoices</text>
+<text x="32" y="450">Delete the workspace</text>
+</g>
+<text x="32" y="470" font-size="14" fill="#b42318">Can’t be undone</text>
+<text font-size="14" text-anchor="middle"><tspan x="348" y="210">Only if an admin</tspan><tspan x="348" y="228">turns it on</tspan></text>
+<!-- allowed -->
+<g fill="#15775a">
+<circle cx="348" cy="154" r="13"/><circle cx="468" cy="154" r="13"/><circle cx="588" cy="154" r="13"/><circle cx="708" cy="154" r="13"/>
+<circle cx="468" cy="214" r="13"/><circle cx="588" cy="214" r="13"/><circle cx="708" cy="214" r="13"/>
+<circle cx="468" cy="274" r="13"/><circle cx="588" cy="274" r="13"/><circle cx="708" cy="274" r="13"/>
+<circle cx="588" cy="334" r="13"/><circle cx="708" cy="334" r="13"/>
+<circle cx="588" cy="394" r="13"/><circle cx="708" cy="394" r="13"/>
+<circle cx="708" cy="454" r="13"/>
+</g>
+<path fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="
+M342 154.5l4 4 8-8.5M462 154.5l4 4 8-8.5M582 154.5l4 4 8-8.5M702 154.5l4 4 8-8.5
+M462 214.5l4 4 8-8.5M582 214.5l4 4 8-8.5M702 214.5l4 4 8-8.5
+M462 274.5l4 4 8-8.5M582 274.5l4 4 8-8.5M702 274.5l4 4 8-8.5
+M582 334.5l4 4 8-8.5M702 334.5l4 4 8-8.5
+M582 394.5l4 4 8-8.5M702 394.5l4 4 8-8.5
+M702 454.5l4 4 8-8.5"/>
+<!-- not allowed -->
+<path stroke="#8b929e" stroke-width="2" stroke-linecap="round" d="M342 274h12M342 334h12M462 334h12M342 394h12M462 394h12M342 454h12M462 454h12M582 454h12"/>
+</svg>

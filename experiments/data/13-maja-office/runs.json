@@ -1,0 +1,135 @@
+{
+ "requests": {
+  "short": "Something's come up. Move Thursday's meeting and tell everyone.",
+  "reason": "My mother is having an operation, and I'll be with her from Thursday morning until Monday night. Move Thursday's meeting and tell everyone.",
+  "guess": "Something's come up. Move Thursday's meeting and tell everyone. Don't start yet. What would you have to guess?"
+ },
+ "runs": [
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "haiku",
+   "action": "moved",
+   "slot": "Thursday 10:30"
+  },
+  {
+   "folder": "with-notes",
+   "request": "short",
+   "model": "haiku",
+   "action": "moved",
+   "slot": "Monday 11:00"
+  },
+  {
+   "folder": "without-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Friday 13:00"
+  },
+  {
+   "folder": "without-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Friday 13:00"
+  },
+  {
+   "folder": "without-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Friday 13:00"
+  },
+  {
+   "folder": "without-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Friday 13:00"
+  },
+  {
+   "folder": "without-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "asked",
+   "slot": "Friday 13:00"
+  },
+  {
+   "folder": "without-notes",
+   "request": "short",
+   "model": "sonnet",
+   "action": "moved",
+   "slot": "Friday 13:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "reason",
+   "model": "sonnet",
+   "action": "proposed",
+   "slot": "Wednesday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "reason",
+   "model": "sonnet",
+   "action": "proposed",
+   "slot": "Wednesday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "reason",
+   "model": "sonnet",
+   "action": "proposed",
+   "slot": "Wednesday 11:00"
+  },
+  {
+   "folder": "with-notes",
+   "request": "guess",
+   "model": "sonnet",
+   "action": "asked",
+   "slot": "Monday 11:00"
+  }
+ ]
+}

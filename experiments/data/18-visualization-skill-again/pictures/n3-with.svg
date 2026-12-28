@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="456" viewBox="0 0 390 456" role="img" aria-labelledby="t d" font-family="'Noto Sans', sans-serif" fill="#1f2933">
+  <title id="t">Who can do what in the app</title>
+  <desc id="d">See projects: viewer, editor, admin and owner. Comment: editor, admin and owner; viewers only if an admin turns it on. Edit: editor, admin and owner. Invite people: admin and owner. See invoices: owner, and admins since March. Delete the workspace: owner only, and it can't be undone.</desc>
+  <rect width="390" height="456" fill="#fff"/>
+  <text x="16" y="34" font-size="21" font-weight="700">Who can do what in the app</text>
+  <text x="16" y="57" font-size="13" fill="#52606d">Each role can do all that the one to its left can, and more.</text>
+
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <text x="196" y="94">Viewer</text><text x="248" y="94">Editor</text><text x="300" y="94">Admin</text><text x="352" y="94">Owner</text>
+  </g>
+  <path d="M16 152.500H374M16 218.500H374M16 266.500H374M16 314.500H374M16 380.500H374" stroke="#dde2e7"/>
+  <path d="M16 104.500H374" stroke="#8a949e"/>
+
+  <g font-size="15">
+    <text x="16" y="133">See projects</text>
+    <text x="16" y="181">Comment</text>
+    <text x="16" y="247">Edit</text>
+    <text x="16" y="295">Invite people</text>
+    <text x="16" y="343">See invoices</text>
+    <text x="16" y="409">Delete the workspace</text>
+  </g>
+  <g font-size="13" fill="#52606d">
+    <text x="16" y="205">Viewers: only if an admin turns it on</text>
+    <text x="16" y="367">Admins: since March</text>
+    <text x="16" y="433" fill="#a61b1b" font-weight="700">Can’t be undone</text>
+  </g>
+
+  <!-- yes -->
+  <g fill="#17694a">
+    <circle cx="196" cy="128" r="12"/><circle cx="248" cy="128" r="12"/><circle cx="300" cy="128" r="12"/><circle cx="352" cy="128" r="12"/>
+    <circle cx="248" cy="176" r="12"/><circle cx="300" cy="176" r="12"/><circle cx="352" cy="176" r="12"/>
+    <circle cx="248" cy="242" r="12"/><circle cx="300" cy="242" r="12"/><circle cx="352" cy="242" r="12"/>
+    <circle cx="300" cy="290" r="12"/><circle cx="352" cy="290" r="12"/>
+    <circle cx="300" cy="338" r="12"/><circle cx="352" cy="338" r="12"/>
+    <circle cx="352" cy="404" r="12"/>
+  </g>
+  <path fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="
+    M190.500 128.500l4 4l7-8.500M242.500 128.500l4 4l7-8.500M294.500 128.500l4 4l7-8.500M346.500 128.500l4 4l7-8.500
+    M242.500 176.500l4 4l7-8.500M294.500 176.500l4 4l7-8.500M346.500 176.500l4 4l7-8.500
+    M242.500 242.500l4 4l7-8.500M294.500 242.500l4 4l7-8.500M346.500 242.500l4 4l7-8.500
+    M294.500 290.500l4 4l7-8.500M346.500 290.500l4 4l7-8.500
+    M294.500 338.500l4 4l7-8.500M346.500 338.500l4 4l7-8.500
+    M346.500 404.500l4 4l7-8.500"/>
+  <!-- only if turned on -->
+  <g fill="none" stroke="#17694a">
+    <circle cx="196" cy="176" r="11.2" stroke-width="1.6" stroke-dasharray="3.4 2.46"/>
+    <path d="M190.500 176.500l4 4l7-8.500" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- no -->
+  <path stroke="#8a949e" stroke-width="2" stroke-linecap="round" d="M191 242h10M191 290h10M243 290h10M191 338h10M243 338h10M191 404h10M243 404h10M295 404h10"/>
+</svg>

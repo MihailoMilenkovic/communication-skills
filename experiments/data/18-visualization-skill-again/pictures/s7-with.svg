@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" font-family="&quot;Noto Sans&quot;, sans-serif" fill="#222" role="img" aria-labelledby="t d">
+<title id="t">Our renovation: we move in in week 13</title>
+<desc id="d">Scaffold weeks 1 to 8, roof 2 to 4, wiring 3 to 5, windows 5 to 6 (delivery not confirmed yet), week 7 holidays and nobody works, plaster 8 (only after wiring and windows), floor 9 to 10, paint 10 to 11, kitchen 11 to 12, move in in week 13.</desc>
+<rect width="1680" height="1188" fill="#fff"/>
+<text x="60" y="112" font-size="66" font-weight="700">Our renovation: in week 13 we move in</text>
+
+<!-- holiday week, week lines, week numbers -->
+<rect x="780" y="180" width="120" height="928" fill="#e6e6e6"/>
+<path d="M60 244V1108M180 244V1108M300 244V1108M420 244V1108M540 244V1108M660 244V1108M780 244V1108M900 244V1108M1020 244V1108M1140 244V1108M1260 244V1108M1380 244V1108M1500 244V1108M1620 244V1108" stroke="#d4d4d4" stroke-width="2"/>
+<!-- keep week lines out of the notes -->
+<path d="M84 540H530V628H84ZM1030 640H1626V702H1030ZM1196 1016H1490V1080H1196Z" fill="#fff"/>
+<g font-size="40" font-weight="700" text-anchor="middle">
+<text x="120" y="226" font-size="32">Week 1</text><text x="240" y="226">2</text><text x="360" y="226">3</text><text x="480" y="226">4</text><text x="600" y="226">5</text><text x="720" y="226">6</text><text x="840" y="226">7</text><text x="960" y="226">8</text><text x="1080" y="226">9</text><text x="1200" y="226">10</text><text x="1320" y="226">11</text><text x="1440" y="226">12</text><text x="1560" y="226">13</text>
+</g>
+
+<!-- work -->
+<rect x="64" y="262" width="952" height="66" rx="6" fill="#b9c6d1"/>
+<g fill="#49657d">
+<rect x="184" y="356" width="352" height="66" rx="6"/>
+<rect x="304" y="450" width="352" height="66" rx="6"/>
+<rect x="904" y="638" width="112" height="66" rx="6"/>
+<rect x="1024" y="732" width="232" height="66" rx="6"/>
+<rect x="1144" y="826" width="232" height="66" rx="6"/>
+<rect x="1264" y="920" width="232" height="66" rx="6"/>
+</g>
+<rect x="544" y="544" width="232" height="66" rx="6" fill="#ffe3c7" stroke="#d95f02" stroke-width="5" stroke-dasharray="14 9"/>
+<g font-size="40" font-weight="700" fill="#fff">
+<text x="84" y="309" fill="#222">Scaffold</text>
+<text x="204" y="403">Roof</text>
+<text x="324" y="497">Wiring</text>
+<text x="564" y="591" fill="#8a3a00">Windows</text>
+<text x="1036" y="685" fill="#222">Plaster</text>
+<text x="1044" y="779">Floor</text>
+<text x="1164" y="873">Paint</text>
+<text x="1284" y="967">Kitchen</text>
+</g>
+
+<!-- plaster waits for wiring and windows -->
+<path d="M660 483H960V620M784 577H960" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M946 614h28l-14 21z"/>
+<text x="1190" y="684" font-size="30">only after wiring and windows</text>
+
+<text x="520" y="575" font-size="32" font-weight="700" fill="#a84300" text-anchor="end">Delivery not confirmed yet</text>
+<text x="520" y="615" font-size="28" text-anchor="end">If they come late, plaster waits</text>
+
+<g font-size="26" text-anchor="middle">
+<text x="840" y="768" font-weight="700">Holidays</text><text x="840" y="804">nobody</text><text x="840" y="836">works</text>
+</g>
+
+<!-- move in -->
+<path d="M1560 998L1616 1042H1604V1096H1572V1060H1548V1096H1516V1042H1504Z" fill="#1b7a43"/>
+<text x="1482" y="1066" font-size="48" font-weight="700" fill="#1b7a43" text-anchor="end">We move in</text>
+
+<text x="60" y="1156" font-size="26" fill="#555">Plan as of 28 December 2026</text>
+</svg>

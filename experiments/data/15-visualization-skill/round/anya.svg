@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" font-family='"Noto Sans", sans-serif'>
+  <rect width="920" height="520" fill="#ffffff"/>
+
+  <!-- Title and subtitle -->
+  <text x="40" y="50" font-size="26" font-weight="700" fill="#1a1a1a">Plus is cheapest for 8 GB, but locks you in for 24 months</text>
+  <text x="40" y="82" font-size="15" fill="#555555">Monthly cost for 8 GB, in EUR. With monthly cancel, Flex is cheapest for 6 months, then Basis is.</text>
+
+  <!-- Column headers -->
+  <text x="40" y="122" font-size="13" fill="#666666">Plan</text>
+  <text x="230" y="122" font-size="13" fill="#666666">Cost per month, EUR</text>
+  <text x="720" y="122" font-size="13" fill="#666666">Contract</text>
+  <line x1="40" y1="132" x2="880" y2="132" stroke="#dddddd" stroke-width="1"/>
+
+  <!-- Zero line -->
+  <line x1="230" y1="144" x2="230" y2="440" stroke="#888888" stroke-width="1"/>
+
+  <!-- Plus -->
+  <text x="40" y="173" font-size="18" font-weight="700" fill="#1a1a1a">Plus</text>
+  <text x="40" y="193" font-size="13" fill="#666666">10 GB included</text>
+  <rect x="230" y="159" width="239.8" height="32" fill="#d9650b"/>
+  <text x="480" y="180" font-size="16" font-weight="700" fill="#1a1a1a">14.99</text>
+  <text x="720" y="180" font-size="15" fill="#1a1a1a">24-month contract</text>
+
+  <!-- Flex -->
+  <text x="40" y="253" font-size="18" font-weight="700" fill="#1a1a1a">Flex</text>
+  <text x="40" y="273" font-size="13" fill="#666666">3 GB, extra GB 1.50</text>
+  <rect x="230" y="239" width="247.8" height="32" fill="#6b6b6b"/>
+  <text x="240" y="260" font-size="14" fill="#ffffff">15.49 for months 1 to 6</text>
+  <rect x="477.8" y="239" width="80" height="32" fill="#eeeeee" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="568" y="260" font-size="14" fill="#1a1a1a">20.49 from month 7</text>
+  <text x="720" y="260" font-size="15" fill="#1a1a1a">Cancel any month</text>
+
+  <!-- Basis -->
+  <text x="40" y="333" font-size="18" font-weight="700" fill="#1a1a1a">Basis</text>
+  <text x="40" y="353" font-size="13" fill="#666666">5 GB, extra GB 3 EUR</text>
+  <rect x="230" y="319" width="303.8" height="32" fill="#9a9a9a"/>
+  <text x="544" y="340" font-size="16" font-weight="700" fill="#1a1a1a">18.99</text>
+  <text x="720" y="340" font-size="15" fill="#1a1a1a">Cancel any month</text>
+
+  <!-- Max -->
+  <text x="40" y="413" font-size="18" font-weight="700" fill="#1a1a1a">Max</text>
+  <text x="40" y="433" font-size="13" fill="#666666">Unlimited data</text>
+  <rect x="230" y="399" width="399.8" height="32" fill="#9a9a9a"/>
+  <text x="640" y="420" font-size="16" font-weight="700" fill="#1a1a1a">24.99</text>
+  <text x="720" y="420" font-size="15" fill="#1a1a1a">12-month contract</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="462" x2="880" y2="462" stroke="#dddddd" stroke-width="1"/>
+  <text x="40" y="485" font-size="13" fill="#666666">Flex costs 7.99 a month for the first 6 months, then 12.99. The extra data stays at 1.50 per GB.</text>
+  <text x="40" y="505" font-size="13" fill="#666666">Source: the plan prices you gave. Bars start at zero.</text>
+</svg>

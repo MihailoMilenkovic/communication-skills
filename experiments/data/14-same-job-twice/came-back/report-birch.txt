@@ -1,0 +1,53 @@
+LIFT CONTRACT (NORRLIFT), 14 HARBOUR STREET
+
+CHECK FIRST: the contract may already have renewed. "If neither side gives notice by 30 November, it renews itself for three years" (p1). It runs out on 31 December (p1). Whether notice was given: not in the report.
+
+Money
+- Yearly fee, years 1-3: EUR 11,400 / 11,900 / 12,600 (p6). Repairs on top: EUR 3,100 / 4,750 / 9,200 (p6).
+- Renewal offer: EUR 13,900 a year, fixed for three years (p6).
+- Bergman: EUR 12,800 a year, but no spare parts for lifts built before 2000 (p8). Lifts A and B date from 1994 (p2).
+- Three-year total: EUR 51,950 (p10). My check: the p6 figures add to EUR 52,950, so confirm before quoting it.
+
+Service
+- Call-outs: 14, 19, 28 (p3).
+- Four-hour promise kept in 52 of 61; all nine late ones at weekends (p5). Bergman offers two hours, weekends included (p8).
+- Lift C, the only one for wheelchairs (p2), was out 47 days, 38 in one stretch (p4). A: 9 days, B: 11 (p4).
+- Residents: 29 of 44 households answered; 17 satisfied, 12 not (p7).
+- Lift B's door sensor, a condition of passing inspection, was not yet replaced (p9).
+
+The report's view: safe, good service on weekdays, costs rising (p10). It recommends neither firm.
+
+Not in the report
+- What Bergman's excluded spare parts would cost
+- Whether Norrlift's offer includes spare parts
+- How long Bergman's price holds, its contract length, when it could start
+- Whether a renewed Norrlift contract can be ended early
+- Whether the automatic renewal would be at EUR 13,900
+
+
+SOURCE SENTENCES (copied from the report)
+
+p1  "The building has three lifts."
+p1  "Since January three years ago they have been looked after by Norrlift."
+p1  "The contract runs out on 31 December."
+p1  "If neither side gives notice by 30 November, it renews itself for three years."
+p2  "Lift A and Lift B are in the main staircase and date from 1994."
+p2  "Lift C, at the back, was put in nine years ago and is the only one that takes a wheelchair or a stretcher."
+p3  "Norrlift's log has 61 call-outs in three years: 14 in the first year, 19 in the second and 28 in the third."
+p4  "Over the three years Lift A was out of service for 9 days, Lift B for 11 days and Lift C for 47 days."
+p4  "Of the 47 days, 38 were in one stretch, in the spring of the third year, when a part for the door had to be ordered from abroad."
+p5  "The contract promises that somebody will come within four hours."
+p5  "The log shows that this was kept in 52 of the 61 cases."
+p5  "The nine late ones were all at weekends."
+p6  "The yearly fee was 11,400 euros in the first year, 11,900 in the second and 12,600 in the third."
+p6  "Repairs outside the contract came to 3,100, 4,750 and 9,200 euros."
+p6  "The offer for the renewal is 13,900 euros a year, fixed for three years."
+p7  "We asked 44 households and 29 answered."
+p7  "Seventeen were satisfied or very satisfied, and twelve weren't."
+p8  "Bergman offers 12,800 euros a year and would come within two hours, weekends included."
+p8  "Bergman's offer leaves out spare parts for lifts built before 2000."
+p9  "In the third year Lift B passed on condition that its door sensor is replaced."
+p9  "At the time of writing this hasn't been done."
+p10 "The lifts have been safe, and the service has been good on weekdays."
+p10 "Costs have risen every year, mostly through repairs."
+p10 "The total for the three years was 51,950 euros."

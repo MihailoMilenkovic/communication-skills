@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 500">
+<!-- A heat of 7 alone, and between a bell pepper and a ghost chilli. Drawn by ecmedia.card_scenes. -->
+<rect width="301" height="500" rx="16" fill="#fdeceb"/>
+<rect x="309" width="301" height="500" rx="16" fill="#e2f4f0"/>
+<g>
+<svg width="301" height="500">
+<path d="M160,346 V292 C160,264 178,256 194,250 H222 C238,256 256,264 256,292 V346 Z" fill="#2f6be0" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M228,253 C246,260 256,268 256,292 V346 H242 V292 C242,274 240,262 228,253 Z" fill="#1f4aa8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160,346 V292 C160,264 178,256 194,250 H222 C238,256 256,264 256,292 V346 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="208" cy="222" rx="32" ry="32" fill="#fde7c7" stroke="#0f172a" stroke-width="3"/>
+<g transform="translate(198,226) rotate(0) scale(1)">
+<ellipse cx="-11" cy="-5" rx="3.8" ry="3.8" fill="#0f172a"/>
+<ellipse cx="11" cy="-5" rx="3.8" ry="3.8" fill="#0f172a"/>
+<path d="M-9,13 H9" fill="none" stroke="#0f172a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M-6,376 L14,312 H287 L307,376 Z" fill="#d08a55" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-6" y="376" width="313" height="130" rx="0" fill="#b5652e" stroke="#0f172a" stroke-width="3"/>
+<ellipse cx="96" cy="356" rx="50" ry="11" fill="#86461c"/>
+<g transform="translate(84,360) rotate(0) scale(0.9)">
+<path d="M-46,-8 V-116 C-46,-150 -17,-152 -16,-182 V-196 H16 V-182 C17,-152 46,-150 46,-116 V-8 Q46,0 38,0 H-38 Q-46,0 -46,-8 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26,0 V-116 C26,-148 6,-150 6,-182 V-196 H16 V-182 C17,-152 46,-150 46,-116 V-8 Q46,0 38,0 Z" fill="#a81c1c" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-46,-8 V-116 C-46,-150 -17,-152 -16,-182 V-196 H16 V-182 C17,-152 46,-150 46,-116 V-8 Q46,0 38,0 H-38 Q-46,0 -46,-8 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36,-112 C-34,-138 -12,-146 -9,-172" fill="none" stroke="#f26d6d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-19" y="-234" width="38" height="42" rx="4" fill="#4d9a3f" stroke="#0f172a" stroke-width="3"/>
+<rect x="6" y="-232.5" width="11.5" height="39" rx="2" fill="#33702a"/>
+<path d="M-12,-228 v30 M-4,-228 v30" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-46" y="-104" width="92" height="86" rx="0" fill="#fff8e1" stroke="#0f172a" stroke-width="3"/>
+<rect x="30" y="-102.5" width="14.5" height="83" rx="0" fill="#fdecb4"/>
+<text x="-3" y="-80" font-size="24" fill="#0f172a" font-weight="800" text-anchor="middle">HEAT</text>
+<text x="-3" y="-28" font-size="56" fill="#dc2626" font-weight="800" text-anchor="middle">7</text>
+</g>
+<rect x="124" y="112" width="172" height="46" rx="15" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<path d="M197,155 L208,184 L219,155" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="144" font-size="26" fill="#dc2626" font-weight="800" text-anchor="middle">7... is it hot?</text>
+</svg>
+<circle cx="28" cy="28" r="20" fill="#dc2626"/>
+<path d="M20 20 L36 36 M36 20 L20 36" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(309,0)">
+<svg width="301" height="500">
+<g transform="translate(34,262) rotate(0) scale(0.74)">
+<path d="M-40,-52 C-42,-74 -20,-78 0,-66 C20,-78 42,-74 40,-52 C40,-24 34,2 18,0 C10,-2 6,-4 0,-2 C-6,-4 -10,-2 -18,0 C-34,2 -40,-24 -40,-52 Z" fill="#4d9a3f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22,-70 C40,-74 42,-64 40,-52 C40,-24 34,2 18,0 C26,-16 32,-44 22,-70 Z" fill="#33702a" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40,-52 C-42,-74 -20,-78 0,-66 C20,-78 42,-74 40,-52 C40,-24 34,2 18,0 C10,-2 6,-4 0,-2 C-6,-4 -10,-2 -18,0 C-34,2 -40,-24 -40,-52 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28,-56 C-29,-40 -26,-28 -23,-18" fill="none" stroke="#79c267" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-10,-60 C-15,-40 -13,-18 -8,-6 M10,-60 C15,-40 13,-18 8,-6" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0,-64 C0,-74 2,-80 8,-86" fill="none" stroke="#0f172a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0,-64 C0,-74 2,-80 8,-86" fill="none" stroke="#33702a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-0.88,-0.64) rotate(0) scale(1)">
+<path d="M0,-64 C0,-74 2,-80 8,-86" fill="none" stroke="#4d9a3f" stroke-width="5.76" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-1.92,-1.44) rotate(0) scale(1)">
+<path d="M0,-64 C0,-74 2,-80 8,-86" fill="none" stroke="#79c267" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(193,262) rotate(0) scale(0.62)">
+<path d="M-46,-8 V-116 C-46,-150 -17,-152 -16,-182 V-196 H16 V-182 C17,-152 46,-150 46,-116 V-8 Q46,0 38,0 H-38 Q-46,0 -46,-8 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26,0 V-116 C26,-148 6,-150 6,-182 V-196 H16 V-182 C17,-152 46,-150 46,-116 V-8 Q46,0 38,0 Z" fill="#a81c1c" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-46,-8 V-116 C-46,-150 -17,-152 -16,-182 V-196 H16 V-182 C17,-152 46,-150 46,-116 V-8 Q46,0 38,0 H-38 Q-46,0 -46,-8 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36,-112 C-34,-138 -12,-146 -9,-172" fill="none" stroke="#f26d6d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-19" y="-234" width="38" height="42" rx="4" fill="#4d9a3f" stroke="#0f172a" stroke-width="3"/>
+<rect x="6" y="-232.5" width="11.5" height="39" rx="2" fill="#33702a"/>
+<path d="M-12,-228 v30 M-4,-228 v30" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-46" y="-104" width="92" height="86" rx="0" fill="#fff8e1" stroke="#0f172a" stroke-width="3"/>
+<rect x="30" y="-102.5" width="14.5" height="83" rx="0" fill="#fdecb4"/>
+<text x="-3" y="-80" font-size="24" fill="#0f172a" font-weight="800" text-anchor="middle">HEAT</text>
+<text x="-3" y="-28" font-size="56" fill="#dc2626" font-weight="800" text-anchor="middle">7</text>
+</g>
+<g transform="translate(262,246) rotate(-4) scale(0.54)">
+<path d="M-40,-14 C-24,-28 6,-22 20,-8 C32,4 46,10 58,26 C38,26 26,24 12,24 C-12,26 -44,20 -40,-14 Z" fill="#dc2f2f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34,8 C-18,24 24,16 54,25 C36,26 26,24 12,24 C-8,25 -26,22 -34,8 Z" fill="#a81c1c" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40,-14 C-24,-28 6,-22 20,-8 C32,4 46,10 58,26 C38,26 26,24 12,24 C-12,26 -44,20 -40,-14 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28,-12 q12,-8 22,-3 M2,-9 q10,4 14,10" fill="none" stroke="#f26d6d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-42,-12 C-38,-24 -26,-26 -20,-20 C-28,-16 -30,-8 -32,-2 Z" fill="#4d9a3f" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40,-18 C-48,-24 -50,-30 -52,-38" fill="none" stroke="#0f172a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-40,-18 C-48,-24 -50,-30 -52,-38" fill="none" stroke="#33702a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(-0.55,-0.4) rotate(0) scale(1)">
+<path d="M-40,-18 C-48,-24 -50,-30 -52,-38" fill="none" stroke="#4d9a3f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(-1.2,-0.9) rotate(0) scale(1)">
+<path d="M-40,-18 C-48,-24 -50,-30 -52,-38" fill="none" stroke="#79c267" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<rect x="-6" y="262" width="313" height="28" rx="0" fill="#eef1f4" stroke="#0f172a" stroke-width="3"/>
+<rect x="-6" y="262" width="199" height="28" rx="0" fill="#dc2f2f" stroke="#0f172a" stroke-width="3"/>
+<path d="M32,290 v-16" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M147,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193,290 v-16" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M239,290 v-9" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262,290 v-16" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="338" font-size="38" fill="#0f172a" font-weight="800" text-anchor="middle">0</text>
+<text x="32" y="362" font-size="20" fill="#0f172a" font-weight="800" text-anchor="middle">mild</text>
+<text x="193" y="338" font-size="38" fill="#dc2626" font-weight="800" text-anchor="middle">7</text>
+<text x="193" y="362" font-size="20" fill="#0f172a" font-weight="800" text-anchor="middle"></text>
+<text x="255" y="338" font-size="38" fill="#0f172a" font-weight="800" text-anchor="middle">10</text>
+<text x="255" y="362" font-size="20" fill="#0f172a" font-weight="800" text-anchor="middle">hottest</text>
+<path d="M34,546 V488 C34,460 52,452 68,446 H96 C112,452 130,460 130,488 V546 Z" fill="#2f6be0" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102,449 C120,456 130,464 130,488 V546 H116 V488 C116,470 114,458 102,449 Z" fill="#1f4aa8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34,546 V488 C34,460 52,452 68,446 H96 C112,452 130,460 130,488 V546 Z" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="82" cy="418" rx="32" ry="32" fill="#fde7c7" stroke="#0f172a" stroke-width="3"/>
+<g transform="translate(90,412) rotate(0) scale(1)">
+<ellipse cx="-11" cy="-5" rx="3.8" ry="3.8" fill="#0f172a"/>
+<ellipse cx="11" cy="-5" rx="3.8" ry="3.8" fill="#0f172a"/>
+<path d="M-11,9 Q0,20 11,9" fill="none" stroke="#0f172a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="130" y="392" width="160" height="46" rx="15" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<path d="M133,404 L117,420 L133,424" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="424" font-size="26" fill="#0f766e" font-weight="800" text-anchor="middle">Quite hot!</text>
+</svg>
+<circle cx="28" cy="28" r="20" fill="#0f766e"/>
+<path d="M18 29 L25 36 L38 21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1587 1123" font-family="'Noto Sans', sans-serif" fill="#1c1c1c" role="img" aria-labelledby="t d">
+<title id="t">When a guest says they have an allergy</title>
+<desc id="d">Ask what the allergy is and write it on the order. Look up the dish in the allergy folder. Green list: serve it. Red list: never serve it, offer something from the green list. Not in the folder: ask the chef; if the chef is sure it's fine, serve it; if not sure, don't serve it. If the guest feels unwell after eating, call 112 first, then the manager.</desc>
+<rect width="1587" height="1123" fill="#fff"/>
+<text x="60" y="94" font-size="62" font-weight="700">When a guest says they have an allergy</text>
+<text x="1527" y="94" font-size="20" fill="#666" text-anchor="end">28 December 2026</text>
+
+<rect x="60" y="130" width="1467" height="86" rx="10" fill="#ececec"/>
+<text x="90" y="188" font-size="40"><tspan font-weight="700">1</tspan><tspan x="140">Ask what the allergy is, and <tspan font-weight="700">write it on the order</tspan></tspan></text>
+<path d="M60 276 V262 Q60 252 70 252 H300 L322 272 H1517 Q1527 272 1527 282 V348 Q1527 358 1517 358 H70 Q60 358 60 348Z" fill="#ececec"/>
+<text x="90" y="326" font-size="40"><tspan font-weight="700">2</tspan><tspan x="140">Look up the dish in the <tspan font-weight="700">allergy folder</tspan></tspan></text>
+
+<g fill="none" stroke="#1c1c1c" stroke-width="6">
+<path d="M793 216V252M157 358V440M793 358V650M1204 358V440M683 753H498M903 753H1089"/>
+</g>
+<path d="M779 248h28l-14 22zM143 438h28l-14 22zM779 648h28l-14 22zM1190 438h28l-14 22zM502 739v28l-22-14zM1085 739v28l22-14z"/>
+<g font-size="34" font-weight="700">
+<text x="182" y="418">On the green list</text>
+<text x="818" y="418">Not in the folder</text>
+<text x="1229" y="418">On the red list</text>
+</g>
+
+<rect x="60" y="460" width="420" height="376" rx="10" fill="#cdebd0" stroke="#1d6b2c" stroke-width="5"/>
+<text x="270" y="668" font-size="64" font-weight="700" fill="#12491d" text-anchor="middle">Serve it</text>
+
+<g fill="#fff" text-anchor="middle">
+<rect x="1107" y="460" width="420" height="180" rx="10" fill="#b01722"/>
+<text x="1317" y="524" font-size="46" font-weight="700">Never serve it</text>
+<text x="1317" y="576" font-size="32">Offer something</text>
+<text x="1317" y="616" font-size="32">from the green list</text>
+<rect x="1107" y="670" width="420" height="166" rx="10" fill="#b01722"/>
+<text x="1317" y="769" font-size="46" font-weight="700">Don't serve it</text>
+</g>
+
+<rect x="683" y="670" width="220" height="166" rx="10" fill="#ececec"/>
+<g text-anchor="middle" font-size="40" font-weight="700"><text x="793" y="742">Ask</text><text x="793" y="792">the chef</text></g>
+<g text-anchor="middle" font-size="28"><text x="590" y="696">Chef is sure</text><text x="590" y="730">it's fine</text><text x="996" y="696">Chef is</text><text x="996" y="730">not sure</text></g>
+
+<rect x="60" y="890" width="1467" height="178" rx="10" fill="#1c1c1c"/>
+<g fill="#fff">
+<text x="96" y="970" font-size="40">Guest feels unwell</text><text x="96" y="1022" font-size="40">after eating?</text>
+<text x="540" y="1010" font-size="84" font-weight="700">Call 112 first</text>
+<path d="M1122 976H1162" stroke="#fff" stroke-width="6"/><path d="M1158 962v28l22-14z"/>
+<text x="1200" y="970" font-size="40">Then call</text><text x="1200" y="1022" font-size="40">the manager</text>
+</g>
+</svg>

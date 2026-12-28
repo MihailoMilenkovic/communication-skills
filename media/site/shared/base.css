@@ -1,0 +1,227 @@
+/* What the two websites share: one grid, one typeface, one kind of handle, and soft transitions.
+   Each site's style.css has its own colors and pictures. */
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+:root { --ink: #0f172a; --muted: #475569; --ground: #fbf6ea; --shade: #f3ead7; --line: #e3dac6; --card: #fff; --teal: #17757a; --hot: #ff6b35; --keep: #ffdc5e;
+  /* One grid for the page: three columns with this gap. Two of them make a column of text. */
+  --gap: 1.6rem; --two: calc(66.667% - var(--gap) / 3);
+  /* From the grid's edge to the window's edge. */
+  --out: max(1.5rem, (100vw - 71rem) / 2); }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: 4.5rem; }
+body { margin: 0; overflow-x: clip; font-family: "Bricolage", "Noto Sans", system-ui, sans-serif; font-size: 1.125rem; line-height: 1.5; color: var(--ink); background: var(--ground); }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance; font-weight: 800; }
+h1 { font-size: clamp(2.1rem, 4.4vw, 3.4rem); }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; border-radius: 6px; }
+button { font: inherit; font-weight: 700; min-height: 3rem; padding: 0.5rem 1.4rem; border: 2px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; }
+button.main { background: var(--ink); color: #fff; }
+button:hover { box-shadow: 0 0 0 3px #0f172a2b; }
+.skip { position: absolute; left: -99rem; }
+.skip:focus { left: 1rem; top: 0.5rem; background: var(--card); padding: 0.5rem 1rem; z-index: 3; }
+.menu { position: sticky; top: 0; z-index: 3; background: var(--ground); }
+/* The page dissolves under the menu, without a line. */
+.menu::after { content: ""; position: absolute; inset: 100% 0 auto; height: 1rem; background: linear-gradient(var(--ground), #fbf6ea00); pointer-events: none; }
+.menu ul { overflow-x: auto; max-width: 74rem; margin: 0 auto; padding: 0.3rem 1.5rem; display: flex; justify-content: flex-end; gap: 1.8rem; }
+.menu a { display: block; padding: 0.35rem 0; font-size: 1rem; white-space: nowrap; text-decoration: none; }
+.menu a:hover { text-decoration: underline; }
+/* The name of the site, which leads back to the top. */
+.menu .name { margin-right: auto; font-weight: 800; }
+.menu li:has(a[href="#take"]) a { margin: 0.2rem 0; padding: 0.15rem 1rem; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; }
+@media (max-width: 52rem) { .menu ul { justify-content: flex-start; } .menu .name { order: -2; margin-right: 0; } .menu li:has(a[href="#take"]) { order: -1; } }
+/* A jump to it goes to the very top, over the menu. */
+main { max-width: 74rem; margin: 0 auto; padding: 0 1.5rem 6rem; scroll-margin-top: 8rem; }
+/* A jump from the menu skips most of the room above a section. */
+.part { padding-top: 6rem; scroll-margin-top: -5rem; }
+.part h2 { text-align: center; font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.lede { text-wrap: pretty; font-size: 1.25rem; margin-top: 0.6rem; }
+.part > .lede { max-width: 44rem; margin-inline: auto; text-align: center; text-wrap: balance; }
+.lede + .lede { margin-top: 0.9rem; }
+.small { margin-top: 0.8rem; font-size: 1rem; color: var(--muted); }
+summary { cursor: pointer; font-weight: 700; padding: 0.4rem 0; }
+.source details ul { margin-top: 0.7rem; }
+
+/* The one slider. The input lies over it, unseen, and its thumb is as wide as the handle, so the
+   drawn handle is always under the finger. --at is its place, from 0 to 1. */
+.slider { --knob: 4.6rem; --nudge: 1.1rem; position: relative; height: 3.6rem; }
+.track { position: absolute; left: 0; right: 0; bottom: 1.35rem; height: 0.9rem; border-radius: 999px; border: 2px solid var(--ink); background: var(--card); }
+.knob { position: absolute; bottom: 0.3rem; left: calc(var(--at, 0) * (100% - var(--knob))); width: var(--knob); height: 3rem; border-radius: 999px; border: 3px solid var(--ink); box-shadow: 0 4px 0 #0f172a40; background: var(--hot) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 40" fill="none" stroke="%230f172a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12L7 20L15 28M53 12L61 20L53 28M27 12V28M34 12V28M41 12V28"/></svg>') center / contain no-repeat; }
+.slider input { -webkit-appearance: none; appearance: none; position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: grab; touch-action: pan-y; }
+.slider input:active { cursor: grabbing; }
+.slider input::-webkit-slider-runnable-track { height: 100%; }
+.slider input::-webkit-slider-thumb { -webkit-appearance: none; width: 4.6rem; height: 100%; }
+.slider input::-moz-range-thumb { width: 4.6rem; height: 100%; border: 0; border-radius: 0; }
+.slider:hover .knob { box-shadow: 0 4px 0 #0f172a40, 0 0 0 5px #ff6b3540; }
+.slider:has(input:active) .knob { box-shadow: 0 1px 0 #0f172a40; transform: translateY(3px); }
+.slider:has(:focus-visible) .knob { outline: 3px solid #2563eb; outline-offset: 3px; }
+
+/* The way into the maths: one wide picture of what is behind it, a line that says what is there,
+   and a button. All of it is the summary, so a click anywhere opens the maths, and one more closes
+   it. A second button closes it from its end. */
+.way-in { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--gap); align-items: center; padding: 1.6rem; border-radius: 20px; border: 2px solid #35536c; background: #12273c; color: #fbf6ea; list-style: none; font-weight: 400; transition: border-color 0.2s; }
+.way-in::-webkit-details-marker { display: none; }
+.way-in:hover { border-color: var(--hot); }
+.way-in .picture { grid-area: 1 / 2; }
+.way-in .picture svg { display: block; width: 100%; }
+.tells > * { display: block; }
+.tells strong { font-size: clamp(1.45rem, 2.6vw, 2rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
+.tells strong + span { margin: 0.8rem 0 1.4rem; line-height: 1.45; text-wrap: pretty; color: #c9d6e2; }
+.go { width: fit-content; border: 0; border-radius: 999px; padding: 0.7rem 1.7rem; background: var(--hot); color: var(--ink); font-size: 1.3rem; font-weight: 800; box-shadow: 0 5px 0 #0006; transition: translate 0.15s; }
+.way-in:hover .go, button.go:hover { translate: 0 -2px; box-shadow: 0 7px 0 #0006; }
+.go i { font-style: normal; }
+.go .shut, .maths-fold[open] > summary .open { display: none; }
+.maths-fold[open] > summary .shut { display: inline; }
+.back { margin-top: 3.5rem; text-align: center; }
+/* The lines of the picture draw themselves, once. Each has a length of 1. */
+.way-in polyline { stroke-dasharray: 1; }
+.way-in.waits polyline { stroke-dashoffset: 1; }
+.idea { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem var(--gap); align-items: start; margin-top: 4.5rem; }
+.idea h3 { font-size: clamp(1.5rem, 3vw, 1.9rem); }
+.idea h4 { margin: 0; font-size: 1.125rem; line-height: 1.25; }
+.idea p + p, .idea h3 + p, .idea h4 + p { margin-top: 0.8rem; }
+.idea.wide { grid-template-columns: minmax(0, 1fr); }
+.idea.wide > .words, .idea.wide > .maths { width: 100%; max-width: 44rem; margin-inline: auto; }
+.idea.wide > .words > h3, .idea.wide > .words > h3 + p { text-align: center; }
+.inside p { text-wrap: pretty; }
+.idea.wide > .words > h3 + p { text-wrap: balance; }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.2rem 1.4rem; min-width: 0; }
+.panel svg { display: block; width: 100%; }
+.panel svg text { font-family: "Bricolage", sans-serif; }
+/* A formula, and then what it says. */
+.maths { border-left: 5px solid var(--keep); padding-left: 1.4rem; }
+/* The words and their picture stand side by side, and the formula in the middle under both. */
+.idea:not(.wide) { align-items: center; }
+.idea:not(.wide) > .maths { grid-column: 1 / -1; width: 100%; max-width: 44rem; margin-inline: auto; }
+.maths math { font-size: 1.3rem; width: max-content; max-width: 100%; margin: 0.2rem 0 0.6rem; }
+.maths p + math { margin-top: 1.4rem; }
+.pair, .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem var(--gap); }
+.columns { align-items: start; }
+.pair { gap: 1rem 1.6rem; }
+.big { font-size: 1.35rem; font-weight: 700; line-height: 1.2; }
+.big b { font-size: 2.4rem; font-weight: 800; }
+/* What to take away, and where the page comes from: a picture, then two lines. */
+.card { background: var(--card); border: 1px solid var(--line); border-top: 10px solid var(--color, var(--ink)); border-radius: 18px; padding: 1rem 1.1rem 1.2rem; }
+.card h3 { font-size: 1.45rem; }
+.cards, .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: 1.6rem; align-items: start; }
+/* Four things to keep stand in one row, or in two rows of two. */
+@media (min-width: 64rem) { .cards:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.1rem; } }
+.sketch { background: #eef1f5; border-radius: 12px; }
+.sketch img { display: block; height: 14rem; max-width: 100%; object-fit: contain; }
+/* Four cards stand in one row, as three do. */
+.robot { display: block; height: 11rem; max-width: 100%; }
+/* The way to the other site: one slim banner, and all of it is the link. */
+.next { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: var(--gap); padding: 0.9rem 1.4rem; border: 2px solid var(--ink); border-radius: 16px; font-size: 1.25rem; text-decoration: none; transition: background-color 0.2s; }
+.next b { font-weight: 800; }
+.next::after { content: "\2192"; font-size: 1.6rem; line-height: 1; transition: translate 0.2s; }
+.next:hover { background: var(--card); }
+.next:hover::after { translate: 0.4rem; }
+/* One request, drawn twice. A click opens a drawing in full. */
+/* The way to the skill: the same banner, with the robot. */
+/* What was made with a skill: large pictures of one shape. */
+.made video, .made img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 16px; }
+.made video { background: #000; }
+.made img { box-shadow: 0 0 0 1px var(--line); }
+/* The design of this website, with the visitor's own screen in it (mirror.js). The middle of the screen
+   is where the design leaves room for it. Each copy is as large as the window, made small. */
+.design { position: relative; }
+.mirror { position: absolute; left: var(--screen-x); top: var(--screen-y); width: 30%; aspect-ratio: 16 / 9; translate: -50% -50%; overflow: hidden; border-radius: 6px; background: var(--ground); box-shadow: 0 0 0 2px var(--ink); }
+/* A picture of the screen, until the page runs. */
+.mirror > img { height: 100%; border-radius: 0; object-fit: cover; box-shadow: none; }
+.glass { position: absolute; top: 0; left: 0; width: var(--window-width); height: var(--window-height); overflow: hidden; isolation: isolate; transform: scale(var(--small)); transform-origin: 0 0; background: var(--ground); }
+.glass .copied { position: absolute; margin: 0; }
+.glass .menu { z-index: 3; }
+.glass .strip:has([data-mirror]) { position: relative; display: block; overflow: clip; }
+/* The screen in the screen has the same size and place as the first one. */
+.glass .mirror { width: calc(var(--window-width) * var(--small)) !important; height: calc(var(--window-height) * var(--small)) !important; }
+.pointer { position: absolute; z-index: 4; left: 0; top: 0; width: 1.6rem !important; translate: -9rem -9rem; fill: var(--ink); stroke: #fff; stroke-width: 1.5; }
+/* The stop where the visitor is. */
+.design .here { position: absolute; left: var(--screen-x); top: var(--stop-y); width: 3.6%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; border: 3px solid var(--hot); opacity: 0; }
+@media (prefers-reduced-motion: no-preference) { .design .here { animation: here 2.4s ease-out infinite; } }
+@keyframes here { from { scale: 0.8; opacity: 0.9; } 70%, to { scale: 2.3; opacity: 0; } }
+/* The end of the page: the skill. */
+.get { display: flex; align-items: center; justify-content: center; gap: 3rem; max-width: 56rem; margin: 1.4rem auto 2.4rem; padding: 2rem 3rem; border-radius: 24px; background: #fff; border: 1px solid var(--line); }
+.get .robot { flex: none; width: 15rem; height: auto; }
+.get p { margin: 0 0 1.4rem; font-size: 1.25rem; text-wrap: pretty; }
+.get .go { display: inline-block; background: var(--ink); color: #fff; box-shadow: none; text-decoration: none; font-size: 1.15rem; }
+.get .go:hover { box-shadow: 0 0 0 3px #0f172a2b; }
+@media (max-width: 42rem) { .get { flex-direction: column; gap: 1rem; padding: 1.6rem; text-align: center; } .get .robot { width: 11rem; } }
+.made figcaption { margin-top: 0.8rem; text-align: center; text-wrap: balance; }
+/* A number in brackets, and the entry that it leads to. */
+.cite { position: relative; font-size: 0.85em; font-weight: 800; text-decoration: none; color: var(--cite, #0b5a60); border-radius: 4px; }
+.cite:hover { text-decoration: underline; }
+/* A finger needs more room than the number has. */
+.cite::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 26px); height: 26px; transform: translate(-50%, -50%); }
+.references { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: 0.9rem; text-align: left; text-wrap: pretty; font-size: 1rem; line-height: 1.45; }
+.references li { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); padding: 0.2rem 0.5rem; border-radius: 8px; overflow-wrap: anywhere; }
+.references .up { text-decoration: none; font-weight: 700; padding: 0 0.3rem; }
+.source { max-width: 44rem; margin: 1.4rem auto 0; text-align: center; text-wrap: balance; }
+.source summary { width: fit-content; margin: 1.2rem auto 0; }
+.source p + p { margin-top: 0.6rem; }
+
+/* Sections meet softly: some have a tint that comes and goes. */
+.tint { position: relative; }
+.tint::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(-1 * var(--out)) -5rem; background: linear-gradient(transparent, var(--shade) 9rem calc(100% - 9rem), transparent); }
+.tint + .tint::before { background: linear-gradient(var(--shade) calc(100% - 9rem), transparent); }
+.tint:has(+ .tint)::before { bottom: 0; background: linear-gradient(transparent, var(--shade) 9rem); }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .references li:target, .cite:target { animation: found 2.6s ease-out; }
+  @keyframes found { from, 40% { background: var(--keep); } }
+  .way-in.seen polyline { transition: stroke-dashoffset 1.6s 0.3s ease-in-out; }
+  .maths-fold[open] > .inside { animation: arrive 0.45s ease-out; }
+  @keyframes arrive { from { opacity: 0; } }
+  /* The handle moves a little by itself, once, to say that it can. */
+  .slider.seen .knob { animation: nudge 1.3s 0.6s ease-in-out; }
+  @keyframes nudge { 30%, 75% { translate: var(--nudge); } 50% { translate: calc(var(--nudge) / 4); } }
+}
+@media (max-width: 70rem) {
+  .columns { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 52rem) {
+  :root { --out: 1rem; }
+  h1 { font-size: min(2.1rem, 7.6vw); }
+  /* What doesn't fit on a phone scrolls sideways. */
+  .menu ul { padding: 0.2rem 1rem; gap: 1.2rem; justify-content: safe center; scrollbar-width: none; }
+  .menu a { font-size: 0.9rem; }
+  main { padding-left: 1rem; padding-right: 1rem; }
+  .part { padding-top: 4.5rem; }
+  .lede { font-size: 1.125rem; }
+  .cards, .three { grid-template-columns: minmax(0, 1fr); }
+  .way-in { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; padding: 1rem; }
+  .way-in .picture { grid-area: auto; }
+  .idea { grid-template-columns: minmax(0, 1fr); margin-top: 3.5rem; }
+  .panel { padding: 1rem; }
+  .pair { gap: 1rem; }
+  .maths { padding-left: 1rem; }
+  .maths math { font-size: 1.05rem; }
+}
+@media (max-width: 23rem) { .maths math { font-size: 0.85rem; } }
+
+/* A row that scrolls to the right (carousel.js). It runs to the edges of the window, where the cards
+   fade. The arrows stand in the margins. */
+.view { position: relative; }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * var(--gap)) / 4); gap: var(--gap); margin: 1rem calc(-1 * var(--out)) 0; padding: 0.5rem var(--out) 0.8rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--out); overscroll-behavior-x: contain; scrollbar-width: none; mask: linear-gradient(90deg, #0000, #000 var(--out), #000 calc(100% - var(--out)), #0000); }
+.strip > * { scroll-snap-align: start; }
+@media (hover: hover) { .strip, .reel.runs { cursor: grab; } }
+/* The script moves the parts, and the row doesn't scroll. A finger still scrolls the page up and down. */
+.strip.runs { overflow: clip visible; scroll-snap-type: none; }
+.strip.runs, .reel.runs { touch-action: pan-y pinch-zoom; }
+.dragged { cursor: grabbing; user-select: none; }
+.sides { position: absolute; z-index: 1; inset: 0 calc(-1 * var(--out)); display: flex; justify-content: space-between; align-items: stretch; pointer-events: none; color: var(--ink); }
+.arrow { width: min(var(--out), 4.5rem); min-height: 9rem; padding: 0; border: 0; border-radius: 12px; background: none; color: inherit; display: grid; place-items: center; pointer-events: auto; opacity: 0.75; transition: opacity 0.2s; }
+.arrow:hover { box-shadow: none; opacity: 1; }
+.arrow svg { width: min(2.6rem, 100%); fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-reduced-motion: reduce) { .arrow { transition: none; } }
+@media (max-width: 70rem) { .strip { grid-auto-columns: calc((100% - 2 * var(--gap)) / 3); } }
+/* On a phone people swipe, and an arrow would cover the words. */
+@media (max-width: 52rem) { .strip { grid-auto-columns: calc((100% - var(--gap)) / 2); gap: 1rem; } .sides { display: none; } }
+@media (max-width: 36rem) { .strip { grid-auto-columns: min(80%, 17rem); } }
+/* One at a time: each part of the row is as wide as the page. */
+.strip.whole { grid-auto-columns: 100%; }
+/* A picture, its caption and the heading fit the window together. */
+.strip.made { --col: min(71rem, 100vw - 3rem, (100svh - 20rem) * 16 / 9); --side: calc(50vw - var(--col) / 2); grid-auto-columns: var(--col); padding-inline: var(--side); scroll-padding-inline: var(--side); }
+@media (max-width: 52rem) { .strip.made { --col: calc(100vw - 3rem); } }

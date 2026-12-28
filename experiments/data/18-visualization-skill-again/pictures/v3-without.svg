@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Noto Sans', sans-serif">
+<title>Canteen food waste in kg per week, weeks 36 to 46</title>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="80" y="104" font-size="92" font-weight="700" fill="#1d2a33">Smaller plates, a third less waste</text>
+<text x="80" y="168" font-size="46" fill="#46545e">Food we throw away each week, in kg</text>
+<g fill="#7b858c">
+<rect x="80" y="367" width="116" height="583"/>
+<rect x="224" y="386.25" width="116" height="563.75"/>
+<rect x="368" y="350.5" width="116" height="599.5"/>
+<rect x="512" y="375.25" width="116" height="574.75"/>
+</g>
+<g fill="#0b7a4b">
+<rect x="656" y="479.75" width="116" height="470.25"/>
+<rect x="800" y="515.5" width="116" height="434.5"/>
+<rect x="1088" y="540.25" width="116" height="409.75"/>
+<rect x="1232" y="532" width="116" height="418"/>
+<rect x="1376" y="562.25" width="116" height="387.75"/>
+<rect x="1520" y="570.5" width="116" height="379.5"/>
+</g>
+<rect x="944" y="774" width="116" height="176" fill="#e3e8ea" stroke="#9aa5ab" stroke-width="3" stroke-dasharray="10 8"/>
+<g font-size="56" font-weight="700" text-anchor="middle" fill="#56626a">
+<text x="138" y="351">212</text><text x="282" y="370">205</text><text x="426" y="334">218</text><text x="570" y="359">209</text>
+<g fill="#0b7a4b"><text x="714" y="464">171</text><text x="858" y="499">158</text><text x="1146" y="524">149</text><text x="1290" y="516">152</text><text x="1434" y="546">141</text><text x="1578" y="554">138</text></g>
+<text x="1002" y="758" font-size="40">64</text>
+</g>
+<g font-size="32" text-anchor="middle" fill="#46545e"><text x="1002" y="828">Break:</text><text x="1002" y="868">open</text><text x="1002" y="908">2 days</text></g>
+<g font-size="40" text-anchor="middle" fill="#46545e">
+<text x="138" y="1000">36</text><text x="282" y="1000">37</text><text x="426" y="1000">38</text><text x="570" y="1000">39</text><text x="714" y="1000">40</text><text x="858" y="1000">41</text><text x="1002" y="1000">42</text><text x="1146" y="1000">43</text><text x="1290" y="1000">44</text><text x="1434" y="1000">45</text><text x="1578" y="1000">46</text>
+</g>
+<text x="80" y="1048" font-size="36" fill="#46545e">Week</text>
+<path d="M642 210V950" stroke="#0b7a4b" stroke-width="5"/>
+<text x="80" y="252" font-size="56" font-weight="700" fill="#56626a">Old plates</text>
+<text x="666" y="252" font-size="56" font-weight="700" fill="#0b7a4b">Smaller plates from week 40</text>
+<path d="M80 592.5H1658" stroke="#fff" stroke-width="12"/>
+<path d="M80 592.5H1658" stroke="#c2410c" stroke-width="6" stroke-dasharray="20 10"/>
+<path d="M70 950H1646" stroke="#1d2a33" stroke-width="4"/>
+<g font-size="50" font-weight="700" fill="#c2410c"><text x="1672" y="610">Goal:</text><text x="1672" y="668">under</text><text x="1672" y="726">130 kg</text></g>
+</svg>

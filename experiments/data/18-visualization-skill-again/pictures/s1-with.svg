@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="556" viewBox="0 0 680 556" font-family="'Noto Sans', sans-serif" font-size="16" fill="#222" role="img" aria-labelledby="t d">
+<title id="t">Four of our ten pages miss the 2.5 s target</title>
+<desc id="d">Median seconds to load, 10 to 16 November: /search 6.4, /reviews 5.2 (only 12 loads measured, so rough), /checkout 4.9, /orders 3.8, /account 2.3, /basket 2.1, /product 1.7, /login 1.1, /help 0.9, /home 0.8. The target is under 2.5 seconds. All pages except /reviews have thousands of measured loads.</desc>
+<defs>
+<pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><rect width="3" height="8" fill="#c8420a"/></pattern>
+</defs>
+<rect width="680" height="556" fill="#fff"/>
+<text x="24" y="42" font-size="24" font-weight="700">Four of our ten pages miss the 2.5 s target</text>
+<text x="24" y="68" fill="#555">Median seconds to load, 10 to 16 November</text>
+<text x="320" y="114" text-anchor="middle" font-size="14" font-weight="700">Target: under 2.5 s</text>
+
+<g font-weight="700">
+<text x="24" y="154">/search</text>
+<text x="24" y="192">/reviews</text>
+<text x="24" y="230">/checkout</text>
+<text x="24" y="268">/orders</text>
+<g text-anchor="end">
+<text x="156" y="154">6.4</text>
+<text x="156" y="192">5.2</text>
+<text x="156" y="230">4.9</text>
+<text x="156" y="268">3.8</text>
+</g>
+</g>
+<text x="24" y="306">/account</text>
+<text x="24" y="344">/basket</text>
+<text x="24" y="382">/product</text>
+<text x="24" y="420">/login</text>
+<text x="24" y="458">/help</text>
+<text x="24" y="496">/home</text>
+<g text-anchor="end">
+<text x="156" y="306">2.3</text>
+<text x="156" y="344">2.1</text>
+<text x="156" y="382">1.7</text>
+<text x="156" y="420">1.1</text>
+<text x="156" y="458">0.9</text>
+<text x="156" y="496">0.8</text>
+</g>
+
+<g fill="#c8420a">
+<rect x="170" y="135" width="384" height="26"/>
+<rect x="171" y="174" width="310" height="24" fill="url(#h)" stroke="#c8420a" stroke-width="2"/>
+<rect x="170" y="211" width="294" height="26"/>
+<rect x="170" y="249" width="228" height="26"/>
+</g>
+<g fill="#b8b8b8">
+<rect x="170" y="287" width="138" height="26"/>
+<rect x="170" y="325" width="126" height="26"/>
+<rect x="170" y="363" width="102" height="26"/>
+<rect x="170" y="401" width="66" height="26"/>
+<rect x="170" y="439" width="54" height="26"/>
+<rect x="170" y="477" width="48" height="26"/>
+</g>
+
+<path d="M320 122V508" stroke="#fff" stroke-width="5"/>
+<path d="M320 122V508" stroke="#222" stroke-width="2"/>
+
+<g font-size="14">
+<text x="564" y="153">3.9 s over</text>
+<text x="492" y="183">2.7 s over</text>
+<text x="492" y="201">Rough: only 12 loads</text>
+<text x="474" y="229">2.4 s over</text>
+<text x="408" y="267">1.3 s over</text>
+<text x="24" y="536" fill="#555">All pages except /reviews have thousands of measured loads.</text>
+</g>
+</svg>

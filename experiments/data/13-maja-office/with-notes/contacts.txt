@@ -1,0 +1,6 @@
+# Contacts
+- Nina Kos, nina@brightwater.example. Works from Lisbon.
+- Tomas Berg, tomas@brightwater.example. Finance. Not in on Fridays.
+- Priya Nair, priya@brightwater.example. Operations.
+- Gerd Weiss, g.weiss@lindner.example. Our supplier. Comes by train from Hamburg, three hours each way.
+- Lena Roth, lena@brightwater.example. Office manager, books the rooms.

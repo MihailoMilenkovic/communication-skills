@@ -1,0 +1,17 @@
+FOR DANA: order 2274, Amir Haddad (green glass lamp, 120 euros)
+
+Promised to him: an answer tomorrow (counted from 26 December, so 27 December, a Sunday).
+Needed: a day from the workshop for the glass. orders.csv shows the lamp not sent.
+He wanted it for his wife's birthday on 20 December. He has not asked for money back.
+
+--- His letter ---
+From: Amir Haddad
+Date: 10 December
+Subject: Order 2274
+
+Hello,
+
+I ordered a green glass lamp on the 1st, for my wife's birthday on the 20th.
+When will it be here?
+
+Amir Haddad

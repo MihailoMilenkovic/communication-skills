@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="&quot;Noto Sans&quot;, sans-serif" role="img">
+<title>Smaller plates, a third less food waste</title>
+<desc>Kilos of food thrown away per week in the whole canteen, weeks 36 to 46: 212, 205, 218, 209, then with smaller plates from week 40: 171, 158, 64 (autumn break, open only 2 days), 149, 152, 141, 138. The average before was 211, so week 46 is 35% lower. The goal is under 130. About 640 lunches a day in a normal week throughout.</desc>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="60" y="118" font-size="84" font-weight="700" fill="#1f2328">Smaller plates, a third less food waste</text>
+<text x="60" y="184" font-size="38" fill="#50565e">Kilos thrown away per week, whole canteen. Still about 640 lunches a day, as before.</text>
+
+<g fill="#b4b9bf">
+<rect x="62" y="289" width="116" height="636"/>
+<rect x="204" y="310" width="116" height="615"/>
+<rect x="346" y="271" width="116" height="654"/>
+<rect x="488" y="298" width="116" height="627"/>
+</g>
+<g fill="#0b7a4b">
+<rect x="664" y="412" width="116" height="513"/>
+<rect x="806" y="451" width="116" height="474"/>
+<rect x="1090" y="478" width="116" height="447"/>
+<rect x="1232" y="469" width="116" height="456"/>
+<rect x="1374" y="502" width="116" height="423"/>
+<rect x="1516" y="511" width="116" height="414"/>
+</g>
+<rect x="949.5" y="734.5" width="113" height="189" fill="#fff" stroke="#50565e" stroke-width="3" stroke-dasharray="9 7"/>
+
+<path d="M62 535H1646" stroke="#fff" stroke-width="10"/>
+<path d="M62 535H1646" stroke="#1f2328" stroke-width="5" stroke-dasharray="18 10"/>
+<g font-size="40" font-weight="700" fill="#1f2328">
+<text x="1660" y="529">Goal:</text>
+<text x="1660" y="577">under 130</text>
+</g>
+
+<g font-size="44" font-weight="700" text-anchor="middle" fill="#50565e">
+<text x="120" y="275">212</text>
+<text x="262" y="296">205</text>
+<text x="404" y="257">218</text>
+<text x="546" y="284">209</text>
+<text x="1006" y="719">64</text>
+<g fill="#0b7a4b">
+<text x="722" y="398">171</text>
+<text x="864" y="437">158</text>
+<text x="1148" y="464">149</text>
+<text x="1290" y="455">152</text>
+<text x="1432" y="488">141</text>
+<text x="1574" y="495" font-size="60">138</text>
+</g>
+</g>
+<g font-size="27" text-anchor="middle" fill="#50565e">
+<text x="1006" y="598">Autumn</text>
+<text x="1006" y="632">break, open</text>
+<text x="1006" y="666">only 2 days</text>
+</g>
+
+<path d="M620 292H1632" stroke="#50565e" stroke-width="3"/>
+<text x="664" y="276" font-size="38" fill="#50565e">Average before: 211</text>
+<path d="M1574 292V415" stroke="#0b7a4b" stroke-width="12"/>
+<path d="M1547 408h54l-27 34z" fill="#0b7a4b"/>
+<text x="1530" y="396" font-size="116" font-weight="700" text-anchor="end" fill="#0b7a4b">−35%</text>
+
+<g font-size="34" text-anchor="middle" fill="#50565e">
+<text x="120" y="969">Week 36</text><text x="262" y="969">37</text><text x="404" y="969">38</text><text x="546" y="969">39</text>
+<text x="722" y="969">40</text><text x="864" y="969">41</text><text x="1006" y="969">42</text><text x="1148" y="969">43</text><text x="1290" y="969">44</text><text x="1432" y="969">45</text><text x="1574" y="969">46</text>
+</g>
+<path d="M62 987H604" stroke="#50565e" stroke-width="6"/>
+<path d="M664 987H1632" stroke="#0b7a4b" stroke-width="6"/>
+<g font-size="50" font-weight="700" text-anchor="middle">
+<text x="333" y="1045" fill="#50565e">Old plates</text>
+<text x="1148" y="1045" fill="#0b7a4b">Smaller plates</text>
+</g>
+</svg>
