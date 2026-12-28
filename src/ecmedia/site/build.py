@@ -130,12 +130,10 @@ def page(site: Site, content: str) -> str:
 
 
 def _write_hosting(site: Site, out: Path) -> None:
-    """Write the two files that Cloudflare Pages reads: its redirects and its headers."""
+    """Write the redirects, which Cloudflare Pages reads."""
     others = {name: address for name, address in ADDRESSES.items() if name != site.name}
     moves = "".join(f"/site-{name}/* {address}/:splat 302\n" for name, address in others.items())
     (out / "_redirects").write_text(moves, encoding="utf-8")
-    # Only people who have the link should find the site.
-    (out / "_headers").write_text("/*\n  X-Robots-Tag: noindex\n", encoding="utf-8")
 
 
 def _values(site: Site, root: Path, takeaways: tuple[Takeaway, ...]) -> dict[str, str]:
