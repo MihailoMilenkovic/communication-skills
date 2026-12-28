@@ -26,6 +26,8 @@ from ecmedia.site.robot import Held, opening_svg
 from ecmedia.site.skill_drawings import Drawing, Form, Pair
 
 SKILL, SKILL_PAGE = Path("skill/SKILL.md"), Path("skill/index.html")
+# The folder of the skills in the public repository.
+SOURCE = "https://github.com/MihailoMilenkovic/communication-skills/tree/main/skills"
 # Where each AI looks for the skills of a person.
 FOLDERS = {"Claude Code": ".claude/skills", "Codex": ".agents/skills"}
 STEPS, CHECKLIST, BOX = "How to do it", "Checklist", "[ ] "
@@ -264,11 +266,11 @@ def _saves(text: str, name: str, kind: str, label: str, look: str) -> str:
     )
 
 
-def _hero(skill: Skill, title: str, download: str) -> str:
+def _hero(skill: Skill, title: str, ways: str) -> str:
     return (
         f'<a class="home" href="../index.html#take">{html.escape(skill.back)}</a>'
         f'<header class="hero">{opening_svg(skill.held)}<h1>{html.escape(title)}</h1>'
-        f"<p>{html.escape(skill.lead)}</p>{download}</header>"
+        f"<p>{html.escape(skill.lead)}</p>{ways}</header>"
     )
 
 
@@ -303,10 +305,12 @@ def skill_page(skill: Skill, text: str, address: str) -> str:
     head, body = front_matter(text)
     intro, *parts = outline(body)
     download = _saves(text, SKILL.name, "text/markdown", "Download the skill", "go")
+    source = f'<a class="go plain" href="{SOURCE}/{head["name"]}">See the source on GitHub</a>'
+    ways = f'<div class="ways">{download}{source}</div>'
     return (
-        f"{_hero(skill, intro.title, download)}"
+        f"{_hero(skill, intro.title, ways)}"
         f"{_install(head['name'], address)}"
         f"{_uses(intro.blocks)}"
         f"{''.join(_part(part, skill) for part in parts)}"
-        f'<p class="end">{download}</p>'
+        f'<div class="end">{ways}</div>'
     )

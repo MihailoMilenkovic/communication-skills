@@ -97,6 +97,13 @@ def test_the_page_offers_the_file_and_the_way_back(
     download = tab.get_by_role("link", name="Download the skill")
     expect(download).to_have_count(2)
     expect(download.first).to_be_in_viewport()
+    source = tab.get_by_role("link", name="See the source on GitHub")
+    expect(source).to_have_count(2)
+    expect(source.first).to_be_in_viewport()
+    # The address ends with the path of the skill in this repository.
+    address = source.first.get_attribute("href")
+    assert address is not None
+    assert (ROOT / address.partition("/tree/main/")[2] / "SKILL.md").is_file()
     with tab.expect_download() as saved:
         download.first.click()
     assert saved.value.path().read_text(encoding="utf-8") == _text(ROOT, site)
