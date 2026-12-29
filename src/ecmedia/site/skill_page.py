@@ -26,10 +26,11 @@ from ecmedia.site.robot import Held, opening_svg
 from ecmedia.site.skill_drawings import Drawing, Form, Pair
 
 SKILL, SKILL_PAGE = Path("skill/SKILL.md"), Path("skill/index.html")
-# The folder of the skills in the public repository.
-SOURCE = "https://github.com/MihailoMilenkovic/communication-skills/tree/main/skills"
-# Where each AI looks for the skills of a person.
-FOLDERS = {"Claude Code": ".claude/skills", "Codex": ".agents/skills"}
+# The public repository, and the folder of its skills.
+REPOSITORY = "MihailoMilenkovic/communication-skills"
+SOURCE = f"https://github.com/{REPOSITORY}/tree/main/skills"
+# The name of each AI for the installer.
+AGENTS = {"Claude Code": "claude-code", "Codex": "codex"}
 STEPS, CHECKLIST, BOX = "How to do it", "Checklist", "[ ] "
 
 _MARKDOWN = MarkdownIt("commonmark").enable("table")
@@ -283,33 +284,30 @@ def _uses(blocks: Sequence[Block]) -> str:
     return _band("When an AI uses it", f'<ul class="uses">{tiles}</ul>')
 
 
-def _install(name: str, address: str) -> str:
-    """One line to type for each AI, which puts the skill where it looks for skills."""
+def _install(name: str) -> str:
+    """One line to type for each AI, which installs the whole folder of the skill."""
     lines = "".join(
-        f"<div><h3>{ai}</h3><pre><code>curl -fsSL --create-dirs \\\n"
-        f"  -o ~/{folder}/{name}/{SKILL.name} \\\n  {address}/{SKILL}</code></pre></div>"
-        for ai, folder in FOLDERS.items()
+        f"<div><h3>{ai}</h3><pre><code>npx skills add {REPOSITORY} \\\n"
+        f"  --global --skill {name} --agent {agent}</code></pre></div>"
+        for ai, agent in AGENTS.items()
     )
     note = (
-        "Type one of these in a terminal, and start your AI again. "
-        "For any other AI, download the skill and paste it into its instructions."
+        "Type one of these in a terminal, and start your AI again. It needs Node.js. "
+        f"For any other AI, download {SKILL.name} and paste it into its instructions."
     )
     return _band("Install it", f'<div class="install">{lines}</div><p class="note">{note}</p>')
 
 
-def skill_page(skill: Skill, text: str, address: str) -> str:
-    """Return what stands in the page of the skill whose SKILL.md is `text`.
-
-    `address` is where its site is published.
-    """
+def skill_page(skill: Skill, text: str) -> str:
+    """Return what stands in the page of the skill whose SKILL.md is `text`."""
     head, body = front_matter(text)
     intro, *parts = outline(body)
-    download = _saves(text, SKILL.name, "text/markdown", "Download the skill", "go")
+    download = _saves(text, SKILL.name, "text/markdown", f"Download {SKILL.name}", "go")
     source = f'<a class="go plain" href="{SOURCE}/{head["name"]}">See the source on GitHub</a>'
     ways = f'<div class="ways">{download}{source}</div>'
     return (
         f"{_hero(skill, intro.title, ways)}"
-        f"{_install(head['name'], address)}"
+        f"{_install(head['name'])}"
         f"{_uses(intro.blocks)}"
         f"{''.join(_part(part, skill) for part in parts)}"
         f'<div class="end">{ways}</div>'

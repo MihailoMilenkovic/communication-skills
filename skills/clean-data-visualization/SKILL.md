@@ -269,7 +269,7 @@ People see it from across the room first, and only some come closer.
 
 A whole design, plan or idea on one sheet that a team hangs on the wall and works from.
 
-- Read `references/one-page-designs.md` before you draw one. If you only have this file, it's [on GitHub](https://github.com/MihailoMilenkovic/communication-skills/blob/main/skills/clean-data-visualization/references/one-page-designs.md). It has a recipe for each kind of change, a style, and finished examples of a system, a feature and a refactor. The design of an app looks like the app. For a decision that only the reader can make, draw each option.
+- Read `references/one-page-designs.md` before you draw one. It has a recipe for each kind of change, a style, and finished examples of a system, a feature and a refactor. The design of an app looks like the app. For a decision that only the reader can make, draw each option.
 - One idea, one large picture in the middle, and short notes next to the parts that they're about.
 - If it doesn't fit on one page, split the idea or make it simpler. Don't make the text smaller.
 - Put the date on it, and take it down when it's out of date.
