@@ -58,9 +58,10 @@ Assume that the reviewer reads once and runs nothing.
 
 - **Give a measured change in percent,** such as a time or a size, next to its
   before and after numbers, with the number of runs and their range. A count of
-  cases needs no percent: "3 of 3 cases failed before, and none fails now". When the runs vary a lot, lead with the part
-  that the change affects, such as "loading the photos: 20 to 90 s before, 5 s
-  now", and not with one run against a median.
+  cases needs no percent: "3 of 3 cases failed before, and none fails now".
+  When the runs vary a lot, lead with the part that the change affects, such as
+  "loading the photos: 20 to 90 s before, 5 s now", and not with one run against
+  a median.
 - **Say it once.** Leave out of the text what the picture already shows. A set
   of numbers goes in the picture or in a table, and not in both. The first lines
   can repeat the one result that matters most.
