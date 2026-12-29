@@ -30,13 +30,16 @@ the last checkpoint.
 
 `commit` returns after `Segment.sync` flushes the record's segment, so the log holds every committed change. A
 crash during an append can leave a partial record at the end of the last segment. `Record.verify` finds it by
-its checksum, and replay stops there.
+its checksum, and replay stops there. A bad checksum on any earlier record means that the log is damaged, and
+`read_records` raises `CorruptRecord`.
 
 Layout of one 64 MiB segment
 ----------------------------
     offset 0     header     magic, segment number, first sequence number (24 bytes)
     offset 24    records    length (4) | checksum (4) | sequence (8) | payload, back to back
     end          zeros      unused space, which replay reads as the end of the segment
+
+For example, a payload of 100 bytes takes 116 bytes with its frame. As the first record, it fills offsets 24 to 139.
 """
 ```
 
@@ -50,7 +53,7 @@ code. For a tutorial or an overview of a subsystem, read both. For docstrings an
 
 - **Write what the code can't say:** the reason, the limits, the units, who calls it, and what breaks without it.
 - **Leave out what the name and the types already say.** A small function with a clear name needs one line, or
-  nothing if the project allows that. Describe an argument only if its name and type leave something open.
+  nothing if the project allows that.
 - **Say only what you know.** Find the reason in the code, its tests, its history or its design note. If it isn't
   there, ask, or write that it's unknown. Never guess: readers take a comment as fact.
 - **Follow the project's conventions** for format, names, and which code needs a docstring. Document what you add or
@@ -59,22 +62,22 @@ code. For a tutorial or an overview of a subsystem, read both. For docstrings an
 **Bad:**
 
 ```python
-def user_count(team: Team) -> int:
-    """Get the user count.
+def delivery_days(order: Order) -> int:
+    """Get the delivery days.
 
     Args:
-        team: The team.
+        order: The order.
 
     Returns:
-        The user count.
+        The delivery days.
     """
 ```
 
 **Good:**
 
 ```python
-def user_count(team: Team) -> int:
-    """Return the number of billable users. Guests are not billable."""
+def delivery_days(order: Order) -> int:
+    """Count the working days from payment to delivery. The day of the payment counts as day 0."""
 ```
 
 # Modules and subsystems
@@ -88,8 +91,8 @@ def user_count(team: Team) -> int:
 5. **Each rule with the name of the code that enforces it:** "a write that times out fails to the caller
    (`retry_policy`)". Then a reviewer can check that both agree.
 6. **One word for each concept,** also across code, tests and error messages.
-7. **What a thing is, before what it isn't:** "the log holds every change until the next checkpoint", and not
-   "the log is not a cache". Keep a negative that states a real limit, such as "a page write can tear".
+7. **What a thing is, before what it isn't:** "the log holds every committed change until the next checkpoint", and not
+   "the log is not a cache". Keep a negative that states a real limit, such as "a page write is not atomic".
 
 # Classes, functions and smaller parts
 
@@ -104,9 +107,9 @@ def user_count(team: Team) -> int:
 
 ```python
 class Segment:
-    """One 64 MiB log file, from its header to the last record that was appended.
+    """One 64 MiB log file: a header, the records, and zeros in the unused space.
 
-    The writer thread owns a segment while it is the tail of the log; after that it is read-only. `tail` is the
+    The writer thread owns a segment while it is the last one in the log; after that it is read-only. `tail` is the
     offset of the first free byte, and only `append` moves it.
     """
 
@@ -119,12 +122,39 @@ def append(segment: Segment, payload: bytes) -> int:
     """
 ```
 
+## Arguments, results and errors
+
+Follow the project's format, such as `Args:`, `Returns:` and `Raises:`. If it has none, use sections for two or more
+entries, as below, and a sentence for one, as in `append`.
+
+- **Argument:** only what the type can't say, such as the unit, the range, or what `None` means.
+- **Result:** only what the first line leaves out, such as what comes back when nothing is found.
+- **Error:** only one that the caller can handle, and when it happens.
+
+```python
+def read_records(segment: Segment, start: int, limit: int) -> list[Record]:
+    """Return the records of `segment` from `start` on, in the order of their sequence numbers.
+
+    Args:
+        start: Sequence number of the first record, not its offset in the file.
+        limit: Largest number of records to return, from 1 to 1,000.
+
+    Returns:
+        An empty list if the segment ends before `start`. A partial record at the end is left out.
+
+    Raises:
+        CorruptRecord: A record before the last one doesn't match its checksum.
+    """
+```
+
+## Constants, comments, tests and errors
+
 **Bad:**
 
 ```python
 RECORDS_OFFSET = 24  # the records offset
 
-i += 1  # skip one
+offset += 16 + length  # add 16 and the length
 
 
 def test_replay_2(): ...
@@ -139,7 +169,7 @@ raise SegmentFull("record too large")
 # After the segment header: magic (8 bytes), segment number (8), first sequence number (8).
 RECORDS_OFFSET = 24
 
-i += 1  # Skip the first record: it repeats the last record of the previous segment.
+offset += 16 + length  # The length counts only the payload, without the 16-byte frame.
 
 
 def test_replay_stops_at_a_partial_record(): ...
@@ -156,8 +186,8 @@ A docstring or a comment describes the current code, for a reader who has never 
 belongs in the commit and the pull request.
 
 - When you change code, rewrite its docs as if it had always worked that way.
-- Leave out history words ("previously", "now", "no longer", "instead of"), and details that go out of date: pull
-  request and ticket numbers, plan phases, branch names, and "for now".
+- Leave out comparisons with an older version ("previously", "no longer", "now uses"), and details that go out of
+  date: pull request and ticket numbers, plan phases, branch names, and "for now".
 - If something is temporary, say who needs it and when it can be deleted: "delete when every reader
   parses version 2 segments".
 

@@ -56,18 +56,13 @@ Assume that the reviewer reads once and runs nothing.
       checkout.test.ts    +39       clicks twice
   ```
 
-- **Give a measured change in percent,** such as a time or a size, next to its
-  before and after numbers, with the number of runs and their range. A count of
-  cases needs no percent: "3 of 3 cases failed before, and none fails now".
-  When the runs vary a lot, lead with the part that the change affects, such as
-  "loading the photos: 20 to 90 s before, 5 s now", and not with one run against
-  a median.
-- **Say it once.** Leave out of the text what the picture already shows. A set
-  of numbers goes in the picture or in a table, and not in both. The first lines
-  can repeat the one result that matters most.
-- **Keep links out of the sentences,** except the one or two that prove the main
-  claim. The folder tree says where the code is. Put links to logs, runs and
-  single lines of code in `<details>`.
+- **Give a measured change in percent,** with the number of runs and their range.
+  A count needs no percent: "3 of 3 cases failed before, none now". When the runs
+  vary a lot, lead with the part that the change affects, such as "loading the
+  photos: 20 to 90 s before, 5 s now", and not with one run against a median.
+- **Say it once.** Leave out of the text what the picture already shows.
+- **Keep one or two links in the text,** for the main claim. The rest goes in
+  `<details>`.
 - **About 250 words** before the first collapsed section: what changed and why,
   the one-page design or one table, and any decision that you need. When a
   picture can say it, draw it instead of writing it. The rest goes in
