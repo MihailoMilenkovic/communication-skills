@@ -67,7 +67,7 @@ def test_an_agent_can_load_the_skill(site: Site, built: Path) -> None:
     head, _ = front_matter(text)
     # The fields of the open format (agentskills.io) that every AI accepts.
     assert set(head) == {"name", "description", "license", "metadata"}
-    assert set(head["metadata"]) == {"author", "version"}
+    assert set(head["metadata"]) == {"author"}
     assert all(isinstance(value, str) for value in head["metadata"].values())
     assert re.fullmatch(r"[a-z0-9-]{1,64}", head["name"])
     # An installer and an AI expect a skill in a folder of its name.
