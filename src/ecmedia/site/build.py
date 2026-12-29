@@ -98,7 +98,7 @@ def _write_skill(site: Site, root: Path, out: Path) -> None:
     text = (root / site.skill_file).read_text(encoding="utf-8")
     (out / SKILL.parent).mkdir()
     (out / SKILL).write_text(text, encoding="utf-8")
-    content = f'<main class="skill">{skill_page(site.skill, text, ADDRESSES[site.name])}</main>'
+    content = f'<main class="skill">{skill_page(site.skill, text)}</main>'
     styles = (f"../{BASE_STYLE}", f"../{SKILL_STYLE}")
     title = f"A skill for your AI - {site.title}"
     (out / SKILL_PAGE).write_text(

@@ -9,7 +9,7 @@ from markdown_it import MarkdownIt
 from playwright.sync_api import Browser, expect
 
 from ecmedia.site.__main__ import SITES
-from ecmedia.site.build import ADDRESSES, Site
+from ecmedia.site.build import Site
 from ecmedia.site.skill_drawings import PAIRS
 from ecmedia.site.skill_media import MEDIA
 from ecmedia.site.skill_page import SKILL, SKILL_PAGE, front_matter, outline
@@ -80,10 +80,10 @@ def test_an_agent_can_load_the_skill(site: Site, built: Path) -> None:
 def test_the_page_says_how_to_install_the_skill(site: Site, built: Path, browser: Browser) -> None:
     tab = browser.new_page()
     tab.goto((built / site.folder / SKILL_PAGE).as_uri())
-    name, address = site.skill_file.parent.name, ADDRESSES[site.name]
     assert [c.replace("\\\n ", "") for c in tab.locator(".install code").all_inner_texts()] == [
-        f"curl -fsSL --create-dirs  -o ~/{folder}/{name}/SKILL.md  {address}/skill/SKILL.md"
-        for folder in (".claude/skills", ".agents/skills")
+        "npx skills add MihailoMilenkovic/communication-skills "
+        f" --global --skill {site.skill_file.parent.name} --agent {agent}"
+        for agent in ("claude-code", "codex")
     ]
     tab.close()
 
@@ -95,7 +95,7 @@ def test_the_page_offers_the_file_and_the_way_back(
     tab = browser.new_page()
     tab.goto((built / site.folder / "index.html").as_uri())
     tab.get_by_role("link", name="See and download the skill").click()
-    download = tab.get_by_role("link", name="Download the skill")
+    download = tab.get_by_role("link", name="Download SKILL.md")
     expect(download).to_have_count(2)
     expect(download.first).to_be_in_viewport()
     source = tab.get_by_role("link", name="See the source on GitHub")
@@ -163,3 +163,15 @@ def test_every_row_of_media_is_full(built: Path, browser: Browser, width: int) -
     assert row is not None and last is not None
     assert last["x"] + last["width"] == pytest.approx(row["x"] + row["width"], abs=1)
     tab.close()
+
+
+@pytest.mark.parametrize(
+    "skill", sorted(ROOT.glob("skills/*/SKILL.md")), ids=lambda p: p.parent.name
+)
+def test_a_skill_brings_every_file_that_it_tells_an_agent_to_read(skill: Path) -> None:
+    text = skill.read_text(encoding="utf-8")
+    assert [
+        f for f in re.findall(r"`(references/[^`]+)`", text) if not (skill.parent / f).is_file()
+    ] == []
+    # Instructions on the web can change without a review here.
+    assert re.findall(r"https?://[^\s)>\"`]+\.md\b", text) == []
