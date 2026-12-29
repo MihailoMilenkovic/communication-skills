@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="992" viewBox="0 0 1000 620" font-family="Noto Sans, DejaVu Sans, Helvetica, Arial, sans-serif" fill="#1b2530">
+  <!-- Example of a one-page design for a refactor: the folders of a fictional
+       shop, before and after. one-page-designs.md has the style. -->
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1f5fa8"/></marker>
+    <marker id="ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b6773"/></marker>
+  </defs>
+  <rect width="1000" height="620" fill="#fff"/>
+
+  <text x="30" y="52" font-size="28" font-weight="700">All the code for emails moves into one folder</text>
+  <text x="30" y="88" font-size="18" fill="#5b6773">Then a refund can send a receipt too, without a copy of the code.</text>
+
+  <!-- Before -->
+  <rect x="30" y="120" width="380" height="330" rx="10" fill="#fff" stroke="#9aa5b1" stroke-width="2"/>
+  <text x="50" y="154" font-size="19" font-weight="700">Before</text>
+  <g font-size="17" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">
+    <text x="50" y="196" font-weight="700">shop/</text>
+    <text x="80" y="232">checkout.py</text>
+    <text x="80" y="268" fill="#5b6773" text-decoration="line-through">mailer.py</text>
+    <text x="80" y="304" font-weight="700">orders/</text>
+    <text x="110" y="340">order.py</text>
+    <text x="110" y="376">receipt.py</text>
+  </g>
+  <text x="190" y="268" font-size="16" fill="#5b6773">deleted, 210 lines</text>
+
+  <!-- After -->
+  <rect x="510" y="120" width="460" height="330" rx="10" fill="#fff" stroke="#9aa5b1" stroke-width="2"/>
+  <text x="530" y="154" font-size="19" font-weight="700">After</text>
+  <rect x="550" y="248" width="260" height="106" rx="10" fill="#eaf1f9" stroke="#1f5fa8" stroke-width="2"/>
+  <g font-size="17" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">
+    <text x="530" y="196" font-weight="700">shop/</text>
+    <text x="560" y="232">checkout.py</text>
+    <text x="690" y="232" font-size="16" fill="#1f5fa8" font-weight="700">+2 -9</text>
+    <text x="560" y="272" font-weight="700">emails/</text>
+    <text x="590" y="306">receipt.py</text>
+    <text x="590" y="340">send.py</text>
+    <text x="560" y="386" font-weight="700">orders/</text>
+    <text x="590" y="420">order.py</text>
+  </g>
+  <g font-size="16" font-weight="700" fill="#1f5fa8">
+    <text x="796" y="272" text-anchor="end">new</text>
+    <text x="796" y="306" text-anchor="end">moved</text>
+    <text x="796" y="340" text-anchor="end">new</text>
+  </g>
+
+  <!-- receipt.py moves -->
+  <path d="M222 370C380 370 420 300 580 300" stroke="#1f5fa8" stroke-width="2.5" fill="none" marker-end="url(#blue)"/>
+
+  <!-- checkout.py uses emails/receipt.py -->
+  <path d="M756 226H850V300H816" stroke="#5b6773" stroke-width="2" fill="none" marker-end="url(#ink)"/>
+  <text x="862" y="268" font-size="16" fill="#5b6773">uses</text>
+
+  <!-- The lines that matter -->
+  <text x="30" y="494" font-size="19" font-weight="700">The one call that changes</text>
+  <text x="340" y="494" font-size="16" fill="#5b6773" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">checkout.py:48</text>
+  <g font-size="17" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">
+    <text x="30" y="528" fill="#5b6773" text-decoration="line-through">mailer.send(order.email, build_receipt(order))</text>
+    <text x="560" y="528" fill="#1f5fa8" font-weight="700">emails.send_receipt(order)</text>
+  </g>
+  <path d="M512 522H546" stroke="#5b6773" stroke-width="2" fill="none" marker-end="url(#ink)"/>
+
+  <!-- Footer: each thing that it names is a link -->
+  <text x="30" y="590" font-size="18" fill="#5b6773">14 files that stay the same are left out. Based on main at 4f2c9a1, 2026-12-28.</text>
+</svg>

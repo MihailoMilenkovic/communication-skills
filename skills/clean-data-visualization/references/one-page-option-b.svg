@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1542" viewBox="0 0 1000 964" font-family="Noto Sans, DejaVu Sans, Helvetica, Arial, sans-serif" fill="#1b2530">
+  <!-- Example of one option of an open decision for a fictional shop: pay for a second email service, so receipts arrive in an outage. one-page-option-a.svg is the other option, on the same layout. -->
+<defs><marker id="ink" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#5b6773"/></marker><marker id="blue" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1f5fa8"/></marker></defs>
+<rect width="1000" height="964" fill="#ffffff"/>
+<text x="30" y="52" font-size="28" fill="#1b2530" font-weight="700">Option B: a second email service, 40 euros a month</text>
+<text x="30" y="88" font-size="18" fill="#5b6773">If one email service is down, the job sends through the other</text>
+<text x="30" y="150" font-size="19" fill="#1b2530" font-weight="700">How it works</text>
+<rect x="30" y="180" width="150" height="70" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="105" y="210" font-size="18" fill="#1b2530" font-weight="700" text-anchor="middle">Shop page</text>
+<text x="105" y="236" font-size="16" fill="#5b6773" text-anchor="middle">Ana pays</text>
+<path d="M180 215H212" stroke="#5b6773" stroke-width="2" marker-end="url(#ink)"/>
+<rect x="220" y="180" width="170" height="70" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="305" y="210" font-size="17" fill="#1b2530" font-weight="700" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">checkout.py</text>
+<text x="305" y="236" font-size="16" fill="#5b6773" text-anchor="middle">saves the receipt</text>
+<path d="M390 215H422" stroke="#5b6773" stroke-width="2" marker-end="url(#ink)"/>
+<rect x="430" y="180" width="150" height="70" rx="10" fill="#f4f6f8" stroke="#9aa5b1" stroke-width="2"/>
+<text x="505" y="210" font-size="17" fill="#1b2530" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">outbox</text>
+<text x="505" y="236" font-size="16" fill="#5b6773" text-anchor="middle">database</text>
+<path d="M580 215H612" stroke="#5b6773" stroke-width="2" marker-end="url(#ink)"/>
+<rect x="620" y="180" width="130" height="70" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="685" y="210" font-size="17" fill="#1b2530" font-weight="700" text-anchor="middle" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">job.py</text>
+<text x="685" y="236" font-size="16" fill="#5b6773" text-anchor="middle">sends receipts</text>
+<path d="M750 200H782" stroke="#5b6773" stroke-width="2" marker-end="url(#ink)"/>
+<path d="M750 240H782" stroke="#1f5fa8" stroke-width="2" marker-end="url(#blue)"/>
+<rect x="790" y="165" width="180" height="46" rx="10" fill="#ffffff" stroke="#9aa5b1" stroke-width="2"/>
+<text x="880" y="195" font-size="17" fill="#1b2530" font-weight="700" text-anchor="middle">Email service 1</text>
+<rect x="790" y="222" width="180" height="46" rx="10" fill="#eaf1f9" stroke="#1f5fa8" stroke-width="2"/>
+<text x="880" y="252" font-size="17" fill="#1f5fa8" font-weight="700" text-anchor="middle">Email service 2</text>
+<text x="880" y="290" font-size="16" fill="#1f5fa8" text-anchor="middle">new: used when 1 fails</text>
+<path d="M30 320H970" stroke="#d5dbe1" stroke-width="2"/>
+<text x="30" y="370" font-size="19" fill="#1b2530" font-weight="700">Ana's order 1042, while email is down for 2 hours</text>
+<text x="200.0" y="410" font-size="16" fill="#5b6773" text-anchor="middle">10:00</text>
+<path d="M200.0 418V432" stroke="#d5dbe1" stroke-width="2"/>
+<text x="320.0" y="410" font-size="16" fill="#5b6773" text-anchor="middle">10:30</text>
+<path d="M320.0 418V432" stroke="#d5dbe1" stroke-width="2"/>
+<text x="440.0" y="410" font-size="16" fill="#5b6773" text-anchor="middle">11:00</text>
+<path d="M440.0 418V432" stroke="#d5dbe1" stroke-width="2"/>
+<text x="560.0" y="410" font-size="16" fill="#5b6773" text-anchor="middle">11:30</text>
+<path d="M560.0 418V432" stroke="#d5dbe1" stroke-width="2"/>
+<text x="680.0" y="410" font-size="16" fill="#5b6773" text-anchor="middle">12:00</text>
+<path d="M680.0 418V432" stroke="#d5dbe1" stroke-width="2"/>
+<rect x="208.0" y="436" width="480" height="136" rx="8" fill="#f4f6f8"/>
+<text x="448.0" y="462" font-size="16" fill="#5b6773" text-anchor="middle">email service 1 is down</text>
+<text x="30" y="505" font-size="17" fill="#1b2530" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace">job.py</text>
+<circle cx="208.0" cy="500" r="13" fill="#1f5fa8"/><path d="M202.0 500L207.0 505L214.0 495" stroke="#fff" stroke-width="2.5" fill="none"/>
+<text x="230.0" y="506" font-size="16" fill="#1f5fa8">service 1 fails, so it sends through service 2</text>
+<path d="M208.0 513V596" stroke="#1f5fa8" stroke-width="2" marker-end="url(#blue)"/>
+<rect x="108.0" y="606" width="200" height="92" rx="10" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="124.0" y="633" font-size="16" fill="#5b6773">Ana's inbox, 10:02</text>
+<text x="124.0" y="665" font-size="18" fill="#1b2530" font-weight="700">Your receipt</text>
+<text x="124.0" y="689" font-size="16" fill="#1b2530">Lamp, 38 euros</text>
+<path d="M30 725H970" stroke="#d5dbe1" stroke-width="2"/>
+<text x="30" y="770" font-size="19" fill="#1b2530" font-weight="700">What it costs</text>
+<text x="30" y="806" font-size="18" fill="#5b6773">Money</text>
+<text x="200" y="806" font-size="18" fill="#1b2530">40 euros a month for the second service</text>
+<text x="30" y="840" font-size="18" fill="#5b6773">Work</text>
+<text x="200" y="840" font-size="18" fill="#1b2530">a second set of keys and sender settings to keep</text>
+<text x="30" y="874" font-size="18" fill="#5b6773">Main risk</text>
+<text x="200" y="874" font-size="18" fill="#1b2530">both services down at once, which the outbox still covers</text>
+<text x="30" y="932" font-size="18" fill="#5b6773">Based on main at 4f2c9a1, 2026-12-28.</text>
+</svg>

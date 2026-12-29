@@ -32,8 +32,9 @@ typeface is Bricolage Grotesque ([license](shared/fonts/OFL.txt)).
 - A caveat stands next to its claim. An invented example says at the end of the page that it is invented.
 - An object is the real thing, or drawn true to it, or it isn't there: no icons. Only the skills have a robot, which stands for the AI that uses them. People are simple and flat, and never realistic. The [cards](../cards/README.md) set the style.
 - A picture by somebody else is only here when its age puts it in the public domain. The page credits it.
-- A skill for an AI agent is one file, `SKILL.md` in its folder in [`skills/`](../../skills/). `ecmedia.site.skill_page`
-  lays the same text out as a page for people, and its shared style is `shared/skill.css`.
+- A skill for an AI agent is `SKILL.md` in its folder in [`skills/`](../../skills/). `ecmedia.site.skill_page`
+  lays the same text out as a page for people, and its shared style is `shared/skill.css`. A site offers only this
+  one file, so `SKILL.md` gives the full address of any other file that it needs.
 - A link says in a few words what you get. No page has the same link twice, except the way to its skill: the part about AI and the downloads both have it.
 - A claim that rests on a source, or on our own data, has a number in brackets right after it: write `[@name]`, and give the name an entry in the site's `references.yaml`. The build numbers the entries in the order of the page (`ecmedia.site.references`). They stand in one list at the end, closed until somebody asks. An entry has the source, our data as a CSV file, our longer page, and at most one short note. The page works without any of it.
 - Before a file of data goes online, check its licence. Its last column says where it comes from.

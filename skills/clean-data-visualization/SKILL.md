@@ -1,6 +1,6 @@
 ---
 name: clean-data-visualization
-description: Make or fix a picture that people or AI agents look at to understand something. Use for charts, tables of data, diagrams, maps, timelines, dashboards, slides and animations, in any tool from matplotlib to Mermaid or plain text, and when a picture is confusing, cluttered or misleading. For the words around it, use clear-explanations.
+description: Make or fix a picture that people or AI agents look at to understand something. Use for charts, tables of data, diagrams, one-page designs of a plan or a change, maps, timelines, dashboards, slides and animations, in any tool from matplotlib to Mermaid or plain text, and when a picture is confusing, cluttered or misleading. For the words around it, use clear-explanations.
 license: Apache-2.0
 metadata:
   author: Mihailo Milenković
@@ -36,6 +36,8 @@ Nobody should have to dig, but everybody should be able to. The picture gives th
 - In the references, offer the data itself, as a table or a file, so that people can check it or draw their own.
 - On a screen, a tap can show the exact value, or open one part in detail.
 - Say there how you counted, and what you left out.
+- Make every thing that you name a link to it: a pull request or issue number, a paper, a file, a data set, a dashboard. In a medium that holds links, such as a web page, an SVG or a PDF, put the link on the name itself. In one that doesn't, such as an image or a printout, write the full addresses in the references.
+- If the data is only on your own machine, put it where your readers can open it before you link it.
 
 **Bad:** A chart with "Source: internal data" under it.
 
@@ -267,10 +269,12 @@ People see it from across the room first, and only some come closer.
 
 A whole design, plan or idea on one sheet that a team hangs on the wall and works from.
 
+- Read `references/one-page-designs.md` before you draw one. If you only have this file, it's [on GitHub](https://github.com/MihailoMilenkovic/communication-skills/blob/main/skills/clean-data-visualization/references/one-page-designs.md). It has a recipe for each kind of change, a style, and finished examples of a system, a feature and a refactor. The design of an app looks like the app. For a decision that only the reader can make, draw each option.
 - One idea, one large picture in the middle, and short notes next to the parts that they're about.
 - If it doesn't fit on one page, split the idea or make it simpler. Don't make the text smaller.
 - Put the date on it, and take it down when it's out of date.
 - Hang it where people walk past, and not in a folder.
+- Keep a screen version next to the printed one, where every pull request, paper and number links to its source.
 
 **Bad:** A design document of 40 pages that three people have read.
 
@@ -284,6 +288,7 @@ People look at it to find their way in the code, or to see what a change does to
 - Pick the view that fits the question: a folder tree for where things are, arrows for what uses what, a timeline for what happens when, and a few changed lines for what's different.
 - Show only the files that matter, and say that you left some out.
 - Check every arrow against the code.
+- For a refactor that adds, moves, splits, merges or deletes files, draw the folder trees before and after, and mark each file: new, moved (an arrow from its old place), deleted (struck through), or changed (with its line count). Put `file:line` next to the functions that matter. A list of file names in text doesn't show a change.
 
 **Bad:** An online shop moves the code for its emails into a folder of its own. The diagram has two boxes, "Email layer" and "Core", and an arrow between them. Nobody can tell which files they stand for.
 
@@ -295,7 +300,7 @@ There's only a narrow column, and often only text.
 
 - Use a small table, or a diagram in Mermaid or plain text of at most 80 characters across.
 - Put before and after next to each other, and add the change in percent.
-- Do the reviewer's work for them. If something can be seen, take the screenshots yourself: before and after, on a computer and on a phone. If it moves, add a short recording. Nobody should have to check out the branch to see what changed.
+- Lay it out clearly for the reviewer. If something can be seen, take the screenshots yourself: before and after, on a computer and on a phone. If it moves, add a short recording. Nobody should have to check out the branch to see what changed.
 - Check that every picture works on a light and on a dark page.
 
 **Bad:** It's now quite a bit faster and also smaller than it was.
@@ -357,5 +362,6 @@ The title gives the answer. The bars start at zero and are sorted by waste, the 
 - [ ] I took out decoration, and no facts.
 - [ ] They don't have to zoom, hover, look up or work out anything.
 - [ ] Whoever wants to know more finds the source and the data right there.
+- [ ] Every pull request, paper, file and number that I name links to it.
 - [ ] I followed the notes for this medium.
 - [ ] I opened the finished picture and answered the question from it.

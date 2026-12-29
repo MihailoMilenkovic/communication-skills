@@ -1,13 +1,16 @@
 # Clean data visualization and clear explanations
 
-Two free skills that teach your AI to draw and write so that people understand it. Each one has a
-website with examples, a book and a poster.
+Three free skills that teach your AI to draw and write so that people understand it. The first two
+each have a website with examples, a book and a poster.
 
 | | Clean data visualization | Clear explanations |
 |---|---|---|
 | For | charts, slides, dashboards, videos, diagrams | emails, messages, docs, pull requests, tasks for another AI |
 | Website | [clean-data-visualization.pages.dev](https://clean-data-visualization.pages.dev) | [clear-explanations.pages.dev](https://clear-explanations.pages.dev) |
 | Skill | [SKILL.md](skills/clean-data-visualization/SKILL.md) | [SKILL.md](skills/clear-explanations/SKILL.md) |
+
+The third, [pr-description](skills/pr-description/SKILL.md), writes pull requests that a reviewer
+understands in one read. It builds on the other two, so install all three.
 
 ## Install the skills
 
@@ -17,7 +20,7 @@ For Claude Code, Codex and many other AIs, with Node.js:
 npx skills add MihailoMilenkovic/communication-skills --global
 ```
 
-It asks which of the two you want, and for which AI. This installs both for Claude Code and Codex
+It asks which ones you want, and for which AI. This installs all three for Claude Code and Codex
 without a question:
 
 ```bash
