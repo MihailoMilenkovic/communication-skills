@@ -71,8 +71,8 @@ install those too.
 
 ## Code docs
 
-With **[the skill](skills/code-docs/SKILL.md)**, your AI writes docs next to the code that say why it
-exists and what breaks without it. They stay true when nobody remembers the change.
+With **[the skill](skills/code-docs/SKILL.md)**, your AI writes docstrings and comments that say why the
+code exists and what breaks without it.
 
 **Before:**
 
@@ -83,10 +83,10 @@ exists and what breaks without it. They stay true when nobody remembers the chan
 **After:**
 
 ```python
-"""Write-ahead log: how the store gets every saved change back after a crash.
+"""Write-ahead log: recovers committed changes after a crash.
 
-A crash can leave half of a page on disk. So the store adds each change to this log first, and only
-then changes the page. After a crash, `replay` applies every change since the last checkpoint.
+A crash can leave a page half written. The store therefore appends each change to this log before it
+changes the page. After a crash, `replay` applies every record since the last checkpoint.
 """
 ```
 

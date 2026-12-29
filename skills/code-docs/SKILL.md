@@ -40,8 +40,8 @@ Layout of one 64 MiB segment
 """
 ```
 
-With the bad one, the reader has to find out from the code why the log exists, which changes survive a crash, and
-what replay does with half a record.
+The bad one leaves three questions open: why the log exists, which changes survive a crash, and what replay does
+with a partial record.
 
 `$clear-explanations` has the principles for every text. This skill adds what is special about text that lives with
 code. For a tutorial or an overview of a subsystem, read both. For docstrings and comments, this one is enough.
@@ -50,11 +50,11 @@ code. For a tutorial or an overview of a subsystem, read both. For docstrings an
 
 - **Write what the code can't say:** the reason, the limits, the units, who calls it, and what breaks without it.
 - **Leave out what the name and the types already say.** A small function with a clear name needs one line, or
-  nothing if the project allows that. Don't list each argument only to repeat its name.
+  nothing if the project allows that. Describe an argument only if its name and type leave something open.
 - **Say only what you know.** Find the reason in the code, its tests, its history or its design note. If it isn't
-  there, ask, or say what is unknown. A made-up reason is worse than none, because people trust it.
-- **Follow the project** in format and names, and in when a docstring is required. If the code around yours has poor
-  docs, still write good ones for what you add or change.
+  there, ask, or write that it's unknown. Never guess: readers take a comment as fact.
+- **Follow the project's conventions** for format, names, and which code needs a docstring. Document what you add or
+  change properly, even if the code around it has poor docs.
 
 **Bad:**
 
@@ -74,7 +74,7 @@ def user_count(team: Team) -> int:
 
 ```python
 def user_count(team: Team) -> int:
-    """Count the users that the team pays for, so without guests."""
+    """Return the number of billable users. Guests are not billable."""
 ```
 
 # Modules and subsystems
@@ -83,23 +83,23 @@ def user_count(team: Team) -> int:
 2. **Why before how:** the problem that the code exists to handle. One sentence of why explains every rule after it.
 3. **One worked example with real sizes, types and counts.** Use the same example in the design note, the docstrings
    and the tests.
-4. **The thing itself:** a table of shapes or fields, a layout of bytes, or the SQL that the code makes. Keep it short
+4. **The data that the code works on:** a table of fields or shapes, a byte layout, or the generated SQL. Keep it short
    enough to check by eye.
 5. **Each rule with the name of the code that enforces it:** "a write that times out fails to the caller
    (`retry_policy`)". Then a reviewer can check that both agree.
 6. **One word for each concept,** also across code, tests and error messages.
-7. **What a thing is, and not only what it isn't:** "the log holds every change until the next checkpoint", and not
+7. **What a thing is, before what it isn't:** "the log holds every change until the next checkpoint", and not
    "the log is not a cache". Keep a negative that states a real limit, such as "a page write can tear".
 
 # Classes, functions and smaller parts
 
 | Part | Say |
 | --- | --- |
-| Class | what it stands for, who owns it and how long it lives, and what is always true about it, with the method that keeps it true |
-| Function | the result, in the words of the domain; then units, valid ranges, errors and side effects, where they aren't obvious |
+| Class | what it represents, its owner and lifetime, and its invariants, with the method that maintains each one |
+| Function | the result, in domain terms; then the units, valid ranges, errors and side effects that aren't obvious |
 | Constant | what the value means, and where it comes from |
 | Comment | the reason for a step, at the step |
-| Test | the behaviour, in its name; in a comment, the defect that it catches, if the name doesn't show it |
+| Test | the behaviour, in its name; add a comment only if the name doesn't show which defect it catches |
 | Error message | what failed, the actual values, and what to change |
 
 ```python
@@ -139,10 +139,10 @@ raise SegmentFull("record too large")
 # After the segment header: magic (8 bytes), segment number (8), first sequence number (8).
 RECORDS_OFFSET = 24
 
-i += 1  # The first record repeats the last one of the segment before, so that replay can check the order.
+i += 1  # Skip the first record: it repeats the last record of the previous segment.
 
 
-def test_replay_stops_at_a_half_written_record(): ...
+def test_replay_stops_at_a_partial_record(): ...
 
 
 raise SegmentFull(
@@ -152,37 +152,36 @@ raise SegmentFull(
 
 # Docs that stay true
 
-A docstring or a comment describes the code as it is, for a reader in a year who has never seen the pull request. The
-commit and the pull request tell the story of the change.
+A docstring or a comment describes the current code, for a reader who has never seen the pull request. The history
+belongs in the commit and the pull request.
 
 - When you change code, rewrite its docs as if it had always worked that way.
-- Leave out words about the past ("previously", "now", "no longer", "instead of"), and things that pass: pull request
-  and ticket numbers, phases of a plan, names of branches, and "for now".
-- If something is temporary, say who needs it and what has to happen before it can go: "delete when every reader
+- Leave out history words ("previously", "now", "no longer", "instead of"), and details that go out of date: pull
+  request and ticket numbers, plan phases, branch names, and "for now".
+- If something is temporary, say who needs it and when it can be deleted: "delete when every reader
   parses version 2 segments".
 
 **Bad:** `# Now uses the checksum instead of the length, see #212.`
 
-**Good:** `# The checksum finds a half-written record. The length alone can look right.`
+**Good:** `# Check the checksum, not the length: a partial record can still have a valid length.`
 
-# Examples that people find
+# Put examples where people look
 
-- Put the example where people look first: in the docstring, or in a tutorial that the module's docstring names by its
-  path.
+- Put the example in the docstring, or in a tutorial whose path is in the module's docstring.
 - Name a script after what it shows, such as `examples/wal_replay.py`.
-- Use the numbers of the docstring in the tests. Then the tests check the docs, and one search finds both.
+- Use the same numbers in the docstring and in the tests. Then the tests check the docs, and one search finds both.
 - Run the code of a tutorial in a test. Code that nothing runs goes out of date.
 - If AI agents have to use an API, add one line to the nearest `AGENTS.md` that leads to its tutorial.
 
 # Before you finish
 
-Give a subagent the docs without the code. Ask it what breaks without this code, how it would call it, and what it had
-to guess. Fix each place where it guessed. If you can't start one, answer the questions yourself.
+Give a subagent the docs without the code. Ask it what the code is for, how to call it, and what it had to guess. Fix
+each place where it guessed. If you can't start one, answer the questions yourself.
 
 Then check the docs against the code:
 
 - [ ] Each name, number, unit and error in the docs is in the code.
-- [ ] Each reason comes from somewhere, and I made none up.
+- [ ] Each reason has a source: the code, a test, the history or the design note.
 - [ ] No line only repeats a name or a type.
 - [ ] Each error message says what to change.
-- [ ] Nothing tells the story of the change.
+- [ ] There is no history of the change.
