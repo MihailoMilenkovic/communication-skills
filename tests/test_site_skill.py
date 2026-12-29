@@ -17,8 +17,9 @@ from ecmedia.site.skill_texts import EXAMPLES
 
 ROOT = Path(__file__).resolve().parents[1]
 every_site = pytest.mark.parametrize("site", SITES.values(), ids=list(SITES))
-# What the page says in its own way: its title for the uses, and the two code words of a checkbox.
-OWN = re.compile(r"^Use this whenever .*:$|\*\*|`|^\[ \] ")
+# What the page says in its own way: its title for the uses, the two code words of a checkbox, and
+# the brackets and the address of a link.
+OWN = re.compile(r"^Use this whenever .*:$|\*\*|`|^\[ \] |\[(?=[^]]+\]\()|\]\([^)]+\)")
 
 
 class _Words(HTMLParser):
