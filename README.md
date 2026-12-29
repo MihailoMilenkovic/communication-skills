@@ -1,6 +1,6 @@
-# Clean data visualization, clear explanations and PR descriptions
+# Communication skills
 
-Three free skills that teach your AI to draw and write so that people understand it. The first two
+Four free skills that teach your AI to draw and write so that people understand it. The first two
 each have a website with examples, a book and a poster.
 
 | Skill | For | Website |
@@ -8,6 +8,7 @@ each have a website with examples, a book and a poster.
 | [clean-data-visualization](skills/clean-data-visualization/SKILL.md) | charts, slides, dashboards, videos, diagrams | [clean-data-visualization.pages.dev](https://clean-data-visualization.pages.dev) |
 | [clear-explanations](skills/clear-explanations/SKILL.md) | emails, messages, docs, tasks for another AI | [clear-explanations.pages.dev](https://clear-explanations.pages.dev) |
 | [pr-description](skills/pr-description/SKILL.md) | titles and descriptions of pull requests | [an example](#pr-descriptions) |
+| [code-docs](skills/code-docs/SKILL.md) | docstrings, comments, test names, error messages | [an example](#code-docs) |
 
 ## Install the skills
 
@@ -17,7 +18,7 @@ For Claude Code, Codex and many other AIs, with Node.js:
 npx skills add MihailoMilenkovic/communication-skills --global
 ```
 
-It asks which ones you want, and for which AI. This installs all three for Claude Code and Codex
+It asks which ones you want, and for which AI. This installs all four for Claude Code and Codex
 without a question:
 
 ```bash
@@ -65,7 +66,32 @@ picture, and says where the code changed.
 
 ![The same change described twice. Before: "Refactor checkout submission logic", a list of files and a request to run the app. After: "Clicking Pay twice no longer charges you twice", with a table of before and after](media/pr-description.webp)
 
-It builds on the other two skills, for the words and for the pictures, so install all three.
+It builds on clear-explanations for the words, and on clean-data-visualization for the pictures, so
+install those too.
+
+## Code docs
+
+With **[the skill](skills/code-docs/SKILL.md)**, your AI writes docstrings and comments that say why the
+code exists and what breaks without it.
+
+**Before:**
+
+```python
+"""WAL helpers."""
+```
+
+**After:**
+
+```python
+"""Write-ahead log: recovers committed changes after a crash.
+
+A crash can leave a page half written. The store therefore appends each change to this log before it
+changes the page. After a crash, `replay` applies every record since the last checkpoint.
+"""
+```
+
+For the prose of technical docs, [ste-plain-writing](https://github.com/Ryuketsukami/ste-plain-writing)
+is useful too. It's by other authors, and has rules for short sentences and plain words.
 
 ## Build it yourself
 
