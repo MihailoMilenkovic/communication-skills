@@ -4,7 +4,6 @@ description: Write or review the documentation that lives with code - module, cl
 license: Apache-2.0
 metadata:
   author: Mihailo Milenković
-  version: "1.0"
 ---
 
 # Code docs

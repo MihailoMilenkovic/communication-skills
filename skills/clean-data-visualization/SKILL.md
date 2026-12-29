@@ -4,7 +4,6 @@ description: Make or fix a picture that people or AI agents look at to understan
 license: Apache-2.0
 metadata:
   author: Mihailo Milenković
-  version: "1.0"
 ---
 
 # Clean data visualization

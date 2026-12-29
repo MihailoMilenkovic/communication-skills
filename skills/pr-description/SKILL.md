@@ -4,7 +4,6 @@ description: "Write or update a pull request title and description. Use when cre
 license: Apache-2.0
 metadata:
   author: Mihailo Milenković
-  version: "1.0"
 ---
 
 # PR Description

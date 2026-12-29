@@ -4,7 +4,6 @@ description: Write or fix a text that somebody else has to understand. Use for e
 license: Apache-2.0
 metadata:
   author: Mihailo Milenković
-  version: "1.0"
 ---
 
 # Clear explanations

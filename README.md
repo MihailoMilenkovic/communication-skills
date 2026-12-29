@@ -28,7 +28,7 @@ npx skills add MihailoMilenkovic/communication-skills --global --skill '*' --age
 Or copy a folder from [`skills/`](skills/) yourself, to `~/.claude/skills/` for Claude Code or
 `~/.agents/skills/` for Codex. For any other AI, paste the `SKILL.md` into its instructions.
 
-To get new updates, run `npx skills update --global`.
+To get new updates, run `npx skills update --global`. The [changelog](CHANGELOG.md) says what's new.
 
 Your AI reads a skill by itself when it draws or writes something. You can also ask for it: "use the
 clean-data-visualization skill".

@@ -76,4 +76,6 @@ about it. Give `B` only when the cited experiment tested the tactic.
 - **Writing.** Use plain technical English: short sentences, active voice, one
   term for one concept. Text for people is minimal and states only what a
   reasonable reader would get wrong. Text for agents is explicit.
+- **Skills.** When a change to a skill makes an AI work differently, add a line to `CHANGELOG.md`.
+  Skills have no version number.
 - Commits use conventional commits with a scope, such as `docs(theory): ...`.
