@@ -175,8 +175,16 @@ belongs in the commit and the pull request.
 
 # Before you finish
 
-Give a subagent the docs without the code. Ask it what the code is for, how to call it, and what it had to guess. Fix
-each place where it guessed. If you can't start one, answer the questions yourself.
+For a new module or a new public API, test the docs on a reader who can't see how the code works:
+
+1. Copy the signatures and docstrings that you added or changed, without the function bodies. `go doc -all ./wal` and
+   `python -m pydoc store.wal` print them for a whole package or module.
+2. Paste them into the prompt of a subagent, and tell it not to open the repository.
+3. Ask it: "What is this for? How do you call it, and what can go wrong? What did you have to guess?"
+4. Fix each place where it guessed or got it wrong.
+
+If you can't start a subagent, answer the questions yourself from the same text. Skip this for a small change. An
+inline comment needs the code next to it, so check it with the list below.
 
 Then check the docs against the code:
 
