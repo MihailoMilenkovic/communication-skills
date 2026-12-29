@@ -1,16 +1,13 @@
-# Clean data visualization and clear explanations
+# Clean data visualization, clear explanations and PR descriptions
 
 Three free skills that teach your AI to draw and write so that people understand it. The first two
 each have a website with examples, a book and a poster.
 
-| | Clean data visualization | Clear explanations |
+| Skill | For | Website |
 |---|---|---|
-| For | charts, slides, dashboards, videos, diagrams | emails, messages, docs, pull requests, tasks for another AI |
-| Website | [clean-data-visualization.pages.dev](https://clean-data-visualization.pages.dev) | [clear-explanations.pages.dev](https://clear-explanations.pages.dev) |
-| Skill | [SKILL.md](skills/clean-data-visualization/SKILL.md) | [SKILL.md](skills/clear-explanations/SKILL.md) |
-
-The third, [pr-description](skills/pr-description/SKILL.md), writes pull requests that a reviewer
-understands in one read. It builds on the other two, so install all three.
+| [clean-data-visualization](skills/clean-data-visualization/SKILL.md) | charts, slides, dashboards, videos, diagrams | [clean-data-visualization.pages.dev](https://clean-data-visualization.pages.dev) |
+| [clear-explanations](skills/clear-explanations/SKILL.md) | emails, messages, docs, tasks for another AI | [clear-explanations.pages.dev](https://clear-explanations.pages.dev) |
+| [pr-description](skills/pr-description/SKILL.md) | titles and descriptions of pull requests | [an example](#pr-descriptions) |
 
 ## Install the skills
 
@@ -59,6 +56,16 @@ cut it to the 28 that matter. After that come pictures to fix, and texts by an A
 - **[Seventeen cards to print](https://clear-explanations.pages.dev/print/cards.pdf)**, each with a problem and a way to fix it.
 
 ![The cover of Do You Copy? and two of its pages](media/site/communication/book.webp)
+
+## PR descriptions
+
+With **[the skill](skills/pr-description/SKILL.md)**, your AI writes a pull request that the reviewer
+understands in one read, without running anything. It says what changed for people, shows it in a
+picture, and says where the code changed.
+
+![The same change described twice. Before: "Refactor checkout submission logic", a list of files and a request to run the app. After: "Clicking Pay twice no longer charges you twice", with a table of before and after](media/pr-description.webp)
+
+It builds on the other two skills, for the words and for the pictures, so install all three.
 
 ## Build it yourself
 
