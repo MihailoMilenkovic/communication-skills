@@ -145,7 +145,9 @@ i += 1  # The first record repeats the last one of the segment before, so that r
 def test_replay_stops_at_a_half_written_record(): ...
 
 
-raise SegmentFull(f"record needs {needed} bytes, but segment {n} has {free} left: start a new segment")
+raise SegmentFull(
+    f"record needs {needed} bytes, but segment {n} has {free} left: start a new segment"
+)
 ```
 
 # Docs that stay true
