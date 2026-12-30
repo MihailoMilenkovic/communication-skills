@@ -126,7 +126,7 @@ A map, a plan, or a diagram of how something works gets a plain name: "How our s
 
 Take out frames, backgrounds, shadows, 3D effects, heavy grid lines, repeated labels and decoration. Keep the facts. If somebody may need a number, a name, a limit or an exception, make it small, but leave it in.
 
-Only add what helps to answer the question. Leave out what the reader already knows, and say everything once.
+Only add what helps to answer the question. Leave out what the reader already knows, and say everything once. Take out decoration and repetition, and not the parts that explain it.
 
 The London Tube map does this. It leaves out the streets and the true distances, and it keeps the order of the stops and the places to change.
 
@@ -152,7 +152,7 @@ Minard's map of Napoleon's march has the number of men written along the band, a
 
 ## 8. Use colour for a reason
 
-Draw everything in grey first. Then give one strong colour to the thing they should look at. Two opposite results, such as yes and no, may have two colours. Each colour keeps one meaning. If two colours have to be told apart, make one lighter than the other.
+In a chart, draw everything in grey first. Then give one strong colour to the thing they should look at. In a picture that follows several things from step to step, give each one its own colour. Two opposite results, such as yes and no, may have two colours. Each colour keeps one meaning. If two colours have to be told apart, make one lighter than the other.
 
 In a diagram, give each kind of thing its own shape or a calm colour, such as a cylinder for a database.
 
@@ -166,6 +166,8 @@ In a diagram, give each kind of thing its own shape or a calm colour, such as a 
 
 A plan has the shape of the room. A process runs in the order that the work happens. A picture of an object looks like that object, so don't use generic icons. A diagram of code has the real folders and files.
 
+Draw the thing itself, with its real parts and sizes, and not a box with its name. Use the smallest real example that still makes the point. Show why something changes, such as the sum or an arrow from old to new. If something appears twice, it looks the same both times: the same colour, and the same way round.
+
 Whatever is connected, in order or inside something in the real thing is also that way in the picture. Then people can point at any part of the picture and find the real one.
 
 Bomber pilots kept mixing up the switches for the wheels and for the wing flaps. So one got a small wheel on it, and the other a small wedge like a flap.
@@ -174,7 +176,7 @@ Bomber pilots kept mixing up the switches for the wheels and for the wing flaps.
 
 **Good:** The room from above, with the door, the stage and the tables where they stand.
 
-**Check:** would somebody who knows the real thing recognise it?
+**Check:** cover the labels. Can they still tell what happens?
 
 ## 10. Look at the finished picture
 
