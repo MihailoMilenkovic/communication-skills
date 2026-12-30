@@ -2,6 +2,11 @@
 
 What changed in how the skills work. To get new updates, run `npx skills update --global`.
 
+## 30 December 2026
+
+- **clean-data-visualization** asks for the thing itself, with its real parts, and for the reason why
+  something changes. Pictures that follow several things give each one its own colour.
+
 ## 29 December 2026
 
 - **pr-description** is new. It writes pull requests that a reviewer understands in one read.
