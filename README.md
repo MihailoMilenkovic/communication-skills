@@ -25,10 +25,26 @@ without a question:
 npx skills add MihailoMilenkovic/communication-skills --global --skill '*' --agent claude-code codex --yes
 ```
 
+Or install all four as one plugin, in Claude Code:
+
+```text
+/plugin install communication-skills --marketplace MihailoMilenkovic/communication-skills
+```
+
+or in Codex, from a terminal:
+
+```bash
+codex plugin marketplace add MihailoMilenkovic/communication-skills
+codex plugin add communication-skills@communication-skills
+```
+
+Install them only one way, or your AI sees each skill twice.
+
 Or copy a folder from [`skills/`](skills/) yourself, to `~/.claude/skills/` for Claude Code or
 `~/.agents/skills/` for Codex. For any other AI, paste the `SKILL.md` into its instructions.
 
-To get new updates, run `npx skills update --global`. The [changelog](CHANGELOG.md) says what's new.
+To get new updates, run `npx skills update --global`. For the plugin in Claude Code, run
+`claude plugin update communication-skills@communication-skills`. The [changelog](CHANGELOG.md) says what's new.
 
 Your AI reads a skill by itself when it draws or writes something. You can also ask for it: "use the
 clean-data-visualization skill".

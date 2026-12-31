@@ -4,7 +4,9 @@ This repository is a typed graph of entries. Each entry is a
 Markdown file. Its folder gives its kind, and its YAML frontmatter gives its
 typed links. `src/kbcheck/models.py` defines each kind's fields.
 
-Two folders hold no entries: `skills/` has the skills that people install, and
+Two folders hold no entries: `skills/` has the skills that people install, which
+are also one plugin (`skills/.claude-plugin/plugin.json`, listed in
+`.claude-plugin/marketplace.json`), and
 [`media/`](media/README.md) has the websites, books, posters, cards and the film.
 
 ## Commands

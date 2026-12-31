@@ -2,6 +2,10 @@
 
 What changed in how the skills work. To get new updates, run `npx skills update --global`.
 
+## 31 December 2026
+
+- All four skills also install as one plugin, in Claude Code and in Codex.
+
 ## 30 December 2026
 
 - **clean-data-visualization** asks for the thing itself, with its real parts, and for the reason why
