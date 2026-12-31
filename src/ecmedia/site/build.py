@@ -39,6 +39,8 @@ ADDRESSES = {
     "elegance": "https://clean-data-visualization.pages.dev",
 }
 SHARED = ASSETS / "shared"
+# The robot of the plugin, which each tab shows too.
+ICON = Path("media/plugin-icon.svg")
 FONTS = "fonts"
 BASE_STYLE, STYLE, SKILL_STYLE = "base.css", "style.css", "skill.css"
 BASE_SCRIPTS = ("carousel.js", "fold.js", "mirror.js", "once.js", "slider.js")
@@ -82,13 +84,16 @@ class Site(BaseModel):
         return SKILLS / self.skill.back.lower().replace(" ", "-") / SKILL.name
 
 
-def _document(title: str, about: str, styles: tuple[str, ...], head: str, body: str) -> str:
+def _document(
+    title: str, about: str, icon: str, styles: tuple[str, ...], head: str, body: str
+) -> str:
     links = "".join(f'<link rel="stylesheet" href="{name}">' for name in styles)
     return (
         '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f"<title>{title}</title>"
-        f'<meta name="description" content="{about}">{links}{head}</head>'
+        f'<meta name="description" content="{about}">'
+        f'<link rel="icon" href="{icon}" type="image/svg+xml">{links}{head}</head>'
         f"<body>{body}</body></html>\n"
     )
 
@@ -102,7 +107,8 @@ def _write_skill(site: Site, root: Path, out: Path) -> None:
     styles = (f"../{BASE_STYLE}", f"../{SKILL_STYLE}")
     title = f"A skill for your AI - {site.title}"
     (out / SKILL_PAGE).write_text(
-        _document(title, site.skill.lead, styles, "", content), encoding="utf-8"
+        _document(title, site.skill.lead, f"../{ICON.name}", styles, "", content),
+        encoding="utf-8",
     )
 
 
@@ -126,7 +132,7 @@ def page(site: Site, content: str) -> str:
         "button, .slider { display: none !important; }</style></noscript>"
     )
     body = f'{menu}<main id="main">{content}</main>{scripts}'
-    return _document(site.title, site.about, (BASE_STYLE, STYLE), no_script, body)
+    return _document(site.title, site.about, ICON.name, (BASE_STYLE, STYLE), no_script, body)
 
 
 def _write_hosting(site: Site, out: Path) -> None:
@@ -162,6 +168,7 @@ def build(site: Site, root: Path, out: Path, printed: Path) -> Path:
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(root / SHARED, out)
+    shutil.copy(root / ICON, out / ICON.name)
     template = Template((assets / "page.html").read_text(encoding="utf-8"))
     index = out / "index.html"
     content = cited(template.substitute(_values(site, root, takeaways)), load_references(assets))

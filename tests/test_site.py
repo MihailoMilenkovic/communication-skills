@@ -12,6 +12,7 @@ from conftest import show_all
 from ecmedia.site.__main__ import SITES
 from ecmedia.site.build import BASE_SCRIPTS, Site
 from ecmedia.site.references import cited, load_references
+from ecmedia.site.skill_page import SKILL_PAGE
 from ecmedia.site.takeaways import Image, Kind, Link, Takeaway, resolve
 
 LINK = re.compile(r'(?:href|src)="(?P<file>[^"#]*)(?:#(?P<anchor>[^"]*))?"')
@@ -46,6 +47,15 @@ def test_every_internal_link_reaches_a_file_and_its_anchor(site: Site, built: Pa
     ]
     assert broken == []
     assert {m["anchor"] for m in links} >= set(site.menu)
+
+
+@every_site
+@pytest.mark.parametrize("name", ["index.html", str(SKILL_PAGE)])
+def test_the_tab_shows_the_robot(site: Site, name: str, built: Path) -> None:
+    page = built / site.folder / name
+    icons = re.findall(r'<link rel="icon" href="([^"]+)"', page.read_text(encoding="utf-8"))
+    drawings = [(page.parent / icon).read_bytes() for icon in icons]
+    assert drawings == [(ROOT / "media/plugin-icon.svg").read_bytes()]
 
 
 @every_site
