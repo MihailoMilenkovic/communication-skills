@@ -1,0 +1,9 @@
+{
+  "name": "communication-skills",
+  "description": "Draw clear pictures, and write clear texts, pull requests and code docs",
+  "author": { "name": "Mihailo Milenković" },
+  "homepage": "https://github.com/MihailoMilenkovic/communication-skills",
+  "repository": "https://github.com/MihailoMilenkovic/communication-skills",
+  "license": "Apache-2.0",
+  "skills": "./"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "communication-skills",
+  "owner": { "name": "Mihailo Milenković" },
+  "description": "Skills that teach your AI to draw and write so that people understand it",
+  "plugins": [
+    {
+      "name": "communication-skills",
+      "source": "./skills",
+      "description": "Draw clear pictures, and write clear texts, pull requests and code docs"
+    }
+  ]
+}
