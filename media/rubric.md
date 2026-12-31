@@ -21,5 +21,3 @@ quiz tests understanding, not recall. The quiz passes at 4 of 5 correct,
 from a reader who has not seen the work before.
 
 **Pass score.** An average of at least 4, with no item below 3.
-
-The scores go in [the owner's judgment](../experiments/02-owner-judgment.md).

@@ -53,9 +53,6 @@ The spine depends on the paper: put the printer's figure for one leaf in
 `PAPER_THICKNESS` in `src/ecmedia/book.py`. The lower right corner of the back
 stays empty for a barcode.
 
-The owner scores the books with the [rubric](../rubric.md), in
-[the owner's judgment](../../experiments/02-owner-judgment.md).
-
 The cover of *The Faithful Map*: Map data © OpenStreetMap contributors,
 https://www.openstreetmap.org/copyright.
 
