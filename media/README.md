@@ -15,7 +15,7 @@ each medium. They test whether the theory can teach itself.
 The communication website, the book and the video have a section for people who work with AI agents: why an agent
 needs more than a person, and how to write its intent.
 
-The plugin's icon is drawn in [plugin-icon.svg](plugin-icon.svg). After a change, run
+The icon of the plugin and of both websites is drawn in [plugin-icon.svg](plugin-icon.svg). After a change, run
 `rsvg-convert -w 1024 media/plugin-icon.svg -o skills/.claude-plugin/icon.png`.
 
 Each work is judged with the [rubric](rubric.md).
