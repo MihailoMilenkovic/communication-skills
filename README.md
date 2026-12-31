@@ -1,7 +1,9 @@
+![A robot that holds up a bar chart, beside the words "Communication skills: teach your AI to draw and write so that people understand it"](media/banner.png)
+
 # Communication skills
 
-Four free skills that teach your AI to draw and write so that people understand it. The first two
-each have a website with examples, a book and a poster.
+Four free skills for Claude Code, Codex and many other AIs. The first two each have a website with
+examples, a book and a poster.
 
 | Skill | For | Website |
 |---|---|---|
@@ -10,44 +12,49 @@ each have a website with examples, a book and a poster.
 | [pr-description](skills/pr-description/SKILL.md) | titles and descriptions of pull requests | [an example](#pr-descriptions) |
 | [code-docs](skills/code-docs/SKILL.md) | docstrings, comments, test names, error messages | [an example](#code-docs) |
 
-## Install the skills
+## Install
 
-For Claude Code, Codex and many other AIs, with Node.js:
+With Node.js, in a terminal:
 
 ```bash
 npx skills add MihailoMilenkovic/communication-skills --global
 ```
 
-It asks which ones you want, and for which AI. This installs all four for Claude Code and Codex
-without a question:
+It asks which skills you want, and for which AI. Your AI then uses them by itself when it draws or
+writes something. You can also ask for one: "use clean-data-visualization to draw these numbers".
+
+<details>
+<summary>Other ways to install, and updates</summary>
+
+Install the skills only one way, or your AI sees each of them twice.
+
+**All four, for Claude Code and Codex, without a question:**
 
 ```bash
 npx skills add MihailoMilenkovic/communication-skills --global --skill '*' --agent claude-code codex --yes
 ```
 
-Or install all four as one plugin, in Claude Code:
+**As one plugin, in Claude Code:**
 
 ```text
 /plugin install communication-skills --marketplace MihailoMilenkovic/communication-skills
 ```
 
-or in Codex, from a terminal:
+**As one plugin, in Codex, from a terminal:**
 
 ```bash
 codex plugin marketplace add MihailoMilenkovic/communication-skills
 codex plugin add communication-skills@communication-skills
 ```
 
-Install them only one way, or your AI sees each skill twice.
-
-Or copy a folder from [`skills/`](skills/) yourself, to `~/.claude/skills/` for Claude Code or
+**By hand:** copy a folder from [`skills/`](skills/) to `~/.claude/skills/` for Claude Code, or to
 `~/.agents/skills/` for Codex. For any other AI, paste the `SKILL.md` into its instructions.
 
-To get new updates, run `npx skills update --global`. For the plugin in Claude Code, run
-`claude plugin update communication-skills@communication-skills`. The [changelog](CHANGELOG.md) says what's new.
+**To get updates,** run `npx skills update --global`. For the plugin in Claude Code, run
+`claude plugin update communication-skills@communication-skills`. The [changelog](CHANGELOG.md) says
+what's new.
 
-Your AI reads a skill by itself when it draws or writes something. You can also ask for it: "use the
-clean-data-visualization skill".
+</details>
 
 ## Clean data visualization
 
@@ -60,8 +67,6 @@ LEGO instructions to the periodic table, and what each one leaves out.
 - **[The book: *The Faithful Map*](https://clean-data-visualization.pages.dev/print/the-faithful-map.pdf)** (PDF, 91 pages). The stories behind good and bad visualizations.
 - **The poster**, with our numbers, the Tube map and the periodic table: [A2](https://clean-data-visualization.pages.dev/print/the-faithful-map-poster-a2.pdf) or [US Letter](https://clean-data-visualization.pages.dev/print/the-faithful-map-poster-letter.pdf)
 
-![The cover of The Faithful Map and two of its pages](media/site/elegance/book.webp)
-
 ## Clear explanations
 
 **[The website](https://clear-explanations.pages.dev)** opens with an email of 142 words. You drag to
@@ -73,8 +78,6 @@ cut it to the 28 that matter. After that come pictures to fix, and texts by an A
 - **[The book: *Do You Copy?*](https://clear-explanations.pages.dev/print/do-you-copy.pdf)** (PDF, 94 pages). Why people misunderstand each other, and what to do about it.
 - **The poster**, about what you can leave out and what you can't: [A2](https://clear-explanations.pages.dev/print/communication-a2.pdf) or [US Letter](https://clear-explanations.pages.dev/print/communication-letter.pdf)
 - **[Seventeen cards to print](https://clear-explanations.pages.dev/print/cards.pdf)**, each with a problem and a way to fix it.
-
-![The cover of Do You Copy? and two of its pages](media/site/communication/book.webp)
 
 ## PR descriptions
 
@@ -111,7 +114,8 @@ changes the page. After a crash, `replay` applies every record since the last ch
 For the prose of technical docs, [ste-plain-writing](https://github.com/Ryuketsukami/ste-plain-writing)
 is useful too. It's by other authors, and has rules for short sentences and plain words.
 
-## Build it yourself
+<details>
+<summary>Build it yourself</summary>
 
 You need [uv](https://docs.astral.sh/uv/) and [Task](https://taskfile.dev), and the font Noto Sans for anything with pictures.
 
@@ -124,6 +128,8 @@ You need [uv](https://docs.astral.sh/uv/) and [Task](https://taskfile.dev), and 
 | A film about communication | `task video:manim` | Manim and LaTeX | [media/video](media/video/README.md) |
 
 `task check` runs every check. [AGENTS.md](AGENTS.md) says how the repository works.
+
+</details>
 
 <details>
 <summary>The ideas and tests behind it</summary>
@@ -143,6 +149,12 @@ checklist, for example, works without being understood.
 
 ## Licence
 
+The skills are [Apache 2.0](LICENSE): use, change and share them freely. The two books are
+[CC BY-NC-ND 4.0](media/book/LICENSE.md): share them for free, but don't sell or change them.
+
+<details>
+<summary>The licence of each part</summary>
+
 | What | Licence |
 |---|---|
 | The skills, the code, the websites, the cards, the posters and all other text | [Apache 2.0](LICENSE) |
@@ -150,3 +162,5 @@ checklist, for example, works without being understood.
 | The font [Bricolage Grotesque](media/site/shared/fonts/OFL.txt) | SIL Open Font License |
 | The streets of London and the stations of the Central line | Data from [OpenStreetMap](https://www.openstreetmap.org/copyright), under the Open Database License |
 | The [old prints and photographs](media/book/scans/README.md) | Public domain |
+
+</details>
